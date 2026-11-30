@@ -1,7 +1,7 @@
 {
   "schema": "heat-gauge.v1",
-  "exportedAt": "2026-11-24T23:06:18.893861Z",
-  "count": 10339,
+  "exportedAt": "2026-11-30T13:44:10.950131Z",
+  "count": 10349,
   "thresholds": {
     "hodHot": 150,
     "hodNeutralLo": 100,
@@ -9,6 +9,1196 @@
     "fadeCold": 40
   },
   "entries": [
+    {
+      "date": "2026-11-27",
+      "runners": [
+        {
+          "sym": "DCX",
+          "hod": 227,
+          "hodExact": 227.33,
+          "news": [
+            "Form 6-K"
+          ],
+          "tag": "NO-NEWS",
+          "name": "Digital Currency X Technology Inc. Class A Ordinary Shares",
+          "sector": "Consumer Cyclical",
+          "country": "CN",
+          "floatM": 2.35,
+          "floatTier": "Micro",
+          "floatSrc": "AE",
+          "fp": {
+            "hqCountry": "China",
+            "hqCode": "CN",
+            "incCountry": "Cayman Islands",
+            "incCode": "KY",
+            "shares": 2346174,
+            "sharesAsOf": "2026-11-21",
+            "float": 2345918,
+            "floatReliable": false,
+            "canSellNow": true,
+            "canSellHow": [
+              "shelf"
+            ],
+            "canSellLine": null,
+            "otherDilution": null,
+            "pendingRegs": 0,
+            "dilutionRisk": "Medium",
+            "ratings": {
+              "offering": "High",
+              "overhead": "Low",
+              "historical": "High",
+              "cash": "Low"
+            },
+            "cashUsd": 31881801,
+            "netCashUsd": 36881802,
+            "cashAsOf": "2026-06-30",
+            "runwayMonths": null,
+            "splits": [
+              {
+                "ratio": 160,
+                "direction": "reverse",
+                "effective": "2026-09-28"
+              },
+              {
+                "ratio": 100,
+                "direction": "reverse",
+                "effective": "2025-11-03"
+              },
+              {
+                "ratio": 30,
+                "direction": "reverse",
+                "effective": "2024-07-08"
+              }
+            ],
+            "deficiencyNotice": null,
+            "page": null,
+            "built": "2026-11-30 02:16 ET"
+          },
+          "marketCap": "$3M",
+          "riskBadges": [
+            "Float 2.35M"
+          ],
+          "sections": [
+            {
+              "title": "Why it ran",
+              "emoji": null,
+              "bullets": [
+                "No filings or news catalyst — social-driven",
+                "Float 2.35M + RelVol 1976.9x"
+              ],
+              "prose": null
+            }
+          ],
+          "reasons": [
+            "No filings or news catalyst — social-driven",
+            "Float 2.35M + RelVol 1976.9x"
+          ],
+          "insights": [],
+          "jmtNotes": [],
+          "tldr": [],
+          "prevClose": 0.4827,
+          "open": 0.5569,
+          "gapPct": 15.37,
+          "time": "regular session",
+          "session": "morning",
+          "high": 1.58,
+          "hodTimeExact": "11:17 AM ET",
+          "close": 1.17,
+          "fade": 25,
+          "fadeExact": 25.95,
+          "vwap": 1.1553,
+          "vsVwap": "above",
+          "pmHigh": 0.6947,
+          "volRaw": "75.9M",
+          "volDollar": 87640086,
+          "relVol": 1976.9,
+          "avgVolM": 0.0,
+          "ssr": false,
+          "reverseSplit": null,
+          "newsHeadlines": [
+            "Form 6-K"
+          ],
+          "newsItems": [
+            {
+              "title": "Form 6-K",
+              "url": "https://www.sec.gov/Archives/edgar/data/1957413/000149315226054440/form6-k.htm",
+              "publisher": "SEC EDGAR",
+              "published_utc": "2026-11-27T21:00:00Z",
+              "source_type": "SEC",
+              "form": "6-K",
+              "rel": "after"
+            }
+          ],
+          "newsStatus": "ok",
+          "themes": [
+            {
+              "theme": "China Rig",
+              "confidence": 0.95,
+              "uncertain": false
+            }
+          ],
+          "themeStatus": "ok",
+          "exchange": "XNAS",
+          "tvSymbol": "NASDAQ:DCX",
+          "newsSummary": null,
+          "bullFactors": [],
+          "bearFactors": [],
+          "setupGrade": null
+        },
+        {
+          "sym": "NMZr",
+          "hod": 135,
+          "hodExact": 135.71,
+          "news": [],
+          "tag": "NO-NEWS",
+          "name": "Nuveen Municipal High Income Opportunity Fund Rights (expiring December 2, 2026)",
+          "sector": "Unknown",
+          "country": "US",
+          "floatM": null,
+          "floatTier": null,
+          "floatSrc": "Polygon",
+          "fp": null,
+          "marketCap": "N/A",
+          "riskBadges": [],
+          "sections": [
+            {
+              "title": "Why it ran",
+              "emoji": null,
+              "bullets": [
+                "No direct catalyst — sector/sympathy driven"
+              ],
+              "prose": null
+            }
+          ],
+          "reasons": [
+            "No direct catalyst — sector/sympathy driven"
+          ],
+          "insights": [],
+          "jmtNotes": [],
+          "tldr": [],
+          "prevClose": 0.0014,
+          "open": 0.0033,
+          "gapPct": 135.71,
+          "time": "regular session",
+          "session": "after-hours",
+          "high": 0.0033,
+          "hodTimeExact": "05:16 PM ET",
+          "close": 0.0019,
+          "fade": 42,
+          "fadeExact": 42.42,
+          "vwap": 0.0027,
+          "vsVwap": "below",
+          "pmHigh": null,
+          "volRaw": "733K",
+          "volDollar": 1979,
+          "relVol": 0.2,
+          "avgVolM": 3.2,
+          "ssr": true,
+          "reverseSplit": null,
+          "newsHeadlines": [],
+          "newsItems": [],
+          "newsStatus": "none",
+          "themes": [],
+          "themeStatus": "nonews",
+          "exchange": "XNYS",
+          "tvSymbol": null,
+          "newsSummary": null,
+          "bullFactors": [],
+          "bearFactors": [],
+          "setupGrade": null
+        },
+        {
+          "sym": "RETO",
+          "hod": 130,
+          "hodExact": 130.37,
+          "news": [],
+          "tag": "NO-NEWS",
+          "name": "ReTo Eco-Solutions, Inc. Class A Shares",
+          "sector": "Basic Materials",
+          "country": "CN",
+          "floatM": 0.93,
+          "floatTier": "Nano",
+          "floatSrc": "FP",
+          "fp": {
+            "hqCountry": "China",
+            "hqCode": "CN",
+            "incCountry": "British Virgin Islands",
+            "incCode": "VG",
+            "shares": 934989,
+            "sharesAsOf": "2026-09-25",
+            "float": 933426,
+            "floatReliable": true,
+            "canSellNow": true,
+            "canSellHow": [
+              "shelf",
+              "resale"
+            ],
+            "canSellLine": null,
+            "otherDilution": "A private placement needs no registration",
+            "pendingRegs": 0,
+            "dilutionRisk": "High",
+            "ratings": {
+              "offering": "High",
+              "overhead": "Low",
+              "historical": "High",
+              "cash": "High"
+            },
+            "cashUsd": 16275,
+            "netCashUsd": -245891,
+            "cashAsOf": "2026-06-30",
+            "runwayMonths": -4.3,
+            "splits": [
+              {
+                "ratio": 8,
+                "direction": "reverse",
+                "effective": "2026-11-02"
+              },
+              {
+                "ratio": 20,
+                "direction": "reverse",
+                "effective": "2026-10-02"
+              },
+              {
+                "ratio": 4,
+                "direction": "reverse",
+                "effective": "2026-05-18"
+              },
+              {
+                "ratio": 5,
+                "direction": "reverse",
+                "effective": "2025-11-03"
+              },
+              {
+                "ratio": 10,
+                "direction": "reverse",
+                "effective": "2024-03-01"
+              }
+            ],
+            "deficiencyNotice": null,
+            "page": null,
+            "built": "2026-11-30 02:16 ET"
+          },
+          "marketCap": "$5M",
+          "riskBadges": [
+            "Float 0.93M"
+          ],
+          "sections": [
+            {
+              "title": "Why it ran",
+              "emoji": null,
+              "bullets": [
+                "No filings or news catalyst — social-driven",
+                "Float 0.93M + RelVol 35.5x"
+              ],
+              "prose": null
+            }
+          ],
+          "reasons": [
+            "No filings or news catalyst — social-driven",
+            "Float 0.93M + RelVol 35.5x"
+          ],
+          "insights": [],
+          "jmtNotes": [],
+          "tldr": [],
+          "prevClose": 3.82,
+          "open": 5.07,
+          "gapPct": 32.72,
+          "time": "regular session",
+          "session": "afternoon",
+          "high": 8.8,
+          "hodTimeExact": "12:42 PM ET",
+          "close": 5.48,
+          "fade": 37,
+          "fadeExact": 37.73,
+          "vwap": 5.7376,
+          "vsVwap": "below",
+          "pmHigh": 5.95,
+          "volRaw": "16.4M",
+          "volDollar": 94216573,
+          "relVol": 35.5,
+          "avgVolM": 0.5,
+          "ssr": false,
+          "reverseSplit": "8:1",
+          "newsHeadlines": [],
+          "newsItems": [],
+          "newsStatus": "none",
+          "themes": [
+            {
+              "theme": "China Rig",
+              "confidence": 0.95,
+              "uncertain": false
+            }
+          ],
+          "themeStatus": "ok",
+          "exchange": "XNAS",
+          "tvSymbol": "NASDAQ:RETO",
+          "newsSummary": null,
+          "bullFactors": [],
+          "bearFactors": [],
+          "setupGrade": null
+        },
+        {
+          "sym": "POM",
+          "hod": 123,
+          "hodExact": 123.6,
+          "news": [],
+          "tag": "NO-NEWS",
+          "name": "POMDOCTOR LIMITED Class A Ordinary Shares",
+          "sector": "Healthcare",
+          "country": "CN",
+          "floatM": 2.12,
+          "floatTier": "Micro",
+          "floatSrc": "FP",
+          "fp": {
+            "hqCountry": "China",
+            "hqCode": "CN",
+            "incCountry": "Cayman Islands",
+            "incCode": "KY",
+            "shares": 36170341,
+            "sharesAsOf": "2026-11-04",
+            "float": 2116851,
+            "floatReliable": true,
+            "canSellNow": false,
+            "canSellHow": [],
+            "canSellLine": "Not today. Nothing registered is effective or pending.",
+            "otherDilution": null,
+            "pendingRegs": 0,
+            "dilutionRisk": "Medium",
+            "ratings": {
+              "offering": "Low",
+              "overhead": "Low",
+              "historical": "Medium",
+              "cash": "High"
+            },
+            "cashUsd": 1369974,
+            "netCashUsd": null,
+            "cashAsOf": "2025-12-31",
+            "runwayMonths": -10.1,
+            "splits": [],
+            "deficiencyNotice": null,
+            "page": null,
+            "built": "2026-11-30 02:16 ET"
+          },
+          "marketCap": "$113M",
+          "riskBadges": [
+            "Float 2.12M"
+          ],
+          "sections": [
+            {
+              "title": "Why it ran",
+              "emoji": null,
+              "bullets": [
+                "No filings or news catalyst — social-driven",
+                "Float 2.12M + RelVol 77.0x"
+              ],
+              "prose": null
+            }
+          ],
+          "reasons": [
+            "No filings or news catalyst — social-driven",
+            "Float 2.12M + RelVol 77.0x"
+          ],
+          "insights": [],
+          "jmtNotes": [],
+          "tldr": [],
+          "prevClose": 1.61,
+          "open": 2.92,
+          "gapPct": 81.37,
+          "time": "premarket",
+          "session": "premarket",
+          "high": 3.6,
+          "hodTimeExact": "08:11 AM ET",
+          "close": 3.12,
+          "fade": 13,
+          "fadeExact": 13.33,
+          "vwap": 3.5203,
+          "vsVwap": "below",
+          "pmHigh": 7.41,
+          "volRaw": "49.0M",
+          "volDollar": 172557090,
+          "relVol": 77.0,
+          "avgVolM": 0.6,
+          "ssr": false,
+          "reverseSplit": null,
+          "newsHeadlines": [],
+          "newsItems": [],
+          "newsStatus": "none",
+          "themes": [
+            {
+              "theme": "China Rig",
+              "confidence": 0.95,
+              "uncertain": false
+            }
+          ],
+          "themeStatus": "ok",
+          "exchange": "XNAS",
+          "tvSymbol": "NASDAQ:POM",
+          "newsSummary": null,
+          "bullFactors": [],
+          "bearFactors": [],
+          "setupGrade": null
+        },
+        {
+          "sym": "KIDZ",
+          "hod": 103,
+          "hodExact": 103.48,
+          "news": [
+            "KIDZ AI Advances Next-Generation AI Learning Platform With Interactive Animated Curriculum",
+            "Form 8-K",
+            "KIDZ AI Commences GPU Asset-Backed Lending Business to Finance AI Infrastructure"
+          ],
+          "tag": "CONTRACT",
+          "name": "KIDZ AI Inc. Class B Common Stock",
+          "sector": "Consumer Defensive",
+          "country": "US",
+          "floatM": 1.02,
+          "floatTier": "Micro",
+          "floatSrc": "FP",
+          "fp": {
+            "hqCountry": "United States",
+            "hqCode": "US",
+            "incCountry": "United States",
+            "incCode": "US",
+            "shares": 1025261,
+            "sharesAsOf": "2026-11-12",
+            "float": 1024094,
+            "floatReliable": true,
+            "canSellNow": false,
+            "canSellHow": [
+              "resale"
+            ],
+            "canSellLine": null,
+            "otherDilution": "579.1K shares from convertibles can convert now",
+            "pendingRegs": 0,
+            "dilutionRisk": "Medium",
+            "ratings": {
+              "offering": "Low",
+              "overhead": "High",
+              "historical": "High",
+              "cash": "Low"
+            },
+            "cashUsd": 17417275,
+            "netCashUsd": null,
+            "cashAsOf": "2026-09-30",
+            "runwayMonths": 65.6,
+            "splits": [
+              {
+                "ratio": 15,
+                "direction": "reverse",
+                "effective": "2026-08-13"
+              },
+              {
+                "ratio": 10,
+                "direction": "reverse",
+                "effective": "2026-06-08"
+              },
+              {
+                "ratio": 50,
+                "direction": "reverse",
+                "effective": "2026-03-10"
+              }
+            ],
+            "deficiencyNotice": "2026-03-31",
+            "page": null,
+            "built": "2026-11-30 02:16 ET"
+          },
+          "marketCap": "$1M",
+          "riskBadges": [
+            "Float 1.02M"
+          ],
+          "sections": [
+            {
+              "title": "Why it ran",
+              "emoji": null,
+              "bullets": [
+                "No filings or news catalyst — social-driven",
+                "Float 1.02M + RelVol 136.3x"
+              ],
+              "prose": null
+            }
+          ],
+          "reasons": [
+            "No filings or news catalyst — social-driven",
+            "Float 1.02M + RelVol 136.3x"
+          ],
+          "insights": [],
+          "jmtNotes": [],
+          "tldr": [],
+          "prevClose": 0.6487,
+          "open": 0.6516,
+          "gapPct": 0.45,
+          "time": "regular session",
+          "session": "afternoon",
+          "high": 1.32,
+          "hodTimeExact": "01:47 PM ET",
+          "close": 1.03,
+          "fade": 21,
+          "fadeExact": 21.97,
+          "vwap": 1.134,
+          "vsVwap": "below",
+          "pmHigh": 0.7263,
+          "volRaw": "10.8M",
+          "volDollar": 12227074,
+          "relVol": 136.3,
+          "avgVolM": 0.1,
+          "ssr": true,
+          "reverseSplit": null,
+          "newsHeadlines": [
+            "KIDZ AI Advances Next-Generation AI Learning Platform With Interactive Animated Curriculum",
+            "Form 8-K",
+            "KIDZ AI Commences GPU Asset-Backed Lending Business to Finance AI Infrastructure"
+          ],
+          "newsItems": [
+            {
+              "title": "KIDZ AI Advances Next-Generation AI Learning Platform With Interactive Animated Curriculum",
+              "url": "https://www.stocktitan.net/news/KIDZ/kidz-ai-advances-next-generation-ai-learning-platform-with-4gihplm5iy9m.html",
+              "publisher": "StockTitan",
+              "published_utc": "2026-11-25T12:40:00Z",
+              "source_type": "PR",
+              "rel": "before"
+            },
+            {
+              "title": "Form 8-K",
+              "url": "https://www.sec.gov/Archives/edgar/data/2022308/000147793226007222/kidz_8k.htm",
+              "publisher": "SEC EDGAR",
+              "published_utc": "2026-11-23T21:00:00Z",
+              "source_type": "SEC",
+              "form": "8-K",
+              "rel": "before"
+            },
+            {
+              "title": "KIDZ AI Commences GPU Asset-Backed Lending Business to Finance AI Infrastructure",
+              "url": "https://www.stocktitan.net/news/KIDZ/kidz-ai-commences-gpu-asset-backed-lending-business-to-finance-ai-fb6oam5lqely.html",
+              "publisher": "StockTitan",
+              "published_utc": "2026-11-23T12:30:00Z",
+              "source_type": "PR",
+              "rel": "before"
+            }
+          ],
+          "newsStatus": "ok",
+          "themes": [
+            {
+              "theme": "AI",
+              "confidence": 0.95,
+              "uncertain": false
+            },
+            {
+              "theme": "Education",
+              "confidence": 0.75,
+              "uncertain": false
+            }
+          ],
+          "themeStatus": "ok",
+          "exchange": "XNAS",
+          "tvSymbol": "NASDAQ:KIDZ",
+          "newsSummary": null,
+          "bullFactors": [],
+          "bearFactors": [],
+          "setupGrade": null
+        },
+        {
+          "sym": "UFG",
+          "hod": 100,
+          "hodExact": 100.0,
+          "news": [
+            "Form 6-K",
+            "Uni-Fuels Reports Strong First Nine Months of 2026 Results and Raises FY2026 Revenue Guidance to US$410M-US$430M"
+          ],
+          "tag": "EARNINGS",
+          "name": "Uni-Fuels Holdings Limited Class A Ordinary Shares",
+          "sector": "Industrials",
+          "country": "SG",
+          "floatM": 0.98,
+          "floatTier": "Nano",
+          "floatSrc": "AE",
+          "fp": {
+            "hqCountry": "Singapore",
+            "hqCode": "SG",
+            "incCountry": null,
+            "incCode": null,
+            "shares": 3246500,
+            "sharesAsOf": "2026-10-22",
+            "float": 981500,
+            "floatReliable": false,
+            "canSellNow": true,
+            "canSellHow": [
+              "atm",
+              "resale"
+            ],
+            "canSellLine": "Form F-3 universal shelf. Up to about $7.20M over the next 12 months.",
+            "otherDilution": null,
+            "pendingRegs": 0,
+            "dilutionRisk": "Low",
+            "ratings": {
+              "offering": "Medium",
+              "overhead": "Medium",
+              "historical": "Unknown",
+              "cash": "Low"
+            },
+            "cashUsd": 12185940,
+            "netCashUsd": 11867045,
+            "cashAsOf": "2026-06-30",
+            "runwayMonths": 183.6,
+            "splits": [
+              {
+                "ratio": 10,
+                "direction": "reverse",
+                "effective": "2026-11-03"
+              }
+            ],
+            "deficiencyNotice": null,
+            "page": null,
+            "built": "2026-11-30 02:16 ET"
+          },
+          "marketCap": "$8M",
+          "riskBadges": [
+            "Float 0.98M"
+          ],
+          "sections": [
+            {
+              "title": "Why it ran",
+              "emoji": null,
+              "bullets": [
+                "No filings or news catalyst — social-driven",
+                "Float 0.98M + RelVol 511.6x"
+              ],
+              "prose": null
+            }
+          ],
+          "reasons": [
+            "No filings or news catalyst — social-driven",
+            "Float 0.98M + RelVol 511.6x"
+          ],
+          "insights": [],
+          "jmtNotes": [],
+          "tldr": [],
+          "prevClose": 1.72,
+          "open": 3.205,
+          "gapPct": 86.34,
+          "time": "premarket",
+          "session": "premarket",
+          "high": 3.44,
+          "hodTimeExact": "09:00 AM ET",
+          "close": 2.41,
+          "fade": 29,
+          "fadeExact": 29.94,
+          "vwap": 2.8565,
+          "vsVwap": "below",
+          "pmHigh": 3.6,
+          "volRaw": "41.2M",
+          "volDollar": 117668473,
+          "relVol": 511.6,
+          "avgVolM": 0.1,
+          "ssr": true,
+          "reverseSplit": "10:1",
+          "newsHeadlines": [
+            "Form 6-K",
+            "Uni-Fuels Reports Strong First Nine Months of 2026 Results and Raises FY2026 Revenue Guidance to US$410M-US$430M"
+          ],
+          "newsItems": [
+            {
+              "title": "Form 6-K",
+              "url": "https://www.sec.gov/Archives/edgar/data/2021688/000149315226054443/form6-k.htm",
+              "publisher": "SEC EDGAR",
+              "published_utc": "2026-11-27T21:00:00Z",
+              "source_type": "SEC",
+              "form": "6-K",
+              "rel": "after"
+            },
+            {
+              "title": "Uni-Fuels Reports Strong First Nine Months of 2026 Results and Raises FY2026 Revenue Guidance to US$410M-US$430M",
+              "url": "https://www.stocktitan.net/news/UFG/uni-fuels-reports-strong-first-nine-months-of-2026-results-and-bhrw76ivrt6w.html",
+              "publisher": "StockTitan",
+              "published_utc": "2026-11-27T14:28:00Z",
+              "source_type": "PR",
+              "rel": "after"
+            }
+          ],
+          "newsStatus": "ok",
+          "themes": [
+            {
+              "theme": "Logistics",
+              "confidence": 0.75,
+              "uncertain": false
+            }
+          ],
+          "themeStatus": "ok",
+          "exchange": "XNAS",
+          "tvSymbol": "NASDAQ:UFG",
+          "newsSummary": null,
+          "bullFactors": [],
+          "bearFactors": [],
+          "setupGrade": null
+        },
+        {
+          "sym": "AEHL",
+          "hod": 95,
+          "hodExact": 95.65,
+          "news": [],
+          "tag": "NO-NEWS",
+          "name": "Antelope Enterprise Holdings Limited Class A Ordinary Shares",
+          "sector": "Basic Materials",
+          "country": "US",
+          "floatM": 1.46,
+          "floatTier": "Micro",
+          "floatSrc": "FP",
+          "fp": {
+            "hqCountry": "United States",
+            "hqCode": "US",
+            "incCountry": "British Virgin Islands",
+            "incCode": "VG",
+            "shares": 16459359,
+            "sharesAsOf": "2026-09-29",
+            "float": 1458881,
+            "floatReliable": true,
+            "canSellNow": true,
+            "canSellHow": [
+              "atm",
+              "resale"
+            ],
+            "canSellLine": "Form F-3 universal shelf ($100.00M left); D. Boral Capital at-the-market sales agreement ($100.00M left) (sells under shelf 333-295047, not on top of it). Up to about $12.59M over the next 12 months (the ATM sells under shelf 333-295047, not on top).",
+            "otherDilution": "A private placement needs no registration",
+            "pendingRegs": 0,
+            "dilutionRisk": "Medium",
+            "ratings": {
+              "offering": "Medium",
+              "overhead": "High",
+              "historical": "High",
+              "cash": "Low"
+            },
+            "cashUsd": 1778000,
+            "netCashUsd": 31485377,
+            "cashAsOf": "2026-03-31",
+            "runwayMonths": 306.7,
+            "splits": [
+              {
+                "ratio": 16,
+                "direction": "reverse",
+                "effective": "2026-08-10"
+              },
+              {
+                "ratio": 6,
+                "direction": "reverse",
+                "effective": "2026-03-05"
+              },
+              {
+                "ratio": 40,
+                "direction": "reverse",
+                "effective": "2025-04-04"
+              }
+            ],
+            "deficiencyNotice": null,
+            "page": null,
+            "built": "2026-11-30 02:16 ET"
+          },
+          "marketCap": "$212M",
+          "riskBadges": [
+            "Float 1.46M"
+          ],
+          "sections": [
+            {
+              "title": "Why it ran",
+              "emoji": null,
+              "bullets": [
+                "No direct catalyst — sector/sympathy driven"
+              ],
+              "prose": null
+            }
+          ],
+          "reasons": [
+            "No direct catalyst — sector/sympathy driven"
+          ],
+          "insights": [],
+          "jmtNotes": [],
+          "tldr": [],
+          "prevClose": 7.14,
+          "open": 7.36,
+          "gapPct": 3.08,
+          "time": "regular session",
+          "session": "after-hours",
+          "high": 13.9695,
+          "hodTimeExact": "05:48 PM ET",
+          "close": 12.9,
+          "fade": 7,
+          "fadeExact": 7.66,
+          "vwap": 12.5599,
+          "vsVwap": "above",
+          "pmHigh": 7.45,
+          "volRaw": "5.1M",
+          "volDollar": 64328643,
+          "relVol": 3.2,
+          "avgVolM": 1.6,
+          "ssr": false,
+          "reverseSplit": null,
+          "newsHeadlines": [],
+          "newsItems": [],
+          "newsStatus": "none",
+          "themes": [],
+          "themeStatus": "nonews",
+          "exchange": "XNAS",
+          "tvSymbol": "NASDAQ:AEHL",
+          "newsSummary": null,
+          "bullFactors": [],
+          "bearFactors": [],
+          "setupGrade": null
+        },
+        {
+          "sym": "MNDR",
+          "hod": 91,
+          "hodExact": 91.8,
+          "news": [],
+          "tag": "NO-NEWS",
+          "name": "Mobile-health Network Solutions Class A Ordinary Shares",
+          "sector": "Healthcare",
+          "country": "SG",
+          "floatM": 2.06,
+          "floatTier": "Micro",
+          "floatSrc": "FP",
+          "fp": {
+            "hqCountry": "Singapore",
+            "hqCode": "SG",
+            "incCountry": "Cayman Islands",
+            "incCode": "KY",
+            "shares": 4805947,
+            "sharesAsOf": "2026-11-16",
+            "float": 2057219,
+            "floatReliable": true,
+            "canSellNow": true,
+            "canSellHow": [
+              "atm",
+              "equity_line",
+              "resale"
+            ],
+            "canSellLine": "Form F-3 universal shelf; AGP at-the-market sales agreement ($296.21M left on the program; about $416K under the baby-shelf limit now) (sells under shelf 333-288693, not on top of it); Yorkville standby equity purchase agreement (SEPA), as amended 11 Nov 2026 ($416K left). Up to about $2.08M over the next 12 months (t…",
+            "otherDilution": null,
+            "pendingRegs": 0,
+            "dilutionRisk": "High",
+            "ratings": {
+              "offering": "Medium",
+              "overhead": "High",
+              "historical": "High",
+              "cash": "Medium"
+            },
+            "cashUsd": 2549951,
+            "netCashUsd": null,
+            "cashAsOf": "2026-06-30",
+            "runwayMonths": 15.1,
+            "splits": [
+              {
+                "ratio": 6,
+                "direction": "reverse",
+                "effective": "2026-06-29"
+              },
+              {
+                "ratio": 5,
+                "direction": "reverse",
+                "effective": "2025-09-25"
+              },
+              {
+                "ratio": 8,
+                "direction": "reverse",
+                "effective": "2025-03-10"
+              }
+            ],
+            "deficiencyNotice": null,
+            "page": null,
+            "built": "2026-11-30 02:16 ET"
+          },
+          "marketCap": "$4M",
+          "riskBadges": [
+            "Float 2.06M"
+          ],
+          "sections": [
+            {
+              "title": "Why it ran",
+              "emoji": null,
+              "bullets": [
+                "No filings or news catalyst — social-driven",
+                "Float 2.06M + RelVol 83.7x"
+              ],
+              "prose": null
+            }
+          ],
+          "reasons": [
+            "No filings or news catalyst — social-driven",
+            "Float 2.06M + RelVol 83.7x"
+          ],
+          "insights": [],
+          "jmtNotes": [],
+          "tldr": [],
+          "prevClose": 0.5048,
+          "open": 0.7801,
+          "gapPct": 54.53,
+          "time": "premarket",
+          "session": "premarket",
+          "high": 0.9682,
+          "hodTimeExact": "05:26 AM ET",
+          "close": 0.9216,
+          "fade": 4,
+          "fadeExact": 4.81,
+          "vwap": 0.8992,
+          "vsVwap": "above",
+          "pmHigh": 1.1,
+          "volRaw": "59.3M",
+          "volDollar": 53284954,
+          "relVol": 83.7,
+          "avgVolM": 0.7,
+          "ssr": true,
+          "reverseSplit": null,
+          "newsHeadlines": [],
+          "newsItems": [],
+          "newsStatus": "none",
+          "themes": [
+            {
+              "theme": "China Rig",
+              "confidence": 0.85,
+              "uncertain": false
+            }
+          ],
+          "themeStatus": "ok",
+          "exchange": "XNAS",
+          "tvSymbol": "NASDAQ:MNDR",
+          "newsSummary": null,
+          "bullFactors": [],
+          "bearFactors": [],
+          "setupGrade": null
+        },
+        {
+          "sym": "PDC",
+          "hod": 90,
+          "hodExact": 90.94,
+          "news": [],
+          "tag": "NO-NEWS",
+          "name": "Perpetuals.com Ltd American Depositary Shares",
+          "sector": "Technology",
+          "country": "JP",
+          "floatM": 6.31,
+          "floatTier": "Low",
+          "floatSrc": "AE",
+          "fp": {
+            "hqCountry": "Japan",
+            "hqCode": "JP",
+            "incCountry": "Japan",
+            "incCode": "JP",
+            "shares": 40570692,
+            "sharesAsOf": "2026-09-18",
+            "float": 31173732,
+            "floatReliable": false,
+            "canSellNow": false,
+            "canSellHow": [],
+            "canSellLine": "Not today. Nothing registered is effective or pending.",
+            "otherDilution": "3.40M warrant ADSs can be exercised now (pre-funded)",
+            "pendingRegs": 0,
+            "dilutionRisk": "High",
+            "ratings": {
+              "offering": "Low",
+              "overhead": "High",
+              "historical": "High",
+              "cash": "High"
+            },
+            "cashUsd": 1070239,
+            "netCashUsd": 383607,
+            "cashAsOf": "2026-04-30",
+            "runwayMonths": -3.8,
+            "splits": [],
+            "deficiencyNotice": null,
+            "page": null,
+            "built": "2026-11-30 02:16 ET"
+          },
+          "marketCap": "$31M",
+          "riskBadges": [
+            "Float 6.31M"
+          ],
+          "sections": [
+            {
+              "title": "Why it ran",
+              "emoji": null,
+              "bullets": [
+                "No filings or news catalyst — social-driven",
+                "Float 6.31M + RelVol 64.9x"
+              ],
+              "prose": null
+            }
+          ],
+          "reasons": [
+            "No filings or news catalyst — social-driven",
+            "Float 6.31M + RelVol 64.9x"
+          ],
+          "insights": [],
+          "jmtNotes": [],
+          "tldr": [],
+          "prevClose": 0.5185,
+          "open": 0.6025,
+          "gapPct": 16.2,
+          "time": "regular session",
+          "session": "afternoon",
+          "high": 0.99,
+          "hodTimeExact": "12:17 PM ET",
+          "close": 0.77,
+          "fade": 22,
+          "fadeExact": 22.22,
+          "vwap": 0.797,
+          "vsVwap": "below",
+          "pmHigh": 0.55,
+          "volRaw": "18.7M",
+          "volDollar": 14878488,
+          "relVol": 64.9,
+          "avgVolM": 0.3,
+          "ssr": true,
+          "reverseSplit": null,
+          "newsHeadlines": [],
+          "newsItems": [],
+          "newsStatus": "none",
+          "themes": [],
+          "themeStatus": "nonews",
+          "exchange": "XNAS",
+          "tvSymbol": "NASDAQ:PDC",
+          "newsSummary": null,
+          "bullFactors": [],
+          "bearFactors": [],
+          "setupGrade": null
+        },
+        {
+          "sym": "DOGZ",
+          "hod": 76,
+          "hodExact": 76.86,
+          "news": [
+            "Dogness Showcases New AI-Powered Pet Products at CIPS 2026, Highlighting Global Market Expansion"
+          ],
+          "tag": "SYMPATHY",
+          "name": "Dogness (International) Corporation Class A Common Stock",
+          "sector": "Consumer Cyclical",
+          "country": "CN",
+          "floatM": 8.59,
+          "floatTier": "Low",
+          "floatSrc": "AE",
+          "fp": {
+            "hqCountry": "China",
+            "hqCode": "CN",
+            "incCountry": "British Virgin Islands",
+            "incCode": "VG",
+            "shares": 17620658,
+            "sharesAsOf": "2026-09-30",
+            "float": 5426658,
+            "floatReliable": false,
+            "canSellNow": true,
+            "canSellHow": [
+              "shelf",
+              "resale"
+            ],
+            "canSellLine": "Universal shelf F-3 ($300M) ($300.00M left). Up to about $1.61M over the next 12 months.",
+            "otherDilution": "250.0K warrant shares can be exercised now (pre-funded)",
+            "pendingRegs": 0,
+            "dilutionRisk": "Medium",
+            "ratings": {
+              "offering": "Medium",
+              "overhead": "Low",
+              "historical": "High",
+              "cash": "Medium"
+            },
+            "cashUsd": 4834029,
+            "netCashUsd": -10484173,
+            "cashAsOf": "2026-06-30",
+            "runwayMonths": 20.8,
+            "splits": [
+              {
+                "ratio": 20,
+                "direction": "reverse",
+                "effective": "2023-11-07"
+              }
+            ],
+            "deficiencyNotice": null,
+            "page": null,
+            "built": "2026-11-30 02:16 ET"
+          },
+          "marketCap": "$6M",
+          "riskBadges": [
+            "Float 8.59M"
+          ],
+          "sections": [
+            {
+              "title": "Why it ran",
+              "emoji": null,
+              "bullets": [
+                "No filings or news catalyst — social-driven",
+                "Float 8.59M + RelVol 52.6x"
+              ],
+              "prose": null
+            }
+          ],
+          "reasons": [
+            "No filings or news catalyst — social-driven",
+            "Float 8.59M + RelVol 52.6x"
+          ],
+          "insights": [],
+          "jmtNotes": [],
+          "tldr": [],
+          "prevClose": 0.2282,
+          "open": 0.245,
+          "gapPct": 7.36,
+          "time": "regular session",
+          "session": "afternoon",
+          "high": 0.4036,
+          "hodTimeExact": "12:10 PM ET",
+          "close": 0.352,
+          "fade": 12,
+          "fadeExact": 12.78,
+          "vwap": 0.3655,
+          "vsVwap": "below",
+          "pmHigh": 0.3129,
+          "volRaw": "91.4M",
+          "volDollar": 33410068,
+          "relVol": 52.6,
+          "avgVolM": 1.7,
+          "ssr": true,
+          "reverseSplit": null,
+          "newsHeadlines": [
+            "Dogness Showcases New AI-Powered Pet Products at CIPS 2026, Highlighting Global Market Expansion"
+          ],
+          "newsItems": [
+            {
+              "title": "Dogness Showcases New AI-Powered Pet Products at CIPS 2026, Highlighting Global Market Expansion",
+              "url": "https://www.stocktitan.net/news/DOGZ/dogness-showcases-new-ai-powered-pet-products-at-cips-2026-9yjhg4vunuyc.html",
+              "publisher": "StockTitan",
+              "published_utc": "2026-11-27T13:30:00Z",
+              "source_type": "PR",
+              "rel": "before"
+            }
+          ],
+          "newsStatus": "ok",
+          "themes": [
+            {
+              "theme": "China Rig",
+              "confidence": 0.85,
+              "uncertain": false
+            },
+            {
+              "theme": "AI",
+              "confidence": 0.6,
+              "uncertain": false
+            },
+            {
+              "theme": "Consumer Brand",
+              "confidence": 0.55,
+              "uncertain": true
+            }
+          ],
+          "themeStatus": "ok",
+          "exchange": "XNAS",
+          "tvSymbol": "NASDAQ:DOGZ",
+          "newsSummary": null,
+          "bullFactors": [],
+          "bearFactors": [],
+          "setupGrade": null
+        }
+      ],
+      "hod": 227,
+      "fade": 21,
+      "hodTime": "regular session",
+      "theme": "Active Tape",
+      "note": "DCX led +227.33% (25% fade). 4/10 held <20% fade. news: DCX — \"Form 6-K\".",
+      "aiSummary": null
+    },
     {
       "date": "2026-11-24",
       "runners": [
