@@ -1,7 +1,7 @@
 {
   "schema": "heat-gauge.v1",
-  "exportedAt": "2026-11-30T13:44:10.950131Z",
-  "count": 10349,
+  "exportedAt": "2026-11-30T14:11:34.792553Z",
+  "count": 10359,
   "thresholds": {
     "hodHot": 150,
     "hodNeutralLo": 100,
@@ -1197,6 +1197,1163 @@
       "hodTime": "regular session",
       "theme": "Active Tape",
       "note": "DCX led +227.33% (25% fade). 4/10 held <20% fade. news: DCX — \"Form 6-K\".",
+      "aiSummary": null
+    },
+    {
+      "date": "2026-11-25",
+      "runners": [
+        {
+          "sym": "BGLC",
+          "hod": 176,
+          "hodExact": 176.27,
+          "news": [
+            "BioNexus Authorizes $2 Million Share Repurchase Program",
+            "Form 10-Q"
+          ],
+          "tag": "SHARE-BUYBACK",
+          "name": "BioNexus Gene Lab Corp Common stock",
+          "sector": "Industrials",
+          "country": "MY",
+          "floatM": 2.02,
+          "floatTier": "Micro",
+          "floatSrc": "AE",
+          "fp": {
+            "hqCountry": "Malaysia",
+            "hqCode": "MY",
+            "incCountry": "United States",
+            "incCode": "US",
+            "shares": 3493442,
+            "sharesAsOf": "2026-11-19",
+            "float": 3492181,
+            "floatReliable": false,
+            "canSellNow": true,
+            "canSellHow": [
+              "atm"
+            ],
+            "canSellLine": "Maxim Group ATM (Equity Distribution Agreement) ($19.73M left on the program; about $670K under the baby-shelf limit now); ARC Group International Equity Purchase Agreement ($19.73M left); S-3 shelf 333-291379 ($1.35M left). Up to about $1.35M over the next 12 months (the ATM sells under shelf 333-291379, not on top).",
+            "otherDilution": "A private placement needs no registration",
+            "pendingRegs": 0,
+            "dilutionRisk": "Medium",
+            "ratings": {
+              "offering": "Medium",
+              "overhead": "High",
+              "historical": "Medium",
+              "cash": "Medium"
+            },
+            "cashUsd": 2223865,
+            "netCashUsd": 1857247,
+            "cashAsOf": "2026-09-30",
+            "runwayMonths": 21.5,
+            "splits": [
+              {
+                "ratio": 10,
+                "direction": "reverse",
+                "effective": "2025-04-07"
+              }
+            ],
+            "deficiencyNotice": null,
+            "page": null,
+            "built": "2026-11-30 02:16 ET"
+          },
+          "marketCap": "$4M",
+          "riskBadges": [
+            "Float 2.02M"
+          ],
+          "sections": [
+            {
+              "title": "Why it ran",
+              "emoji": null,
+              "bullets": [
+                "No filings or news catalyst — social-driven",
+                "Float 2.02M + RelVol 5773.9x"
+              ],
+              "prose": null
+            }
+          ],
+          "reasons": [
+            "No filings or news catalyst — social-driven",
+            "Float 2.02M + RelVol 5773.9x"
+          ],
+          "insights": [],
+          "jmtNotes": [],
+          "tldr": [],
+          "prevClose": 0.59,
+          "open": 0.6308,
+          "gapPct": 6.92,
+          "time": "regular session",
+          "session": "afternoon",
+          "high": 1.63,
+          "hodTimeExact": "12:21 PM ET",
+          "close": 1.26,
+          "fade": 22,
+          "fadeExact": 22.7,
+          "vwap": 1.2403,
+          "vsVwap": "above",
+          "pmHigh": null,
+          "volRaw": "55.3M",
+          "volDollar": 68636818,
+          "relVol": 5773.9,
+          "avgVolM": 0.0,
+          "ssr": false,
+          "reverseSplit": null,
+          "newsHeadlines": [
+            "BioNexus Authorizes $2 Million Share Repurchase Program",
+            "Form 10-Q"
+          ],
+          "newsItems": [
+            {
+              "title": "BioNexus Authorizes $2 Million Share Repurchase Program",
+              "url": "https://www.stocktitan.net/news/BGLC/bio-nexus-authorizes-2-million-share-repurchase-t21p526dmrxv.html",
+              "publisher": "StockTitan",
+              "published_utc": "2026-11-25T16:00:00Z",
+              "source_type": "PR",
+              "rel": "before"
+            },
+            {
+              "title": "Form 10-Q",
+              "url": "https://www.sec.gov/Archives/edgar/data/1737523/000147793226007192/bglc_10q.htm",
+              "publisher": "SEC EDGAR",
+              "published_utc": "2026-11-19T21:00:00Z",
+              "source_type": "SEC",
+              "form": "10-Q",
+              "rel": "before"
+            }
+          ],
+          "newsStatus": "ok",
+          "themes": [
+            {
+              "theme": "China Rig",
+              "confidence": 0.72,
+              "uncertain": false
+            }
+          ],
+          "themeStatus": "ok",
+          "exchange": "XNAS",
+          "tvSymbol": "NASDAQ:BGLC",
+          "newsSummary": null,
+          "bullFactors": [],
+          "bearFactors": [],
+          "setupGrade": null
+        },
+        {
+          "sym": "TOPP",
+          "hod": 175,
+          "hodExact": 175.33,
+          "news": [
+            "Form 8-K"
+          ],
+          "tag": "NO-NEWS",
+          "name": "Toppoint Holdings Inc.",
+          "sector": "Industrials",
+          "country": "US",
+          "floatM": 3.02,
+          "floatTier": "Micro",
+          "floatSrc": "AE",
+          "fp": {
+            "hqCountry": "United States",
+            "hqCode": "US",
+            "incCountry": "United States",
+            "incCode": "US",
+            "shares": 4940000,
+            "sharesAsOf": "2026-11-23",
+            "float": 4160000,
+            "floatReliable": false,
+            "canSellNow": true,
+            "canSellHow": [
+              "resale"
+            ],
+            "canSellLine": "Universal shelf S-3 ($300M) ($300.00M left). Up to about $911K over the next 12 months.",
+            "otherDilution": null,
+            "pendingRegs": 0,
+            "dilutionRisk": "Low",
+            "ratings": {
+              "offering": "Low",
+              "overhead": "Low",
+              "historical": "Medium",
+              "cash": "Low"
+            },
+            "cashUsd": 4766190,
+            "netCashUsd": 3565286,
+            "cashAsOf": "2026-09-30",
+            "runwayMonths": 60.6,
+            "splits": [
+              {
+                "ratio": 5,
+                "direction": "reverse",
+                "effective": "2026-11-23"
+              }
+            ],
+            "deficiencyNotice": "2026-11-12",
+            "page": null,
+            "built": "2026-11-30 02:16 ET"
+          },
+          "marketCap": "$3M",
+          "riskBadges": [
+            "Float 3.02M"
+          ],
+          "sections": [
+            {
+              "title": "Why it ran",
+              "emoji": null,
+              "bullets": [
+                "No filings or news catalyst — social-driven",
+                "Float 3.02M + RelVol 1211.4x"
+              ],
+              "prose": null
+            }
+          ],
+          "reasons": [
+            "No filings or news catalyst — social-driven",
+            "Float 3.02M + RelVol 1211.4x"
+          ],
+          "insights": [],
+          "jmtNotes": [],
+          "tldr": [],
+          "prevClose": 0.315,
+          "open": 0.3319,
+          "gapPct": 5.37,
+          "time": "premarket",
+          "session": "premarket",
+          "high": 0.8673,
+          "hodTimeExact": "05:40 AM ET",
+          "close": 0.565,
+          "fade": 34,
+          "fadeExact": 34.86,
+          "vwap": 0.5387,
+          "vsVwap": "above",
+          "pmHigh": 0.52,
+          "volRaw": "139.7M",
+          "volDollar": 75235714,
+          "relVol": 1211.4,
+          "avgVolM": 0.1,
+          "ssr": true,
+          "reverseSplit": "5:1",
+          "newsHeadlines": [
+            "Form 8-K"
+          ],
+          "newsItems": [
+            {
+              "title": "Form 8-K",
+              "url": "https://www.sec.gov/Archives/edgar/data/1960847/000121390026124222/ea0313133-8k_toppoint.htm",
+              "publisher": "SEC EDGAR",
+              "published_utc": "2026-11-25T21:00:00Z",
+              "source_type": "SEC",
+              "form": "8-K",
+              "rel": "after"
+            }
+          ],
+          "newsStatus": "ok",
+          "themes": [],
+          "themeStatus": "none",
+          "exchange": "XASE",
+          "tvSymbol": "AMEX:TOPP",
+          "newsSummary": null,
+          "bullFactors": [],
+          "bearFactors": [],
+          "setupGrade": null
+        },
+        {
+          "sym": "NRSN",
+          "hod": 161,
+          "hodExact": 161.81,
+          "news": [
+            "NeuraLight's Precision Brain Function Biomarkers Detect Statistically Significant Treatment Effect in NeuroSense's Phase 2b ALS Clinical Trial",
+            "Form 6-K"
+          ],
+          "tag": "PHASE-2",
+          "name": "NeuroSense Therapeutics Ltd. Ordinary Shares",
+          "sector": "Healthcare",
+          "country": "IL",
+          "floatM": 2.07,
+          "floatTier": "Micro",
+          "floatSrc": "AE",
+          "fp": {
+            "hqCountry": "Israel",
+            "hqCode": "IL",
+            "incCountry": "Israel",
+            "incCode": "IL",
+            "shares": 2493195,
+            "sharesAsOf": "2026-11-16",
+            "float": 2070428,
+            "floatReliable": false,
+            "canSellNow": false,
+            "canSellHow": [
+              "equity_line",
+              "resale"
+            ],
+            "canSellLine": "Not today. Unconfirmed: Yorkville Standby Equity Purchase Agreement status unknown in the filings.",
+            "otherDilution": "A private placement needs no registration",
+            "pendingRegs": 0,
+            "dilutionRisk": "High",
+            "ratings": {
+              "offering": "Low",
+              "overhead": "High",
+              "historical": "High",
+              "cash": "High"
+            },
+            "cashUsd": 231000,
+            "netCashUsd": 3554487,
+            "cashAsOf": "2026-06-30",
+            "runwayMonths": -4.2,
+            "splits": [
+              {
+                "ratio": 20,
+                "direction": "reverse",
+                "effective": "2026-09-14"
+              }
+            ],
+            "deficiencyNotice": null,
+            "page": null,
+            "built": "2026-11-30 02:16 ET"
+          },
+          "marketCap": "$4M",
+          "riskBadges": [
+            "Float 2.07M"
+          ],
+          "sections": [
+            {
+              "title": "Why it ran",
+              "emoji": null,
+              "bullets": [
+                "Material news catalyst from credible publisher",
+                "Clean capital structure — no active ATM/shelf/ITM warrants"
+              ],
+              "prose": null
+            }
+          ],
+          "reasons": [
+            "Material news catalyst from credible publisher",
+            "Clean capital structure — no active ATM/shelf/ITM warrants"
+          ],
+          "insights": [],
+          "jmtNotes": [],
+          "tldr": [],
+          "prevClose": 1.1,
+          "open": 2.13,
+          "gapPct": 93.64,
+          "time": "premarket",
+          "session": "premarket",
+          "high": 2.8799,
+          "hodTimeExact": "09:11 AM ET",
+          "close": 1.76,
+          "fade": 38,
+          "fadeExact": 38.89,
+          "vwap": 2.6011,
+          "vsVwap": "below",
+          "pmHigh": 4.68,
+          "volRaw": "82.9M",
+          "volDollar": 215694763,
+          "relVol": 1886.2,
+          "avgVolM": 0.0,
+          "ssr": false,
+          "reverseSplit": null,
+          "newsHeadlines": [
+            "NeuraLight's Precision Brain Function Biomarkers Detect Statistically Significant Treatment Effect in NeuroSense's Phase 2b ALS Clinical Trial",
+            "Form 6-K"
+          ],
+          "newsItems": [
+            {
+              "title": "NeuraLight's Precision Brain Function Biomarkers Detect Statistically Significant Treatment Effect in NeuroSense's Phase 2b ALS Clinical Trial",
+              "url": "https://www.stocktitan.net/news/NRSN/neura-light-s-precision-brain-function-biomarkers-detect-vsieq07k16w3.html",
+              "publisher": "StockTitan",
+              "published_utc": "2026-11-25T13:00:00Z",
+              "source_type": "PR",
+              "rel": "before"
+            },
+            {
+              "title": "Form 6-K",
+              "url": "https://www.sec.gov/Archives/edgar/data/1875091/000121390026121806/ea0312752-6k_neurosense.htm",
+              "publisher": "SEC EDGAR",
+              "published_utc": "2026-11-18T21:00:00Z",
+              "source_type": "SEC",
+              "form": "6-K",
+              "rel": "before"
+            }
+          ],
+          "newsStatus": "ok",
+          "themes": [
+            {
+              "theme": "Biotech-Clinical",
+              "confidence": 0.95,
+              "uncertain": false
+            }
+          ],
+          "themeStatus": "ok",
+          "exchange": "XNAS",
+          "tvSymbol": "NASDAQ:NRSN",
+          "newsSummary": null,
+          "bullFactors": [],
+          "bearFactors": [],
+          "setupGrade": null
+        },
+        {
+          "sym": "RAYA",
+          "hod": 133,
+          "hodExact": 133.0,
+          "news": [],
+          "tag": "NO-NEWS",
+          "name": "Erayak Power Solution Group Inc. Class A Ordinary Shares",
+          "sector": "Industrials",
+          "country": "CN",
+          "floatM": 16.02,
+          "floatTier": "Mid",
+          "floatSrc": "FP",
+          "fp": {
+            "hqCountry": "China",
+            "hqCode": "CN",
+            "incCountry": "Cayman Islands",
+            "incCode": "KY",
+            "shares": 16075192,
+            "sharesAsOf": "2026-11-30",
+            "float": 16022465,
+            "floatReliable": true,
+            "canSellNow": true,
+            "canSellHow": [
+              "atm",
+              "resale"
+            ],
+            "canSellLine": "Form F-3 universal shelf ($13.31M left); ATM sales agreement, March 2026 ($20M) ($19.12M left) (sells under shelf 333-278347, not on top of it). Up to about $509K over the next 12 months (the ATM sells under shelf 333-278347, not on top).",
+            "otherDilution": null,
+            "pendingRegs": 0,
+            "dilutionRisk": "Medium",
+            "ratings": {
+              "offering": "Low",
+              "overhead": "High",
+              "historical": "High",
+              "cash": "Medium"
+            },
+            "cashUsd": 8392104,
+            "netCashUsd": -12162951,
+            "cashAsOf": "2026-06-30",
+            "runwayMonths": 13.3,
+            "splits": [
+              {
+                "ratio": 10,
+                "direction": "reverse",
+                "effective": "2026-04-20"
+              },
+              {
+                "ratio": 220,
+                "direction": "reverse",
+                "effective": "2025-09-30"
+              }
+            ],
+            "deficiencyNotice": null,
+            "page": null,
+            "built": "2026-11-30 02:16 ET"
+          },
+          "marketCap": "$11M",
+          "riskBadges": [],
+          "sections": [
+            {
+              "title": "Why it ran",
+              "emoji": null,
+              "bullets": [
+                "No direct catalyst — sector/sympathy driven"
+              ],
+              "prose": null
+            }
+          ],
+          "reasons": [
+            "No direct catalyst — sector/sympathy driven"
+          ],
+          "insights": [],
+          "jmtNotes": [],
+          "tldr": [],
+          "prevClose": 0.4249,
+          "open": 0.7889,
+          "gapPct": 85.67,
+          "time": "premarket",
+          "session": "premarket",
+          "high": 0.99,
+          "hodTimeExact": "05:31 AM ET",
+          "close": 0.655,
+          "fade": 33,
+          "fadeExact": 33.84,
+          "vwap": 0.7782,
+          "vsVwap": "below",
+          "pmHigh": 1.19,
+          "volRaw": "98.6M",
+          "volDollar": 76748042,
+          "relVol": 10.8,
+          "avgVolM": 9.1,
+          "ssr": true,
+          "reverseSplit": null,
+          "newsHeadlines": [],
+          "newsItems": [],
+          "newsStatus": "none",
+          "themes": [
+            {
+              "theme": "China Rig",
+              "confidence": 0.85,
+              "uncertain": false
+            }
+          ],
+          "themeStatus": "ok",
+          "exchange": "XNAS",
+          "tvSymbol": "NASDAQ:RAYA",
+          "newsSummary": null,
+          "bullFactors": [],
+          "bearFactors": [],
+          "setupGrade": null
+        },
+        {
+          "sym": "STAK",
+          "hod": 130,
+          "hodExact": 130.77,
+          "news": [],
+          "tag": "NO-NEWS",
+          "name": "STAK Inc. Class A Ordinary Shares",
+          "sector": "Energy",
+          "country": "CN",
+          "floatM": 11.51,
+          "floatTier": "Mid",
+          "floatSrc": "FP",
+          "fp": {
+            "hqCountry": "China",
+            "hqCode": "CN",
+            "incCountry": "Cayman Islands",
+            "incCode": "KY",
+            "shares": 19210349,
+            "sharesAsOf": "2026-06-30",
+            "float": 11510349,
+            "floatReliable": true,
+            "canSellNow": true,
+            "canSellHow": [],
+            "canSellLine": "Form F-1 333-291542 (registered-direct units and warrant shares) (9,000,000 shares left)",
+            "otherDilution": null,
+            "pendingRegs": 0,
+            "dilutionRisk": "Medium",
+            "ratings": {
+              "offering": "Low",
+              "overhead": "Medium",
+              "historical": "Medium",
+              "cash": "Medium"
+            },
+            "cashUsd": 4900658,
+            "netCashUsd": -9183343,
+            "cashAsOf": "2026-06-30",
+            "runwayMonths": 16.6,
+            "splits": [],
+            "deficiencyNotice": null,
+            "page": null,
+            "built": "2026-11-30 02:16 ET"
+          },
+          "marketCap": "$53M",
+          "riskBadges": [],
+          "sections": [
+            {
+              "title": "Why it ran",
+              "emoji": null,
+              "bullets": [
+                "No direct catalyst — sector/sympathy driven"
+              ],
+              "prose": null
+            }
+          ],
+          "reasons": [
+            "No direct catalyst — sector/sympathy driven"
+          ],
+          "insights": [],
+          "jmtNotes": [],
+          "tldr": [],
+          "prevClose": 2.86,
+          "open": 2.8,
+          "gapPct": -2.1,
+          "time": "regular session",
+          "session": "after-hours",
+          "high": 6.6,
+          "hodTimeExact": "04:46 PM ET",
+          "close": 2.74,
+          "fade": 58,
+          "fadeExact": 58.48,
+          "vwap": 3.4725,
+          "vsVwap": "below",
+          "pmHigh": 2.998,
+          "volRaw": "6.8M",
+          "volDollar": 23777263,
+          "relVol": 1.3,
+          "avgVolM": 5.1,
+          "ssr": true,
+          "reverseSplit": null,
+          "newsHeadlines": [],
+          "newsItems": [],
+          "newsStatus": "none",
+          "themes": [
+            {
+              "theme": "China Rig",
+              "confidence": 0.85,
+              "uncertain": false
+            }
+          ],
+          "themeStatus": "ok",
+          "exchange": "XNAS",
+          "tvSymbol": "NASDAQ:STAK",
+          "newsSummary": null,
+          "bullFactors": [],
+          "bearFactors": [],
+          "setupGrade": null
+        },
+        {
+          "sym": "ALGS",
+          "hod": 118,
+          "hodExact": 118.12,
+          "news": [],
+          "tag": "NO-NEWS",
+          "name": "Aligos Therapeutics, Inc. Common Stock",
+          "sector": "Healthcare",
+          "country": "US",
+          "floatM": 6.11,
+          "floatTier": "Low",
+          "floatSrc": "AE",
+          "fp": {
+            "hqCountry": "United States",
+            "hqCode": "US",
+            "incCountry": "United States",
+            "incCode": "US",
+            "shares": 6248478,
+            "sharesAsOf": "2026-11-03",
+            "float": 6198447,
+            "floatReliable": false,
+            "canSellNow": true,
+            "canSellHow": [
+              "shelf",
+              "resale"
+            ],
+            "canSellLine": "Form S-3 universal shelf ($400.00M left). Up to about $11.63M over the next 12 months.",
+            "otherDilution": "4.22M warrant shares can be exercised now (pre-funded)",
+            "pendingRegs": 0,
+            "dilutionRisk": "High",
+            "ratings": {
+              "offering": "Medium",
+              "overhead": "High",
+              "historical": "High",
+              "cash": "High"
+            },
+            "cashUsd": 31739000,
+            "netCashUsd": 21854621,
+            "cashAsOf": "2026-09-30",
+            "runwayMonths": 4.2,
+            "splits": [
+              {
+                "ratio": 25,
+                "direction": "reverse",
+                "effective": "2024-08-19"
+              }
+            ],
+            "deficiencyNotice": null,
+            "page": null,
+            "built": "2026-11-30 02:16 ET"
+          },
+          "marketCap": "$14M",
+          "riskBadges": [
+            "Float 6.11M"
+          ],
+          "sections": [
+            {
+              "title": "Why it ran",
+              "emoji": null,
+              "bullets": [
+                "No filings or news catalyst — social-driven",
+                "Float 6.11M + RelVol 354.6x"
+              ],
+              "prose": null
+            }
+          ],
+          "reasons": [
+            "No filings or news catalyst — social-driven",
+            "Float 6.11M + RelVol 354.6x"
+          ],
+          "insights": [],
+          "jmtNotes": [],
+          "tldr": [],
+          "prevClose": 1.49,
+          "open": 1.6,
+          "gapPct": 7.38,
+          "time": "regular session",
+          "session": "morning",
+          "high": 3.25,
+          "hodTimeExact": "11:22 AM ET",
+          "close": 2.26,
+          "fade": 30,
+          "fadeExact": 30.46,
+          "vwap": 2.5271,
+          "vsVwap": "below",
+          "pmHigh": null,
+          "volRaw": "32.9M",
+          "volDollar": 83178268,
+          "relVol": 354.6,
+          "avgVolM": 0.1,
+          "ssr": false,
+          "reverseSplit": null,
+          "newsHeadlines": [],
+          "newsItems": [],
+          "newsStatus": "none",
+          "themes": [],
+          "themeStatus": "nonews",
+          "exchange": "XNAS",
+          "tvSymbol": "NASDAQ:ALGS",
+          "newsSummary": null,
+          "bullFactors": [],
+          "bearFactors": [],
+          "setupGrade": null
+        },
+        {
+          "sym": "NXAT",
+          "hod": 113,
+          "hodExact": 113.87,
+          "news": [
+            "Nexus Advanced Technologies Inc. Appoints Cheng Sin Yi as Co-Chief Executive Officer"
+          ],
+          "tag": "SYMPATHY",
+          "name": "Nexus Advanced Technologies Inc. Ordinary Shares",
+          "sector": "Financial Services",
+          "country": "KY",
+          "floatM": 2.61,
+          "floatTier": "Micro",
+          "floatSrc": "FP",
+          "fp": {
+            "hqCountry": "Cayman Islands",
+            "hqCode": "KY",
+            "incCountry": "Cayman Islands",
+            "incCode": "KY",
+            "shares": 3236567,
+            "sharesAsOf": "2026-08-20",
+            "float": 2612200,
+            "floatReliable": true,
+            "canSellNow": false,
+            "canSellHow": [
+              "resale"
+            ],
+            "canSellLine": "Not today. Unconfirmed: D. Boral at-the-market program status unknown in the filings.",
+            "otherDilution": null,
+            "pendingRegs": 0,
+            "dilutionRisk": "Medium",
+            "ratings": {
+              "offering": "Low",
+              "overhead": "High",
+              "historical": "Medium",
+              "cash": "High"
+            },
+            "cashUsd": 5791724,
+            "netCashUsd": -35762118,
+            "cashAsOf": "2025-12-31",
+            "runwayMonths": 1.2,
+            "splits": [
+              {
+                "ratio": 30,
+                "direction": "reverse",
+                "effective": "2026-08-03"
+              }
+            ],
+            "deficiencyNotice": null,
+            "page": null,
+            "built": "2026-11-30 02:16 ET"
+          },
+          "marketCap": "$2M",
+          "riskBadges": [
+            "Float 2.61M"
+          ],
+          "sections": [
+            {
+              "title": "Why it ran",
+              "emoji": null,
+              "bullets": [
+                "No direct catalyst — sector/sympathy driven"
+              ],
+              "prose": null
+            }
+          ],
+          "reasons": [
+            "No direct catalyst — sector/sympathy driven"
+          ],
+          "insights": [],
+          "jmtNotes": [],
+          "tldr": [],
+          "prevClose": 0.424,
+          "open": 0.424,
+          "gapPct": 0.0,
+          "time": "regular session",
+          "session": "morning",
+          "high": 0.9068,
+          "hodTimeExact": "11:01 AM ET",
+          "close": 0.6448,
+          "fade": 28,
+          "fadeExact": 28.89,
+          "vwap": 0.7122,
+          "vsVwap": "below",
+          "pmHigh": 0.4243,
+          "volRaw": "133.1M",
+          "volDollar": 94759904,
+          "relVol": 7.1,
+          "avgVolM": 18.7,
+          "ssr": false,
+          "reverseSplit": null,
+          "newsHeadlines": [
+            "Nexus Advanced Technologies Inc. Appoints Cheng Sin Yi as Co-Chief Executive Officer"
+          ],
+          "newsItems": [
+            {
+              "title": "Nexus Advanced Technologies Inc. Appoints Cheng Sin Yi as Co-Chief Executive Officer",
+              "url": "https://www.stocktitan.net/news/NXAT/nexus-advanced-technologies-inc-appoints-cheng-sin-yi-as-co-chief-q525ltya21hz.html",
+              "publisher": "StockTitan",
+              "published_utc": "2026-11-25T21:00:00Z",
+              "source_type": "PR",
+              "rel": "after"
+            }
+          ],
+          "newsStatus": "ok",
+          "themes": [],
+          "themeStatus": "none",
+          "exchange": "XNAS",
+          "tvSymbol": "NASDAQ:NXAT",
+          "newsSummary": null,
+          "bullFactors": [],
+          "bearFactors": [],
+          "setupGrade": null
+        },
+        {
+          "sym": "TWG",
+          "hod": 104,
+          "hodExact": 104.68,
+          "news": [],
+          "tag": "NO-NEWS",
+          "name": "Top Wealth Group Holding Limited Class A Ordinary Shares",
+          "sector": "Consumer Defensive",
+          "country": "FR",
+          "floatM": 0.12,
+          "floatTier": "Nano",
+          "floatSrc": "AE",
+          "fp": {
+            "hqCountry": "France",
+            "hqCode": "FR",
+            "incCountry": "Cayman Islands",
+            "incCode": "KY",
+            "shares": 659133,
+            "sharesAsOf": "2026-10-26",
+            "float": 517347,
+            "floatReliable": false,
+            "canSellNow": true,
+            "canSellHow": [
+              "atm",
+              "resale"
+            ],
+            "canSellLine": "Chaince Securities at-the-market sales agreement ($200.00M left) (sells under shelf 333-296301, not on top of it); Form F-3 universal shelf. Up to about $200.00M over the next 12 months (the ATM sells under shelf 333-296301, not on top).",
+            "otherDilution": null,
+            "pendingRegs": 0,
+            "dilutionRisk": "High",
+            "ratings": {
+              "offering": "High",
+              "overhead": "High",
+              "historical": "High",
+              "cash": "Low"
+            },
+            "cashUsd": 295256,
+            "netCashUsd": 78455397,
+            "cashAsOf": "2026-06-30",
+            "runwayMonths": 190.8,
+            "splits": [
+              {
+                "ratio": 100,
+                "direction": "reverse",
+                "effective": "2026-10-26"
+              },
+              {
+                "ratio": 90,
+                "direction": "reverse",
+                "effective": "2025-07-21"
+              }
+            ],
+            "deficiencyNotice": null,
+            "page": null,
+            "built": "2026-11-30 02:16 ET"
+          },
+          "marketCap": "$1M",
+          "riskBadges": [
+            "Float 0.12M"
+          ],
+          "sections": [
+            {
+              "title": "Why it ran",
+              "emoji": null,
+              "bullets": [
+                "No filings or news catalyst — social-driven",
+                "Float 0.12M + RelVol 98.2x"
+              ],
+              "prose": null
+            }
+          ],
+          "reasons": [
+            "No filings or news catalyst — social-driven",
+            "Float 0.12M + RelVol 98.2x"
+          ],
+          "insights": [],
+          "jmtNotes": [],
+          "tldr": [],
+          "prevClose": 1.71,
+          "open": 1.71,
+          "gapPct": 0.0,
+          "time": "regular session",
+          "session": "afternoon",
+          "high": 3.5,
+          "hodTimeExact": "01:03 PM ET",
+          "close": 1.69,
+          "fade": 51,
+          "fadeExact": 51.71,
+          "vwap": 2.462,
+          "vsVwap": "below",
+          "pmHigh": null,
+          "volRaw": "8.0M",
+          "volDollar": 19764813,
+          "relVol": 98.2,
+          "avgVolM": 0.1,
+          "ssr": true,
+          "reverseSplit": "100:1",
+          "newsHeadlines": [],
+          "newsItems": [],
+          "newsStatus": "none",
+          "themes": [],
+          "themeStatus": "nonews",
+          "exchange": "XNAS",
+          "tvSymbol": "NASDAQ:TWG",
+          "newsSummary": null,
+          "bullFactors": [],
+          "bearFactors": [],
+          "setupGrade": null
+        },
+        {
+          "sym": "FCUV",
+          "hod": 89,
+          "hodExact": 89.7,
+          "news": [],
+          "tag": "NO-NEWS",
+          "name": "Focus Universal Inc. Common Stock",
+          "sector": "Technology",
+          "country": "US",
+          "floatM": 0.92,
+          "floatTier": "Nano",
+          "floatSrc": "AE",
+          "fp": {
+            "hqCountry": "United States",
+            "hqCode": "US",
+            "incCountry": "United States",
+            "incCode": "US",
+            "shares": 982012,
+            "sharesAsOf": "2026-11-10",
+            "float": 879774,
+            "floatReliable": false,
+            "canSellNow": false,
+            "canSellHow": [
+              "atm",
+              "resale"
+            ],
+            "canSellLine": "Not today: not eligible to use Form S-3 / F-3 (late periodic report), so the company can't use its shelf or ATM until it is current; about $2.10M raisable once eligible.",
+            "otherDilution": null,
+            "pendingRegs": 0,
+            "dilutionRisk": "Medium",
+            "ratings": {
+              "offering": "Medium",
+              "overhead": "Medium",
+              "historical": "High",
+              "cash": "Medium"
+            },
+            "cashUsd": 4440231,
+            "netCashUsd": -7231726,
+            "cashAsOf": "2026-09-30",
+            "runwayMonths": 12.7,
+            "splits": [
+              {
+                "ratio": 4,
+                "direction": "reverse",
+                "effective": "2026-06-23"
+              },
+              {
+                "ratio": 10,
+                "direction": "reverse",
+                "effective": "2026-02-09"
+              },
+              {
+                "ratio": 10,
+                "direction": "reverse",
+                "effective": "2025-01-31"
+              },
+              {
+                "ratio": 0.666667,
+                "direction": "forward",
+                "effective": "2023-03-24"
+              }
+            ],
+            "deficiencyNotice": null,
+            "page": null,
+            "built": "2026-11-30 02:16 ET"
+          },
+          "marketCap": "$6M",
+          "riskBadges": [
+            "Float 0.92M"
+          ],
+          "sections": [
+            {
+              "title": "Why it ran",
+              "emoji": null,
+              "bullets": [
+                "No direct catalyst — sector/sympathy driven"
+              ],
+              "prose": null
+            }
+          ],
+          "reasons": [
+            "No direct catalyst — sector/sympathy driven"
+          ],
+          "insights": [],
+          "jmtNotes": [],
+          "tldr": [],
+          "prevClose": 3.69,
+          "open": 3.63,
+          "gapPct": -1.63,
+          "time": "regular session",
+          "session": "afternoon",
+          "high": 7,
+          "hodTimeExact": "01:48 PM ET",
+          "close": 5.65,
+          "fade": 19,
+          "fadeExact": 19.29,
+          "vwap": 5.8108,
+          "vsVwap": "below",
+          "pmHigh": 3.62,
+          "volRaw": "9.4M",
+          "volDollar": 54650586,
+          "relVol": 1.5,
+          "avgVolM": 6.2,
+          "ssr": false,
+          "reverseSplit": null,
+          "newsHeadlines": [],
+          "newsItems": [],
+          "newsStatus": "none",
+          "themes": [],
+          "themeStatus": "nonews",
+          "exchange": "XNAS",
+          "tvSymbol": "NASDAQ:FCUV",
+          "newsSummary": null,
+          "bullFactors": [],
+          "bearFactors": [],
+          "setupGrade": null
+        },
+        {
+          "sym": "RADX",
+          "hod": 73,
+          "hodExact": 73.98,
+          "news": [
+            "Form 6-K"
+          ],
+          "tag": "COMPLIANCE",
+          "name": "Radiopharm Theranostics Limited American Depositary Shares",
+          "sector": "Healthcare",
+          "country": "AU",
+          "floatM": 13.28,
+          "floatTier": "Mid",
+          "floatSrc": "AE",
+          "fp": {
+            "hqCountry": "Australia",
+            "hqCode": "AU",
+            "incCountry": "Australia",
+            "incCode": "AU",
+            "shares": 4337549491,
+            "sharesAsOf": "2026-09-30",
+            "float": 4171071001,
+            "floatReliable": false,
+            "canSellNow": true,
+            "canSellHow": [
+              "atm",
+              "resale"
+            ],
+            "canSellLine": "Leerink Partners ATM (ADSs) ($9.30M left) (sells under shelf 333-292178, not on top of it); F-3 universal shelf (ADSs/warrants) ($45.95M left). Up to about $4.10M over the next 12 months (the ATM sells under shelf 333-292178, not on top).",
+            "otherDilution": null,
+            "pendingRegs": 0,
+            "dilutionRisk": "Medium",
+            "ratings": {
+              "offering": "Medium",
+              "overhead": "Low",
+              "historical": "Medium",
+              "cash": "High"
+            },
+            "cashUsd": 4138074,
+            "netCashUsd": null,
+            "cashAsOf": "2026-06-30",
+            "runwayMonths": 0.2,
+            "splits": [],
+            "deficiencyNotice": null,
+            "page": null,
+            "built": "2026-11-30 02:16 ET"
+          },
+          "marketCap": "$3.5B",
+          "riskBadges": [],
+          "sections": [
+            {
+              "title": "Why it ran",
+              "emoji": null,
+              "bullets": [
+                "No filings or news catalyst — social-driven",
+                "Float 13.28M + RelVol 94.2x"
+              ],
+              "prose": null
+            }
+          ],
+          "reasons": [
+            "No filings or news catalyst — social-driven",
+            "Float 13.28M + RelVol 94.2x"
+          ],
+          "insights": [],
+          "jmtNotes": [],
+          "tldr": [],
+          "prevClose": 0.5,
+          "open": 0.5685,
+          "gapPct": 13.7,
+          "time": "regular session",
+          "session": "after-hours",
+          "high": 0.8699,
+          "hodTimeExact": "04:49 PM ET",
+          "close": 0.81,
+          "fade": 6,
+          "fadeExact": 6.89,
+          "vwap": 0.6729,
+          "vsVwap": "above",
+          "pmHigh": null,
+          "volRaw": "4.6M",
+          "volDollar": 3082708,
+          "relVol": 94.2,
+          "avgVolM": 0.0,
+          "ssr": true,
+          "reverseSplit": null,
+          "newsHeadlines": [
+            "Form 6-K"
+          ],
+          "newsItems": [
+            {
+              "title": "Form 6-K",
+              "url": "https://www.sec.gov/Archives/edgar/data/1949257/000121390026123924/ea0313548-6k_radiopharm.htm",
+              "publisher": "SEC EDGAR",
+              "published_utc": "2026-11-25T21:00:00Z",
+              "source_type": "SEC",
+              "form": "6-K",
+              "rel": "after"
+            }
+          ],
+          "newsStatus": "ok",
+          "themes": [],
+          "themeStatus": "none",
+          "exchange": "XNAS",
+          "tvSymbol": "NASDAQ:RADX",
+          "newsSummary": null,
+          "bullFactors": [],
+          "bearFactors": [],
+          "setupGrade": null
+        }
+      ],
+      "hod": 176,
+      "fade": 32,
+      "hodTime": "regular session",
+      "theme": "Active Tape",
+      "note": "BGLC led +176.27% (22% fade). 2/10 held <20% fade. news: BGLC — \"BioNexus Authorizes $2 Million Share Repurchase Program\".",
       "aiSummary": null
     },
     {
