@@ -1,7 +1,7 @@
 {
   "schema": "heat-gauge.v1",
-  "exportedAt": "2026-11-30T14:11:34.792553Z",
-  "count": 10359,
+  "exportedAt": "2026-12-01T13:44:37.117900Z",
+  "count": 10369,
   "thresholds": {
     "hodHot": 150,
     "hodNeutralLo": 100,
@@ -9,6 +9,1368 @@
     "fadeCold": 40
   },
   "entries": [
+    {
+      "date": "2026-11-30",
+      "runners": [
+        {
+          "sym": "RETO",
+          "hod": 298,
+          "hodExact": 298.18,
+          "news": [],
+          "tag": "NO-NEWS",
+          "name": "ReTo Eco-Solutions, Inc. Class A Shares",
+          "sector": "Basic Materials",
+          "country": "CN",
+          "floatM": 0.0,
+          "floatTier": "Nano",
+          "floatSrc": "FP",
+          "fp": {
+            "hqCountry": "China",
+            "hqCode": "CN",
+            "incCountry": "British Virgin Islands",
+            "incCode": "VG",
+            "shares": 5834,
+            "sharesAsOf": "2026-09-25",
+            "float": 4271,
+            "floatReliable": true,
+            "canSellNow": true,
+            "canSellHow": [
+              "shelf",
+              "resale"
+            ],
+            "canSellLine": null,
+            "otherDilution": "734 shares from convertibles can convert now 37.1K more resellable from Dec 12, 2026 (Rule 144) A private placement needs no registration",
+            "pendingRegs": 0,
+            "dilutionRisk": "High",
+            "ratings": {
+              "offering": "High",
+              "overhead": "High",
+              "historical": "High",
+              "cash": "High"
+            },
+            "cashUsd": 16275,
+            "netCashUsd": -247461,
+            "cashAsOf": "2026-06-30",
+            "runwayMonths": -4.4,
+            "splits": [
+              {
+                "ratio": 8,
+                "direction": "reverse",
+                "effective": "2026-11-02"
+              },
+              {
+                "ratio": 20,
+                "direction": "reverse",
+                "effective": "2026-10-02"
+              },
+              {
+                "ratio": 4,
+                "direction": "reverse",
+                "effective": "2026-05-18"
+              },
+              {
+                "ratio": 5,
+                "direction": "reverse",
+                "effective": "2025-11-03"
+              },
+              {
+                "ratio": 10,
+                "direction": "reverse",
+                "effective": "2024-03-01"
+              }
+            ],
+            "deficiencyNotice": null,
+            "page": null,
+            "built": "2026-11-30 21:58 ET"
+          },
+          "marketCap": "$0M",
+          "riskBadges": [],
+          "sections": [
+            {
+              "title": "Why it ran",
+              "emoji": null,
+              "bullets": [
+                "No direct catalyst — sector/sympathy driven"
+              ],
+              "prose": null
+            }
+          ],
+          "reasons": [
+            "No direct catalyst — sector/sympathy driven"
+          ],
+          "insights": [],
+          "jmtNotes": [],
+          "tldr": [],
+          "prevClose": 5.48,
+          "open": 5.41,
+          "gapPct": -1.28,
+          "time": "regular session",
+          "session": "afternoon",
+          "high": 21.82,
+          "hodTimeExact": "02:17 PM ET",
+          "close": 11.85,
+          "fade": 45,
+          "fadeExact": 45.69,
+          "vwap": 12.8369,
+          "vsVwap": "below",
+          "pmHigh": 5.03,
+          "volRaw": "31.2M",
+          "volDollar": 400242167,
+          "relVol": 23.2,
+          "avgVolM": 1.3,
+          "ssr": false,
+          "reverseSplit": "8:1",
+          "newsHeadlines": [],
+          "newsItems": [],
+          "newsStatus": "none",
+          "themes": [
+            {
+              "theme": "China Rig",
+              "confidence": 0.95,
+              "uncertain": false
+            }
+          ],
+          "themeStatus": "ok",
+          "exchange": "XNAS",
+          "tvSymbol": "NASDAQ:RETO",
+          "newsSummary": null,
+          "bullFactors": [],
+          "bearFactors": [],
+          "setupGrade": null
+        },
+        {
+          "sym": "SLGL",
+          "hod": 255,
+          "hodExact": 255.97,
+          "news": [
+            "Form 6-K",
+            "Sol-Gel Technologies Announces Positive Top-Line Results from Pivotal Phase 3 Clinical Trial of SGT-610 (Patidegib Gel, 2%) in Gorlin Syndrome",
+            "Sol-Gel Technologies to Host Conference Call to Discuss Top-Line Results from Pivotal Phase 3 Clinical Trial of SGT-610 in Gorlin Syndrome"
+          ],
+          "tag": "PHASE-3",
+          "name": "Sol-Gel Technologies Ltd. Ordinary Shares",
+          "sector": "Unknown",
+          "country": "IL",
+          "floatM": 0.71,
+          "floatTier": "Nano",
+          "floatSrc": "FP",
+          "fp": {
+            "hqCountry": "Israel",
+            "hqCode": "IL",
+            "incCountry": "Israel",
+            "incCode": "IL",
+            "shares": 3273999,
+            "sharesAsOf": "2026-10-06",
+            "float": 711818,
+            "floatReliable": true,
+            "canSellNow": true,
+            "canSellHow": [
+              "shelf",
+              "resale"
+            ],
+            "canSellLine": "Form F-3 universal shelf ($86.94M left). Up to about $86.94M over the next 12 months.",
+            "otherDilution": null,
+            "pendingRegs": 0,
+            "dilutionRisk": "Low",
+            "ratings": {
+              "offering": "High",
+              "overhead": "Low",
+              "historical": "Low",
+              "cash": "Low"
+            },
+            "cashUsd": 44418000,
+            "netCashUsd": 41653938,
+            "cashAsOf": "2026-09-30",
+            "runwayMonths": 30.2,
+            "splits": [
+              {
+                "ratio": 10,
+                "direction": "reverse",
+                "effective": "2025-05-05"
+              }
+            ],
+            "deficiencyNotice": null,
+            "page": null,
+            "built": "2026-11-30 21:58 ET"
+          },
+          "marketCap": "$635M",
+          "riskBadges": [
+            "Float 0.71M"
+          ],
+          "sections": [
+            {
+              "title": "Why it ran",
+              "emoji": null,
+              "bullets": [
+                "Material news catalyst from credible publisher",
+                "Clean capital structure — no active ATM/shelf/ITM warrants"
+              ],
+              "prose": null
+            }
+          ],
+          "reasons": [
+            "Material news catalyst from credible publisher",
+            "Clean capital structure — no active ATM/shelf/ITM warrants"
+          ],
+          "insights": [],
+          "jmtNotes": [],
+          "tldr": [],
+          "prevClose": 54.78,
+          "open": 169.925,
+          "gapPct": 210.2,
+          "time": "premarket",
+          "session": "premarket",
+          "high": 195,
+          "hodTimeExact": "08:38 AM ET",
+          "close": 193.84,
+          "fade": 0,
+          "fadeExact": 0.59,
+          "vwap": 176.4138,
+          "vsVwap": "above",
+          "pmHigh": 240,
+          "volRaw": "2.6M",
+          "volDollar": 464162526,
+          "relVol": 63.2,
+          "avgVolM": 0.0,
+          "ssr": false,
+          "reverseSplit": null,
+          "newsHeadlines": [
+            "Form 6-K",
+            "Sol-Gel Technologies Announces Positive Top-Line Results from Pivotal Phase 3 Clinical Trial of SGT-610 (Patidegib Gel, 2%) in Gorlin Syndrome",
+            "Sol-Gel Technologies to Host Conference Call to Discuss Top-Line Results from Pivotal Phase 3 Clinical Trial of SGT-610 in Gorlin Syndrome"
+          ],
+          "newsItems": [
+            {
+              "title": "Form 6-K",
+              "url": "https://www.sec.gov/Archives/edgar/data/1684693/000117891326005420/zk2636509.htm",
+              "publisher": "SEC EDGAR",
+              "published_utc": "2026-11-30T21:00:00Z",
+              "source_type": "SEC",
+              "form": "6-K",
+              "rel": "after"
+            },
+            {
+              "title": "Sol-Gel Technologies Announces Positive Top-Line Results from Pivotal Phase 3 Clinical Trial of SGT-610 (Patidegib Gel, 2%) in Gorlin Syndrome",
+              "url": "https://www.stocktitan.net/news/SLGL/sol-gel-technologies-announces-positive-top-line-results-from-mrrl12nk0oiv.html",
+              "publisher": "StockTitan",
+              "published_utc": "2026-11-30T12:00:00Z",
+              "source_type": "PR",
+              "rel": "before"
+            },
+            {
+              "title": "Sol-Gel Technologies to Host Conference Call to Discuss Top-Line Results from Pivotal Phase 3 Clinical Trial of SGT-610 in Gorlin Syndrome",
+              "url": "https://www.stocktitan.net/news/SLGL/sol-gel-technologies-to-host-conference-call-to-discuss-top-line-r0gp8xc4izav.html",
+              "publisher": "StockTitan",
+              "published_utc": "2026-11-27T18:30:00Z",
+              "source_type": "PR",
+              "rel": "before"
+            }
+          ],
+          "newsStatus": "ok",
+          "themes": [
+            {
+              "theme": "Biotech-Clinical",
+              "confidence": 0.95,
+              "uncertain": false
+            },
+            {
+              "theme": "Medical Device",
+              "confidence": 0.6,
+              "uncertain": false
+            }
+          ],
+          "themeStatus": "ok",
+          "exchange": "XNAS",
+          "tvSymbol": "NASDAQ:SLGL",
+          "newsSummary": null,
+          "bullFactors": [],
+          "bearFactors": [],
+          "setupGrade": null
+        },
+        {
+          "sym": "CIRC",
+          "hod": 214,
+          "hodExact": 214.33,
+          "news": [
+            "Form 8-K",
+            "Circle8 Group Completes Transformational Financial Restructuring, Resolving Approximately $173 Million In Legacy Debt and Obligations",
+            "Form 10-Q",
+            "Circle8 Group Reports Record Third-Quarter Revenue of $321.7 Million and Advances Balance-Sheet Restructuring"
+          ],
+          "tag": "BANKRUPTCY",
+          "name": "Circle8 Group, Inc. Common Stock",
+          "sector": "Healthcare",
+          "country": "US",
+          "floatM": 70.94,
+          "floatTier": "Mega Thick",
+          "floatSrc": "FP",
+          "fp": {
+            "hqCountry": "United States",
+            "hqCode": "US",
+            "incCountry": "United States",
+            "incCode": "US",
+            "shares": 117608649,
+            "sharesAsOf": "2026-11-13",
+            "float": 70942749,
+            "floatReliable": true,
+            "canSellNow": true,
+            "canSellHow": [
+              "shelf",
+              "resale"
+            ],
+            "canSellLine": "$30.00M ATM from 2025-12-05 ($30.00M left); Universal shelf S-3 (replacement for 333-268319) ($250.00M left). Up to about $250.00M over the next 12 months (ATM sales come out of the shelf room, not on top).",
+            "otherDilution": "4.10M shares from convertibles can convert now A private placement needs no registration",
+            "pendingRegs": 0,
+            "dilutionRisk": "High",
+            "ratings": {
+              "offering": "High",
+              "overhead": "Medium",
+              "historical": "High",
+              "cash": "Medium"
+            },
+            "cashUsd": 20464755,
+            "netCashUsd": -713248237,
+            "cashAsOf": "2026-09-30",
+            "runwayMonths": 7.8,
+            "splits": [
+              {
+                "ratio": 40,
+                "direction": "reverse",
+                "effective": "2023-08-31"
+              }
+            ],
+            "deficiencyNotice": "2026-08-13",
+            "page": null,
+            "built": "2026-11-30 21:58 ET"
+          },
+          "marketCap": "$42M",
+          "riskBadges": [],
+          "sections": [
+            {
+              "title": "Why it ran",
+              "emoji": null,
+              "bullets": [
+                "No direct catalyst — sector/sympathy driven"
+              ],
+              "prose": null
+            }
+          ],
+          "reasons": [
+            "No direct catalyst — sector/sympathy driven"
+          ],
+          "insights": [],
+          "jmtNotes": [],
+          "tldr": [],
+          "prevClose": 0.1368,
+          "open": 0.15,
+          "gapPct": 9.65,
+          "time": "regular session",
+          "session": "afternoon",
+          "high": 0.43,
+          "hodTimeExact": "12:57 PM ET",
+          "close": 0.36,
+          "fade": 16,
+          "fadeExact": 16.28,
+          "vwap": 0.3115,
+          "vsVwap": "above",
+          "pmHigh": 0.1865,
+          "volRaw": "640.3M",
+          "volDollar": 199439822,
+          "relVol": 1492.8,
+          "avgVolM": 0.4,
+          "ssr": false,
+          "reverseSplit": null,
+          "newsHeadlines": [
+            "Form 8-K",
+            "Circle8 Group Completes Transformational Financial Restructuring, Resolving Approximately $173 Million In Legacy Debt and Obligations",
+            "Form 10-Q",
+            "Circle8 Group Reports Record Third-Quarter Revenue of $321.7 Million and Advances Balance-Sheet Restructuring"
+          ],
+          "newsItems": [
+            {
+              "title": "Form 8-K",
+              "url": "https://www.sec.gov/Archives/edgar/data/1605888/000121390026124626/ea0313817-8k_circle8.htm",
+              "publisher": "SEC EDGAR",
+              "published_utc": "2026-11-30T21:00:00Z",
+              "source_type": "SEC",
+              "form": "8-K",
+              "rel": "after"
+            },
+            {
+              "title": "Circle8 Group Completes Transformational Financial Restructuring, Resolving Approximately $173 Million In Legacy Debt and Obligations",
+              "url": "https://www.stocktitan.net/news/CIRC/circle8-group-completes-transformational-financial-restructuring-4r6833vwuaqp.html",
+              "publisher": "StockTitan",
+              "published_utc": "2026-11-30T11:00:00Z",
+              "source_type": "PR",
+              "rel": "before"
+            },
+            {
+              "title": "Form 10-Q",
+              "url": "https://www.sec.gov/Archives/edgar/data/1605888/000160588826000062/altn-20260930.htm",
+              "publisher": "SEC EDGAR",
+              "published_utc": "2026-11-23T21:00:00Z",
+              "source_type": "SEC",
+              "form": "10-Q",
+              "rel": "before"
+            },
+            {
+              "title": "Circle8 Group Reports Record Third-Quarter Revenue of $321.7 Million and Advances Balance-Sheet Restructuring",
+              "url": "https://www.stocktitan.net/news/CIRC/circle8-group-reports-record-third-quarter-revenue-of-321-7-million-i0ykb3vbs726.html",
+              "publisher": "StockTitan",
+              "published_utc": "2026-11-23T13:00:00Z",
+              "source_type": "PR",
+              "rel": "before"
+            }
+          ],
+          "newsStatus": "ok",
+          "themes": [
+            {
+              "theme": "Medical Device",
+              "confidence": 0.6,
+              "uncertain": false
+            }
+          ],
+          "themeStatus": "ok",
+          "exchange": "XNAS",
+          "tvSymbol": "NASDAQ:CIRC",
+          "newsSummary": null,
+          "bullFactors": [],
+          "bearFactors": [],
+          "setupGrade": null
+        },
+        {
+          "sym": "BGL",
+          "hod": 146,
+          "hodExact": 146.99,
+          "news": [
+            "Blue Gold Advances Strategic Roadmap with Revenue Generation from Commodity Trading Strategy and Acquisitions",
+            "Blue Gold and Current Technology Partner to Bring Agentic AI Payments to Blue Gold’s Gold-Powered Banking App",
+            "Form 6-K",
+            "Blue Gold Signs Non-Binding LOI to Acquire Established London-Based International Commodity Trading Business to Build Global Trading Platform",
+            "Blue Gold Shareholders Approve Resolutions at Extraordinary General Meeting"
+          ],
+          "tag": "ACQUISITION",
+          "name": "Blue Gold Limited Class A Ordinary Shares",
+          "sector": "Basic Materials",
+          "country": "KY",
+          "floatM": 29.27,
+          "floatTier": "Thick",
+          "floatSrc": "FP",
+          "fp": {
+            "hqCountry": "Cayman Islands",
+            "hqCode": "KY",
+            "incCountry": "Cayman Islands",
+            "incCode": "KY",
+            "shares": 54801723,
+            "sharesAsOf": "2026-10-14",
+            "float": 29270249,
+            "floatReliable": true,
+            "canSellNow": true,
+            "canSellHow": [
+              "shelf",
+              "resale"
+            ],
+            "canSellLine": null,
+            "otherDilution": "13.93M shares from convertibles can convert now A private placement needs no registration",
+            "pendingRegs": 0,
+            "dilutionRisk": "Medium",
+            "ratings": {
+              "offering": "Medium",
+              "overhead": "Low",
+              "historical": "Medium",
+              "cash": "High"
+            },
+            "cashUsd": 601006,
+            "netCashUsd": -9303953,
+            "cashAsOf": "2026-06-30",
+            "runwayMonths": -4.4,
+            "splits": [],
+            "deficiencyNotice": null,
+            "page": null,
+            "built": "2026-11-30 21:58 ET"
+          },
+          "marketCap": "$10M",
+          "riskBadges": [],
+          "sections": [
+            {
+              "title": "Why it ran",
+              "emoji": null,
+              "bullets": [
+                "Material news catalyst from credible publisher",
+                "Clean capital structure — no active ATM/shelf/ITM warrants"
+              ],
+              "prose": null
+            }
+          ],
+          "reasons": [
+            "Material news catalyst from credible publisher",
+            "Clean capital structure — no active ATM/shelf/ITM warrants"
+          ],
+          "insights": [],
+          "jmtNotes": [],
+          "tldr": [],
+          "prevClose": 0.0879,
+          "open": 0.084,
+          "gapPct": -4.44,
+          "time": "premarket",
+          "session": "premarket",
+          "high": 0.2171,
+          "hodTimeExact": "06:03 AM ET",
+          "close": 0.1743,
+          "fade": 19,
+          "fadeExact": 19.71,
+          "vwap": 0.1507,
+          "vsVwap": "above",
+          "pmHigh": 0.1407,
+          "volRaw": "362.0M",
+          "volDollar": 54547421,
+          "relVol": 48.9,
+          "avgVolM": 7.4,
+          "ssr": true,
+          "reverseSplit": null,
+          "newsHeadlines": [
+            "Blue Gold Advances Strategic Roadmap with Revenue Generation from Commodity Trading Strategy and Acquisitions",
+            "Blue Gold and Current Technology Partner to Bring Agentic AI Payments to Blue Gold’s Gold-Powered Banking App",
+            "Form 6-K",
+            "Blue Gold Signs Non-Binding LOI to Acquire Established London-Based International Commodity Trading Business to Build Global Trading Platform",
+            "Blue Gold Shareholders Approve Resolutions at Extraordinary General Meeting"
+          ],
+          "newsItems": [
+            {
+              "title": "Blue Gold Advances Strategic Roadmap with Revenue Generation from Commodity Trading Strategy and Acquisitions",
+              "url": "https://www.stocktitan.net/news/BGL/blue-gold-advances-strategic-roadmap-with-revenue-generation-from-e7fun503gzry.html",
+              "publisher": "StockTitan",
+              "published_utc": "2026-11-30T13:00:00Z",
+              "source_type": "PR",
+              "rel": "after"
+            },
+            {
+              "title": "Blue Gold and Current Technology Partner to Bring Agentic AI Payments to Blue Gold’s Gold-Powered Banking App",
+              "url": "https://www.stocktitan.net/news/BGL/blue-gold-and-current-technology-partner-to-bring-agentic-ai-yh6yiu4pb6me.html",
+              "publisher": "StockTitan",
+              "published_utc": "2026-11-27T14:00:00Z",
+              "source_type": "PR",
+              "rel": "before"
+            },
+            {
+              "title": "Form 6-K",
+              "url": "https://www.sec.gov/Archives/edgar/data/2019435/000121390026124192/ea0312882-6k_blue.htm",
+              "publisher": "SEC EDGAR",
+              "published_utc": "2026-11-25T21:00:00Z",
+              "source_type": "SEC",
+              "form": "6-K",
+              "rel": "before"
+            },
+            {
+              "title": "Blue Gold Signs Non-Binding LOI to Acquire Established London-Based International Commodity Trading Business to Build Global Trading Platform",
+              "url": "https://www.stocktitan.net/news/BGL/blue-gold-signs-non-binding-loi-to-acquire-established-london-based-rc2i8081w5wq.html",
+              "publisher": "StockTitan",
+              "published_utc": "2026-11-25T12:00:00Z",
+              "source_type": "PR",
+              "rel": "before"
+            },
+            {
+              "title": "Blue Gold Shareholders Approve Resolutions at Extraordinary General Meeting",
+              "url": "https://www.stocktitan.net/news/BGL/blue-gold-shareholders-approve-resolutions-at-extraordinary-general-ai6skwuk0l1r.html",
+              "publisher": "StockTitan",
+              "published_utc": "2026-11-24T18:40:00Z",
+              "source_type": "PR",
+              "rel": "before"
+            }
+          ],
+          "newsStatus": "ok",
+          "themes": [
+            {
+              "theme": "Gold/Silver",
+              "confidence": 0.95,
+              "uncertain": false
+            },
+            {
+              "theme": "Fintech/Payments",
+              "confidence": 0.7,
+              "uncertain": false
+            },
+            {
+              "theme": "AI",
+              "confidence": 0.6,
+              "uncertain": false
+            }
+          ],
+          "themeStatus": "ok",
+          "exchange": "XNAS",
+          "tvSymbol": "NASDAQ:BGL",
+          "newsSummary": null,
+          "bullFactors": [],
+          "bearFactors": [],
+          "setupGrade": null
+        },
+        {
+          "sym": "APUS",
+          "hod": 115,
+          "hodExact": 115.38,
+          "news": [
+            "MindWave Innovations Signs Agreement with Digital Prizm to Build and Operate VishwasChain for Humanoid Robots",
+            "Form 8-K",
+            "MindWave Innovations Inc., a subsidiary of Apimeds Pharmaceuticals US (NYSE American: APUS) Powers Over $25 Million USD in Insured ALCI Ecosystem Credits, Launched at UN Climate Conference COP31"
+          ],
+          "tag": "CONTRACT",
+          "name": "Apimeds Pharmaceuticals US, Inc.",
+          "sector": "Healthcare",
+          "country": "US",
+          "floatM": 1.22,
+          "floatTier": "Micro",
+          "floatSrc": "FP",
+          "fp": {
+            "hqCountry": "United States",
+            "hqCode": "US",
+            "incCountry": "United States",
+            "incCode": "US",
+            "shares": 2197626,
+            "sharesAsOf": "2026-11-24",
+            "float": 1217208,
+            "floatReliable": true,
+            "canSellNow": false,
+            "canSellHow": [],
+            "canSellLine": "Not today. Nothing registered is effective or pending.",
+            "otherDilution": "8.54M shares from convertibles can convert now A private placement needs no registration",
+            "pendingRegs": 0,
+            "dilutionRisk": "Medium",
+            "ratings": {
+              "offering": "Low",
+              "overhead": "High",
+              "historical": "Medium",
+              "cash": "Low"
+            },
+            "cashUsd": 150441385,
+            "netCashUsd": 139056131,
+            "cashAsOf": "2026-09-30",
+            "runwayMonths": 168.2,
+            "splits": [
+              {
+                "ratio": 10,
+                "direction": "reverse",
+                "effective": "2026-07-24"
+              }
+            ],
+            "deficiencyNotice": "2026-04-22",
+            "page": null,
+            "built": "2026-11-30 21:58 ET"
+          },
+          "marketCap": "$9M",
+          "riskBadges": [
+            "Float 1.22M"
+          ],
+          "sections": [
+            {
+              "title": "Why it ran",
+              "emoji": null,
+              "bullets": [
+                "No direct catalyst — sector/sympathy driven"
+              ],
+              "prose": null
+            }
+          ],
+          "reasons": [
+            "No direct catalyst — sector/sympathy driven"
+          ],
+          "insights": [],
+          "jmtNotes": [],
+          "tldr": [],
+          "prevClose": 2.34,
+          "open": 2.67,
+          "gapPct": 14.1,
+          "time": "regular session",
+          "session": "morning",
+          "high": 5.0399,
+          "hodTimeExact": "10:50 AM ET",
+          "close": 4.22,
+          "fade": 16,
+          "fadeExact": 16.27,
+          "vwap": 4.0903,
+          "vsVwap": "above",
+          "pmHigh": 2.8745,
+          "volRaw": "27.1M",
+          "volDollar": 110683788,
+          "relVol": 11.1,
+          "avgVolM": 2.4,
+          "ssr": true,
+          "reverseSplit": null,
+          "newsHeadlines": [
+            "MindWave Innovations Signs Agreement with Digital Prizm to Build and Operate VishwasChain for Humanoid Robots",
+            "Form 8-K",
+            "MindWave Innovations Inc., a subsidiary of Apimeds Pharmaceuticals US (NYSE American: APUS) Powers Over $25 Million USD in Insured ALCI Ecosystem Credits, Launched at UN Climate Conference COP31"
+          ],
+          "newsItems": [
+            {
+              "title": "MindWave Innovations Signs Agreement with Digital Prizm to Build and Operate VishwasChain for Humanoid Robots",
+              "url": "https://www.stocktitan.net/news/APUS/mind-wave-innovations-signs-agreement-with-digital-prizm-to-build-juzx873ftphb.html",
+              "publisher": "StockTitan",
+              "published_utc": "2026-11-29T23:00:00Z",
+              "source_type": "PR",
+              "rel": "before"
+            },
+            {
+              "title": "Form 8-K",
+              "url": "https://www.sec.gov/Archives/edgar/data/1894525/000121390026123285/ea0313265-8k_apimeds.htm",
+              "publisher": "SEC EDGAR",
+              "published_utc": "2026-11-24T21:00:00Z",
+              "source_type": "SEC",
+              "form": "8-K",
+              "rel": "before"
+            },
+            {
+              "title": "MindWave Innovations Inc., a subsidiary of Apimeds Pharmaceuticals US (NYSE American: APUS) Powers Over $25 Million USD in Insured ALCI Ecosystem Credits, Launched at UN Climate Conference COP31",
+              "url": "https://www.stocktitan.net/news/APUS/mind-wave-innovations-inc-a-subsidiary-of-apimeds-pharmaceuticals-us-qw85wytadwl1.html",
+              "publisher": "StockTitan",
+              "published_utc": "2026-11-23T21:14:00Z",
+              "source_type": "PR",
+              "rel": "before"
+            }
+          ],
+          "newsStatus": "ok",
+          "themes": [
+            {
+              "theme": "Robotics",
+              "confidence": 0.85,
+              "uncertain": false
+            },
+            {
+              "theme": "AI",
+              "confidence": 0.6,
+              "uncertain": false
+            }
+          ],
+          "themeStatus": "ok",
+          "exchange": "XASE",
+          "tvSymbol": "AMEX:APUS",
+          "newsSummary": null,
+          "bullFactors": [],
+          "bearFactors": [],
+          "setupGrade": null
+        },
+        {
+          "sym": "AEHL",
+          "hod": 98,
+          "hodExact": 98.22,
+          "news": [],
+          "tag": "NO-NEWS",
+          "name": "Antelope Enterprise Holdings Limited Class A Ordinary Shares",
+          "sector": "Basic Materials",
+          "country": "US",
+          "floatM": 1.46,
+          "floatTier": "Micro",
+          "floatSrc": "AE",
+          "fp": {
+            "hqCountry": "United States",
+            "hqCode": "US",
+            "incCountry": "British Virgin Islands",
+            "incCode": "VG",
+            "shares": 19014856,
+            "sharesAsOf": "2026-10-01",
+            "float": 1459359,
+            "floatReliable": false,
+            "canSellNow": true,
+            "canSellHow": [
+              "atm",
+              "resale"
+            ],
+            "canSellLine": "Form F-3 universal shelf ($12.59M left); D. Boral Capital at-the-market sales agreement ($100.00M left) (sells under shelf 333-295047, not on top of it). Up to about $12.59M over the next 12 months (the ATM sells under shelf 333-295047, not on top).",
+            "otherDilution": "A private placement needs no registration",
+            "pendingRegs": 0,
+            "dilutionRisk": "Medium",
+            "ratings": {
+              "offering": "Medium",
+              "overhead": "High",
+              "historical": "High",
+              "cash": "Low"
+            },
+            "cashUsd": 1778000,
+            "netCashUsd": 31485377,
+            "cashAsOf": "2026-03-31",
+            "runwayMonths": 306.7,
+            "splits": [
+              {
+                "ratio": 16,
+                "direction": "reverse",
+                "effective": "2026-08-10"
+              },
+              {
+                "ratio": 6,
+                "direction": "reverse",
+                "effective": "2026-03-05"
+              },
+              {
+                "ratio": 40,
+                "direction": "reverse",
+                "effective": "2025-04-04"
+              }
+            ],
+            "deficiencyNotice": null,
+            "page": null,
+            "built": "2026-11-30 21:58 ET"
+          },
+          "marketCap": "$247M",
+          "riskBadges": [
+            "Float 1.46M"
+          ],
+          "sections": [
+            {
+              "title": "Why it ran",
+              "emoji": null,
+              "bullets": [
+                "No direct catalyst — sector/sympathy driven"
+              ],
+              "prose": null
+            }
+          ],
+          "reasons": [
+            "No direct catalyst — sector/sympathy driven"
+          ],
+          "insights": [],
+          "jmtNotes": [],
+          "tldr": [],
+          "prevClose": 12.9,
+          "open": 18.51,
+          "gapPct": 43.49,
+          "time": "regular session",
+          "session": "morning",
+          "high": 25.57,
+          "hodTimeExact": "10:39 AM ET",
+          "close": 13,
+          "fade": 49,
+          "fadeExact": 49.16,
+          "vwap": 19.4414,
+          "vsVwap": "below",
+          "pmHigh": 20.96,
+          "volRaw": "9.0M",
+          "volDollar": 174739886,
+          "relVol": 4.6,
+          "avgVolM": 2.0,
+          "ssr": false,
+          "reverseSplit": null,
+          "newsHeadlines": [],
+          "newsItems": [],
+          "newsStatus": "none",
+          "themes": [],
+          "themeStatus": "nonews",
+          "exchange": "XNAS",
+          "tvSymbol": "NASDAQ:AEHL",
+          "newsSummary": null,
+          "bullFactors": [],
+          "bearFactors": [],
+          "setupGrade": null
+        },
+        {
+          "sym": "HCAI",
+          "hod": 89,
+          "hodExact": 89.58,
+          "news": [],
+          "tag": "NO-NEWS",
+          "name": "Huachen AI Parking Management Technology Holding Co., Ltd. Ordinary Shares",
+          "sector": "Industrials",
+          "country": "CN",
+          "floatM": 0.54,
+          "floatTier": "Nano",
+          "floatSrc": "FP",
+          "fp": {
+            "hqCountry": "China",
+            "hqCode": "CN",
+            "incCountry": null,
+            "incCode": null,
+            "shares": 566645,
+            "sharesAsOf": "2026-11-03",
+            "float": 535060,
+            "floatReliable": true,
+            "canSellNow": false,
+            "canSellHow": [],
+            "canSellLine": "Form F-3 universal shelf ($197.25M left). Up to about $2.15M over the next 12 months.",
+            "otherDilution": null,
+            "pendingRegs": 0,
+            "dilutionRisk": "Medium",
+            "ratings": {
+              "offering": "Low",
+              "overhead": "Medium",
+              "historical": "High",
+              "cash": "Low"
+            },
+            "cashUsd": 61896,
+            "netCashUsd": 13675896,
+            "cashAsOf": "2026-06-30",
+            "runwayMonths": null,
+            "splits": [
+              {
+                "ratio": 20,
+                "direction": "reverse",
+                "effective": "2026-10-23"
+              },
+              {
+                "ratio": 30,
+                "direction": "reverse",
+                "effective": "2026-04-13"
+              }
+            ],
+            "deficiencyNotice": null,
+            "page": null,
+            "built": "2026-11-30 21:58 ET"
+          },
+          "marketCap": "$2M",
+          "riskBadges": [
+            "Float 0.54M"
+          ],
+          "sections": [
+            {
+              "title": "Why it ran",
+              "emoji": null,
+              "bullets": [
+                "No filings or news catalyst — social-driven",
+                "Float 0.54M + RelVol 1496.8x"
+              ],
+              "prose": null
+            }
+          ],
+          "reasons": [
+            "No filings or news catalyst — social-driven",
+            "Float 0.54M + RelVol 1496.8x"
+          ],
+          "insights": [],
+          "jmtNotes": [],
+          "tldr": [],
+          "prevClose": 2.4,
+          "open": 4.44,
+          "gapPct": 85.0,
+          "time": "premarket",
+          "session": "premarket",
+          "high": 4.55,
+          "hodTimeExact": "09:28 AM ET",
+          "close": 3.7,
+          "fade": 18,
+          "fadeExact": 18.68,
+          "vwap": 4.1528,
+          "vsVwap": "below",
+          "pmHigh": 9.55,
+          "volRaw": "20.1M",
+          "volDollar": 83393207,
+          "relVol": 1496.8,
+          "avgVolM": 0.0,
+          "ssr": false,
+          "reverseSplit": null,
+          "newsHeadlines": [],
+          "newsItems": [],
+          "newsStatus": "none",
+          "themes": [
+            {
+              "theme": "China Rig",
+              "confidence": 0.95,
+              "uncertain": false
+            }
+          ],
+          "themeStatus": "ok",
+          "exchange": "XNAS",
+          "tvSymbol": "NASDAQ:HCAI",
+          "newsSummary": null,
+          "bullFactors": [],
+          "bearFactors": [],
+          "setupGrade": null
+        },
+        {
+          "sym": "PWCM",
+          "hod": 83,
+          "hodExact": 83.61,
+          "news": [
+            "Form 8-K"
+          ],
+          "tag": "COMPLIANCE",
+          "name": "PowerCompute, Inc. Common Stock",
+          "sector": "Financial Services",
+          "country": "US",
+          "floatM": 2.52,
+          "floatTier": "Micro",
+          "floatSrc": "FP",
+          "fp": {
+            "hqCountry": "United States",
+            "hqCode": "US",
+            "incCountry": "United States",
+            "incCode": "US",
+            "shares": 2535061,
+            "sharesAsOf": "2026-11-12",
+            "float": 2518885,
+            "floatReliable": true,
+            "canSellNow": false,
+            "canSellHow": [
+              "resale"
+            ],
+            "canSellLine": "Room opens again Dec 22, when the Dec 22, 2025 sale leaves the 12-month window: about $890K opens that day.",
+            "otherDilution": null,
+            "pendingRegs": 0,
+            "dilutionRisk": "Medium",
+            "ratings": {
+              "offering": "Low",
+              "overhead": "Medium",
+              "historical": "High",
+              "cash": "High"
+            },
+            "cashUsd": 703758,
+            "netCashUsd": -3804849,
+            "cashAsOf": "2026-09-30",
+            "runwayMonths": -1.4,
+            "splits": [
+              {
+                "ratio": 25,
+                "direction": "reverse",
+                "effective": "2026-07-13"
+              },
+              {
+                "ratio": 6,
+                "direction": "reverse",
+                "effective": "2024-03-12"
+              },
+              {
+                "ratio": 5,
+                "direction": "reverse",
+                "effective": "2021-05-07"
+              },
+              {
+                "ratio": 10,
+                "direction": "reverse",
+                "effective": "2018-10-16"
+              }
+            ],
+            "deficiencyNotice": "2026-01-09",
+            "page": null,
+            "built": "2026-11-30 21:58 ET"
+          },
+          "marketCap": "$1M",
+          "riskBadges": [
+            "Float 2.52M"
+          ],
+          "sections": [
+            {
+              "title": "Why it ran",
+              "emoji": null,
+              "bullets": [
+                "No filings or news catalyst — social-driven",
+                "Float 2.52M + RelVol 141.1x"
+              ],
+              "prose": null
+            }
+          ],
+          "reasons": [
+            "No filings or news catalyst — social-driven",
+            "Float 2.52M + RelVol 141.1x"
+          ],
+          "insights": [],
+          "jmtNotes": [],
+          "tldr": [],
+          "prevClose": 0.3514,
+          "open": 0.3649,
+          "gapPct": 3.84,
+          "time": "regular session",
+          "session": "after-hours",
+          "high": 0.6452,
+          "hodTimeExact": "05:18 PM ET",
+          "close": 0.48,
+          "fade": 25,
+          "fadeExact": 25.6,
+          "vwap": 0.5332,
+          "vsVwap": "below",
+          "pmHigh": 0.38,
+          "volRaw": "13.1M",
+          "volDollar": 6969568,
+          "relVol": 141.1,
+          "avgVolM": 0.1,
+          "ssr": true,
+          "reverseSplit": null,
+          "newsHeadlines": [
+            "Form 8-K"
+          ],
+          "newsItems": [
+            {
+              "title": "Form 8-K",
+              "url": "https://www.sec.gov/Archives/edgar/data/1640384/000119312526478631/lmfa-20261120.htm",
+              "publisher": "SEC EDGAR",
+              "published_utc": "2026-11-25T21:00:00Z",
+              "source_type": "SEC",
+              "form": "8-K",
+              "rel": "before"
+            }
+          ],
+          "newsStatus": "ok",
+          "themes": [
+            {
+              "theme": "Fintech/Payments",
+              "confidence": 0.6,
+              "uncertain": false
+            }
+          ],
+          "themeStatus": "ok",
+          "exchange": "XNAS",
+          "tvSymbol": "NASDAQ:PWCM",
+          "newsSummary": null,
+          "bullFactors": [],
+          "bearFactors": [],
+          "setupGrade": null
+        },
+        {
+          "sym": "DOGZ",
+          "hod": 73,
+          "hodExact": 73.01,
+          "news": [
+            "Dogness Showcases New AI-Powered Pet Products at CIPS 2026, Highlighting Global Market Expansion"
+          ],
+          "tag": "SYMPATHY",
+          "name": "Dogness (International) Corporation Class A Common Stock",
+          "sector": "Consumer Cyclical",
+          "country": "CN",
+          "floatM": 8.59,
+          "floatTier": "Low",
+          "floatSrc": "AE",
+          "fp": {
+            "hqCountry": "China",
+            "hqCode": "CN",
+            "incCountry": "British Virgin Islands",
+            "incCode": "VG",
+            "shares": 17620658,
+            "sharesAsOf": "2026-09-30",
+            "float": 5426658,
+            "floatReliable": false,
+            "canSellNow": true,
+            "canSellHow": [
+              "shelf",
+              "resale"
+            ],
+            "canSellLine": "Universal shelf F-3 ($300M) ($1.61M left). Up to about $1.61M over the next 12 months.",
+            "otherDilution": "250.0K warrant shares can be exercised now (pre-funded)",
+            "pendingRegs": 0,
+            "dilutionRisk": "Medium",
+            "ratings": {
+              "offering": "Medium",
+              "overhead": "Low",
+              "historical": "High",
+              "cash": "Medium"
+            },
+            "cashUsd": 4834029,
+            "netCashUsd": -10502685,
+            "cashAsOf": "2026-06-30",
+            "runwayMonths": 20.7,
+            "splits": [
+              {
+                "ratio": 20,
+                "direction": "reverse",
+                "effective": "2023-11-07"
+              }
+            ],
+            "deficiencyNotice": null,
+            "page": null,
+            "built": "2026-11-30 21:58 ET"
+          },
+          "marketCap": "$10M",
+          "riskBadges": [
+            "Float 8.59M"
+          ],
+          "sections": [
+            {
+              "title": "Why it ran",
+              "emoji": null,
+              "bullets": [
+                "No direct catalyst — sector/sympathy driven"
+              ],
+              "prose": null
+            }
+          ],
+          "reasons": [
+            "No direct catalyst — sector/sympathy driven"
+          ],
+          "insights": [],
+          "jmtNotes": [],
+          "tldr": [],
+          "prevClose": 0.352,
+          "open": 0.41,
+          "gapPct": 16.48,
+          "time": "regular session",
+          "session": "afternoon",
+          "high": 0.609,
+          "hodTimeExact": "12:20 PM ET",
+          "close": 0.5432,
+          "fade": 10,
+          "fadeExact": 10.8,
+          "vwap": 0.4893,
+          "vsVwap": "above",
+          "pmHigh": 0.5175,
+          "volRaw": "44.9M",
+          "volDollar": 21965884,
+          "relVol": 6.8,
+          "avgVolM": 6.6,
+          "ssr": false,
+          "reverseSplit": null,
+          "newsHeadlines": [
+            "Dogness Showcases New AI-Powered Pet Products at CIPS 2026, Highlighting Global Market Expansion"
+          ],
+          "newsItems": [
+            {
+              "title": "Dogness Showcases New AI-Powered Pet Products at CIPS 2026, Highlighting Global Market Expansion",
+              "url": "https://www.stocktitan.net/news/DOGZ/dogness-showcases-new-ai-powered-pet-products-at-cips-2026-9yjhg4vunuyc.html",
+              "publisher": "StockTitan",
+              "published_utc": "2026-11-27T13:30:00Z",
+              "source_type": "PR",
+              "rel": "before"
+            }
+          ],
+          "newsStatus": "ok",
+          "themes": [
+            {
+              "theme": "China Rig",
+              "confidence": 0.7,
+              "uncertain": false
+            },
+            {
+              "theme": "AI",
+              "confidence": 0.6,
+              "uncertain": false
+            },
+            {
+              "theme": "Consumer Brand",
+              "confidence": 0.5,
+              "uncertain": true
+            }
+          ],
+          "themeStatus": "ok",
+          "exchange": "XNAS",
+          "tvSymbol": "NASDAQ:DOGZ",
+          "newsSummary": null,
+          "bullFactors": [],
+          "bearFactors": [],
+          "setupGrade": null
+        },
+        {
+          "sym": "CNTY",
+          "hod": 70,
+          "hodExact": 70.42,
+          "news": [
+            "VICI Properties Inc. Closes on Previously Announced Lease Agreement With Highfield Related to Century Mile and Century Downs in Alberta, Canada",
+            "Century Casinos, Inc. Closes Previously Announced Sale of Century Mile and Century Downs Racetracks in Alberta, Canada"
+          ],
+          "tag": "ACQUISITION",
+          "name": "Century Casinos Inc",
+          "sector": "Consumer Cyclical",
+          "country": "US",
+          "floatM": 24.71,
+          "floatTier": "Thick",
+          "floatSrc": "FP",
+          "fp": {
+            "hqCountry": "United States",
+            "hqCode": "US",
+            "incCountry": "United States",
+            "incCode": "US",
+            "shares": 28137692,
+            "sharesAsOf": "2026-08-04",
+            "float": 24708032,
+            "floatReliable": true,
+            "canSellNow": true,
+            "canSellHow": [
+              "shelf"
+            ],
+            "canSellLine": "Universal shelf S-3 (common, preferred, debt, depositary, warrants, units) ($8.57M left). Up to about $8.57M over the next 12 months.",
+            "otherDilution": null,
+            "pendingRegs": 0,
+            "dilutionRisk": "Low",
+            "ratings": {
+              "offering": "Medium",
+              "overhead": "Low",
+              "historical": "Low",
+              "cash": "Low"
+            },
+            "cashUsd": 60179000,
+            "netCashUsd": -302419000,
+            "cashAsOf": "2026-06-30",
+            "runwayMonths": null,
+            "splits": [],
+            "deficiencyNotice": "2026-10-23",
+            "page": null,
+            "built": "2026-11-30 21:58 ET"
+          },
+          "marketCap": "$14M",
+          "riskBadges": [],
+          "sections": [
+            {
+              "title": "Why it ran",
+              "emoji": null,
+              "bullets": [
+                "No direct catalyst — sector/sympathy driven"
+              ],
+              "prose": null
+            }
+          ],
+          "reasons": [
+            "No direct catalyst — sector/sympathy driven"
+          ],
+          "insights": [],
+          "jmtNotes": [],
+          "tldr": [],
+          "prevClose": 0.311,
+          "open": 0.352,
+          "gapPct": 13.18,
+          "time": "regular session",
+          "session": "after-hours",
+          "high": 0.53,
+          "hodTimeExact": "06:42 PM ET",
+          "close": 0.4901,
+          "fade": 7,
+          "fadeExact": 7.53,
+          "vwap": 0.4679,
+          "vsVwap": "above",
+          "pmHigh": 0.4002,
+          "volRaw": "9.4M",
+          "volDollar": 4391550,
+          "relVol": 26.9,
+          "avgVolM": 0.3,
+          "ssr": false,
+          "reverseSplit": null,
+          "newsHeadlines": [
+            "VICI Properties Inc. Closes on Previously Announced Lease Agreement With Highfield Related to Century Mile and Century Downs in Alberta, Canada",
+            "Century Casinos, Inc. Closes Previously Announced Sale of Century Mile and Century Downs Racetracks in Alberta, Canada"
+          ],
+          "newsItems": [
+            {
+              "title": "VICI Properties Inc. Closes on Previously Announced Lease Agreement With Highfield Related to Century Mile and Century Downs in Alberta, Canada",
+              "url": "https://www.stocktitan.net/news/CNTY/vici-properties-inc-closes-on-previously-announced-lease-agreement-xjsx4ddktvy9.html",
+              "publisher": "StockTitan",
+              "published_utc": "2026-11-30T21:16:00Z",
+              "source_type": "PR",
+              "rel": "after"
+            },
+            {
+              "title": "Century Casinos, Inc. Closes Previously Announced Sale of Century Mile and Century Downs Racetracks in Alberta, Canada",
+              "url": "https://www.stocktitan.net/news/CNTY/century-casinos-inc-closes-previously-announced-sale-of-century-mile-vj9xv6h69lvw.html",
+              "publisher": "StockTitan",
+              "published_utc": "2026-11-30T21:15:00Z",
+              "source_type": "PR",
+              "rel": "after"
+            }
+          ],
+          "newsStatus": "ok",
+          "themes": [
+            {
+              "theme": "Gaming/Betting",
+              "confidence": 0.95,
+              "uncertain": false
+            }
+          ],
+          "themeStatus": "ok",
+          "exchange": "XNAS",
+          "tvSymbol": "NASDAQ:CNTY",
+          "newsSummary": null,
+          "bullFactors": [],
+          "bearFactors": [],
+          "setupGrade": null
+        }
+      ],
+      "hod": 298,
+      "fade": 20,
+      "hodTime": "regular session",
+      "theme": "Active Tape",
+      "note": "RETO led +298.18% (45% fade). 7/10 held <20% fade. news: SLGL — \"Form 6-K\".",
+      "aiSummary": null
+    },
     {
       "date": "2026-11-27",
       "runners": [
