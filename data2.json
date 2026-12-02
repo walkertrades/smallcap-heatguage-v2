@@ -1,7 +1,7 @@
 {
   "schema": "heat-gauge.v1",
-  "exportedAt": "2026-12-02T13:23:20.398757Z",
-  "count": 10378,
+  "exportedAt": "2026-12-02T22:36:01.595544Z",
+  "count": 10388,
   "thresholds": {
     "hodHot": 150,
     "hodNeutralLo": 100,
@@ -9,6 +9,1223 @@
     "fadeCold": 40
   },
   "entries": [
+    {
+      "date": "2026-12-02",
+      "runners": [
+        {
+          "sym": "EZGO",
+          "hod": 375,
+          "hodExact": 375.0,
+          "news": [
+            "Form 6-K",
+            "EZGO Announces Closing of US$825,000 Private Placement"
+          ],
+          "tag": "OFFERING",
+          "name": "EZGO Technologies Ltd. Ordinary Shares",
+          "sector": "Consumer Cyclical",
+          "country": "CN",
+          "floatM": 1.77,
+          "floatTier": "Micro",
+          "floatSrc": "FP",
+          "fp": {
+            "hqCountry": "China",
+            "hqCode": "CN",
+            "incCountry": "British Virgin Islands",
+            "incCode": "VG",
+            "shares": 4268650,
+            "sharesAsOf": "2026-12-01",
+            "float": 1768288,
+            "floatReliable": true,
+            "canSellNow": true,
+            "canSellHow": [
+              "atm"
+            ],
+            "canSellLine": "ATM Sales Agreement with AC Sunshine Securities LLC ($75.08M left) (sells under shelf 333-291823, not on top of it); Form F-3 universal shelf ($175.08M left). Up to about $175.08M over the next 12 months (the ATM sells under shelf 333-291823, not on top).",
+            "otherDilution": null,
+            "pendingRegs": 0,
+            "dilutionRisk": "High",
+            "ratings": {
+              "offering": "High",
+              "overhead": "High",
+              "historical": "High",
+              "cash": "Medium"
+            },
+            "cashUsd": 811852,
+            "netCashUsd": 2716233,
+            "cashAsOf": "2026-03-31",
+            "runwayMonths": 18.7,
+            "splits": [
+              {
+                "ratio": 3,
+                "direction": "reverse",
+                "effective": "2026-11-05"
+              },
+              {
+                "ratio": 150,
+                "direction": "reverse",
+                "effective": "2026-05-19"
+              },
+              {
+                "ratio": 25,
+                "direction": "reverse",
+                "effective": "2025-11-21"
+              },
+              {
+                "ratio": 40,
+                "direction": "reverse",
+                "effective": "2024-04-12"
+              }
+            ],
+            "deficiencyNotice": null,
+            "page": null,
+            "built": "2026-12-01 23:25 ET"
+          },
+          "marketCap": "$23M",
+          "riskBadges": [
+            "Float 1.77M"
+          ],
+          "sections": [
+            {
+              "title": "Why it ran",
+              "emoji": null,
+              "bullets": [
+                "No filings or news catalyst — social-driven",
+                "Float 1.77M + RelVol 1431.6x"
+              ],
+              "prose": null
+            }
+          ],
+          "reasons": [
+            "No filings or news catalyst — social-driven",
+            "Float 1.77M + RelVol 1431.6x"
+          ],
+          "insights": [],
+          "jmtNotes": [],
+          "tldr": [],
+          "prevClose": 1.24,
+          "open": 2.92,
+          "gapPct": 135.48,
+          "time": "regular session",
+          "session": "afternoon",
+          "high": 5.89,
+          "hodTimeExact": "03:03 PM ET",
+          "close": 5.32,
+          "fade": 9,
+          "fadeExact": 9.68,
+          "vwap": 3.6901,
+          "vsVwap": "above",
+          "pmHigh": 2.86,
+          "volRaw": "113.1M",
+          "volDollar": 417416197,
+          "relVol": 1431.6,
+          "avgVolM": 0.1,
+          "ssr": true,
+          "reverseSplit": "3:1",
+          "newsHeadlines": [
+            "Form 6-K",
+            "EZGO Announces Closing of US$825,000 Private Placement"
+          ],
+          "newsItems": [
+            {
+              "title": "Form 6-K",
+              "url": "https://www.sec.gov/Archives/edgar/data/1806904/000121390026125713/ea0314052-6k_ezgo.htm",
+              "publisher": "SEC EDGAR",
+              "published_utc": "2026-12-02T21:00:00Z",
+              "source_type": "SEC",
+              "form": "6-K",
+              "rel": "after"
+            },
+            {
+              "title": "EZGO Announces Closing of US$825,000 Private Placement",
+              "url": "https://www.stocktitan.net/news/EZGO/ezgo-announces-closing-of-us-825-000-private-gd8sz1qr3n69.html",
+              "publisher": "StockTitan",
+              "published_utc": "2026-12-02T13:00:00Z",
+              "source_type": "PR",
+              "rel": "after"
+            }
+          ],
+          "newsStatus": "ok",
+          "themes": [
+            {
+              "theme": "China Rig",
+              "confidence": 0.85,
+              "uncertain": false
+            }
+          ],
+          "themeStatus": "ok",
+          "exchange": "XNAS",
+          "tvSymbol": "NASDAQ:EZGO",
+          "newsSummary": null,
+          "bullFactors": [],
+          "bearFactors": [],
+          "setupGrade": null
+        },
+        {
+          "sym": "VGAS",
+          "hod": 261,
+          "hodExact": 261.42,
+          "news": [
+            "Verde Clean Fuels, Inc. Announces Special Cash Dividend",
+            "Form 8-K"
+          ],
+          "tag": "SHARE-BUYBACK",
+          "name": "Verde Clean Fuels, Inc. Class A Common Stock",
+          "sector": "Basic Materials",
+          "country": "US",
+          "floatM": 7.45,
+          "floatTier": "Low",
+          "floatSrc": "FP",
+          "fp": {
+            "hqCountry": "United States",
+            "hqCode": "US",
+            "incCountry": "United States",
+            "incCode": "US",
+            "shares": 44549621,
+            "sharesAsOf": "2026-11-09",
+            "float": 7450656,
+            "floatReliable": true,
+            "canSellNow": false,
+            "canSellHow": [],
+            "canSellLine": null,
+            "otherDilution": null,
+            "pendingRegs": 0,
+            "dilutionRisk": "Low",
+            "ratings": {
+              "offering": "Low",
+              "overhead": "Medium",
+              "historical": "Medium",
+              "cash": "Low"
+            },
+            "cashUsd": 52551000,
+            "netCashUsd": 51299276,
+            "cashAsOf": "2026-09-30",
+            "runwayMonths": 106.8,
+            "splits": [],
+            "deficiencyNotice": null,
+            "page": null,
+            "built": "2026-12-01 23:25 ET"
+          },
+          "marketCap": "$138M",
+          "riskBadges": [
+            "Float 7.45M"
+          ],
+          "sections": [
+            {
+              "title": "Why it ran",
+              "emoji": null,
+              "bullets": [
+                "No filings or news catalyst — social-driven",
+                "Float 7.45M + RelVol 84.4x"
+              ],
+              "prose": null
+            }
+          ],
+          "reasons": [
+            "No filings or news catalyst — social-driven",
+            "Float 7.45M + RelVol 84.4x"
+          ],
+          "insights": [],
+          "jmtNotes": [],
+          "tldr": [],
+          "prevClose": 0.9988,
+          "open": 2.86,
+          "gapPct": 186.34,
+          "time": "regular session",
+          "session": "morning",
+          "high": 3.6099,
+          "hodTimeExact": "10:36 AM ET",
+          "close": 3.09,
+          "fade": 14,
+          "fadeExact": 14.4,
+          "vwap": 3.0192,
+          "vsVwap": "above",
+          "pmHigh": 3.26,
+          "volRaw": "110.1M",
+          "volDollar": 332334044,
+          "relVol": 84.4,
+          "avgVolM": 1.3,
+          "ssr": false,
+          "reverseSplit": null,
+          "newsHeadlines": [
+            "Verde Clean Fuels, Inc. Announces Special Cash Dividend",
+            "Form 8-K"
+          ],
+          "newsItems": [
+            {
+              "title": "Verde Clean Fuels, Inc. Announces Special Cash Dividend",
+              "url": "https://www.stocktitan.net/news/VGAS/verde-clean-fuels-inc-announces-special-cash-63o0aknc1k8d.html",
+              "publisher": "StockTitan",
+              "published_utc": "2026-12-01T21:15:00Z",
+              "source_type": "PR",
+              "rel": "before"
+            },
+            {
+              "title": "Form 8-K",
+              "url": "https://www.sec.gov/Archives/edgar/data/1841425/000162828026076490/vgasw-20261130.htm",
+              "publisher": "SEC EDGAR",
+              "published_utc": "2026-12-01T21:00:00Z",
+              "source_type": "SEC",
+              "form": "8-K",
+              "rel": "before"
+            }
+          ],
+          "newsStatus": "ok",
+          "themes": [
+            {
+              "theme": "Oil & Gas",
+              "confidence": 0.95,
+              "uncertain": false
+            }
+          ],
+          "themeStatus": "ok",
+          "exchange": "XNAS",
+          "tvSymbol": "NASDAQ:VGAS",
+          "newsSummary": null,
+          "bullFactors": [],
+          "bearFactors": [],
+          "setupGrade": null
+        },
+        {
+          "sym": "RETO",
+          "hod": 215,
+          "hodExact": 215.64,
+          "news": [],
+          "tag": "NO-NEWS",
+          "name": "ReTo Eco-Solutions, Inc. Class A Shares",
+          "sector": "Basic Materials",
+          "country": "CN",
+          "floatM": 0.87,
+          "floatTier": "Nano",
+          "floatSrc": "FP",
+          "fp": {
+            "hqCountry": "China",
+            "hqCode": "CN",
+            "incCountry": "British Virgin Islands",
+            "incCode": "VG",
+            "shares": 876531,
+            "sharesAsOf": "2026-09-28",
+            "float": 874968,
+            "floatReliable": true,
+            "canSellNow": true,
+            "canSellHow": [
+              "shelf",
+              "resale"
+            ],
+            "canSellLine": null,
+            "otherDilution": "37.1K resellable from Dec 12, 2026 (Rule 144) A private placement needs no registration",
+            "pendingRegs": 0,
+            "dilutionRisk": "Medium",
+            "ratings": {
+              "offering": "High",
+              "overhead": "Low",
+              "historical": "High",
+              "cash": "Low"
+            },
+            "cashUsd": 16275,
+            "netCashUsd": 14236004,
+            "cashAsOf": "2026-06-30",
+            "runwayMonths": null,
+            "splits": [
+              {
+                "ratio": 8,
+                "direction": "reverse",
+                "effective": "2026-11-02"
+              },
+              {
+                "ratio": 20,
+                "direction": "reverse",
+                "effective": "2026-10-02"
+              },
+              {
+                "ratio": 4,
+                "direction": "reverse",
+                "effective": "2026-05-18"
+              },
+              {
+                "ratio": 5,
+                "direction": "reverse",
+                "effective": "2025-11-03"
+              },
+              {
+                "ratio": 10,
+                "direction": "reverse",
+                "effective": "2024-03-01"
+              }
+            ],
+            "deficiencyNotice": null,
+            "page": null,
+            "built": "2026-12-01 23:25 ET"
+          },
+          "marketCap": "$27M",
+          "riskBadges": [
+            "Float 0.87M"
+          ],
+          "sections": [
+            {
+              "title": "Why it ran",
+              "emoji": null,
+              "bullets": [
+                "No direct catalyst — sector/sympathy driven"
+              ],
+              "prose": null
+            }
+          ],
+          "reasons": [
+            "No direct catalyst — sector/sympathy driven"
+          ],
+          "insights": [],
+          "jmtNotes": [],
+          "tldr": [],
+          "prevClose": 11.19,
+          "open": 11.19,
+          "gapPct": 0.0,
+          "time": "regular session",
+          "session": "after-hours",
+          "high": 35.32,
+          "hodTimeExact": "04:46 PM ET",
+          "close": 30.99,
+          "fade": 12,
+          "fadeExact": 12.26,
+          "vwap": 20.8797,
+          "vsVwap": "above",
+          "pmHigh": 13.34,
+          "volRaw": "10.1M",
+          "volDollar": 210045543,
+          "relVol": 3.3,
+          "avgVolM": 3.0,
+          "ssr": true,
+          "reverseSplit": "8:1",
+          "newsHeadlines": [],
+          "newsItems": [],
+          "newsStatus": "none",
+          "themes": [
+            {
+              "theme": "China Rig",
+              "confidence": 0.95,
+              "uncertain": false
+            }
+          ],
+          "themeStatus": "ok",
+          "exchange": "XNAS",
+          "tvSymbol": "NASDAQ:RETO",
+          "newsSummary": null,
+          "bullFactors": [],
+          "bearFactors": [],
+          "setupGrade": null
+        },
+        {
+          "sym": "TWG",
+          "hod": 195,
+          "hodExact": 195.57,
+          "news": [],
+          "tag": "NO-NEWS",
+          "name": "Top Wealth Group Holding Limited Class A Ordinary Shares",
+          "sector": "Consumer Defensive",
+          "country": "FR",
+          "floatM": 0.52,
+          "floatTier": "Nano",
+          "floatSrc": "FP",
+          "fp": {
+            "hqCountry": "France",
+            "hqCode": "FR",
+            "incCountry": "Cayman Islands",
+            "incCode": "KY",
+            "shares": 595799,
+            "sharesAsOf": "2026-10-26",
+            "float": 517347,
+            "floatReliable": true,
+            "canSellNow": true,
+            "canSellHow": [
+              "atm"
+            ],
+            "canSellLine": null,
+            "otherDilution": null,
+            "pendingRegs": 0,
+            "dilutionRisk": "High",
+            "ratings": {
+              "offering": "High",
+              "overhead": "High",
+              "historical": "High",
+              "cash": "Low"
+            },
+            "cashUsd": 295256,
+            "netCashUsd": 78455397,
+            "cashAsOf": "2026-06-30",
+            "runwayMonths": 190.8,
+            "splits": [
+              {
+                "ratio": 100,
+                "direction": "reverse",
+                "effective": "2026-10-26"
+              },
+              {
+                "ratio": 90,
+                "direction": "reverse",
+                "effective": "2025-07-21"
+              }
+            ],
+            "deficiencyNotice": null,
+            "page": null,
+            "built": "2026-12-01 23:25 ET"
+          },
+          "marketCap": "$2M",
+          "riskBadges": [
+            "Float 0.52M"
+          ],
+          "sections": [
+            {
+              "title": "Why it ran",
+              "emoji": null,
+              "bullets": [
+                "No filings or news catalyst — social-driven",
+                "Float 0.52M + RelVol 51.8x"
+              ],
+              "prose": null
+            }
+          ],
+          "reasons": [
+            "No filings or news catalyst — social-driven",
+            "Float 0.52M + RelVol 51.8x"
+          ],
+          "insights": [],
+          "jmtNotes": [],
+          "tldr": [],
+          "prevClose": 1.58,
+          "open": 3.77,
+          "gapPct": 138.61,
+          "time": "premarket",
+          "session": "premarket",
+          "high": 4.67,
+          "hodTimeExact": "08:09 AM ET",
+          "close": 3.9,
+          "fade": 16,
+          "fadeExact": 16.49,
+          "vwap": 4.4132,
+          "vsVwap": "below",
+          "pmHigh": 7.55,
+          "volRaw": "69.6M",
+          "volDollar": 307156443,
+          "relVol": 51.8,
+          "avgVolM": 1.3,
+          "ssr": false,
+          "reverseSplit": null,
+          "newsHeadlines": [],
+          "newsItems": [],
+          "newsStatus": "none",
+          "themes": [],
+          "themeStatus": "nonews",
+          "exchange": "XNAS",
+          "tvSymbol": "NASDAQ:TWG",
+          "newsSummary": null,
+          "bullFactors": [],
+          "bearFactors": [],
+          "setupGrade": null
+        },
+        {
+          "sym": "JEM",
+          "hod": 127,
+          "hodExact": 127.66,
+          "news": [
+            "Form 6-K",
+            "707 Cayman Holdings (Nasdaq: JEM) signs 180-day pilot to explore apparel opportunities in Southeast Asia and South America",
+            "707 Cayman Holdings (Nasdaq: JEM) signs MOU with Precious Choice Global to explore computing infrastructure for AI and cryptocurrency projects"
+          ],
+          "tag": "CONTRACT",
+          "name": "707 Cayman Holdings Limited Ordinary Shares",
+          "sector": "Consumer Cyclical",
+          "country": "CN",
+          "floatM": 10.63,
+          "floatTier": "Mid",
+          "floatSrc": "AE",
+          "fp": {
+            "hqCountry": "China",
+            "hqCode": "CN",
+            "incCountry": "Hong Kong",
+            "incCode": "HK",
+            "shares": 10662816,
+            "sharesAsOf": "2026-11-24",
+            "float": 10630291,
+            "floatReliable": false,
+            "canSellNow": true,
+            "canSellHow": [
+              "equity_line",
+              "resale"
+            ],
+            "canSellLine": null,
+            "otherDilution": null,
+            "pendingRegs": 0,
+            "dilutionRisk": "Low",
+            "ratings": {
+              "offering": "Low",
+              "overhead": "Low",
+              "historical": "High",
+              "cash": "Low"
+            },
+            "cashUsd": 5156627,
+            "netCashUsd": 5991821,
+            "cashAsOf": "2025-09-30",
+            "runwayMonths": 72,
+            "splits": [
+              {
+                "ratio": 12,
+                "direction": "reverse",
+                "effective": "2026-07-14"
+              },
+              {
+                "ratio": 20,
+                "direction": "reverse",
+                "effective": "2026-04-13"
+              }
+            ],
+            "deficiencyNotice": null,
+            "page": null,
+            "built": "2026-12-01 23:25 ET"
+          },
+          "marketCap": "$341M",
+          "riskBadges": [],
+          "sections": [
+            {
+              "title": "Why it ran",
+              "emoji": null,
+              "bullets": [
+                "No direct catalyst — sector/sympathy driven"
+              ],
+              "prose": null
+            }
+          ],
+          "reasons": [
+            "No direct catalyst — sector/sympathy driven"
+          ],
+          "insights": [],
+          "jmtNotes": [],
+          "tldr": [],
+          "prevClose": 14.03,
+          "open": 21.28,
+          "gapPct": 51.67,
+          "time": "premarket",
+          "session": "premarket",
+          "high": 31.94,
+          "hodTimeExact": "07:45 AM ET",
+          "close": 31.94,
+          "fade": 0,
+          "fadeExact": 0.0,
+          "vwap": 23.981,
+          "vsVwap": "above",
+          "pmHigh": 31.8,
+          "volRaw": "19.1M",
+          "volDollar": 457566665,
+          "relVol": 3.6,
+          "avgVolM": 5.3,
+          "ssr": false,
+          "reverseSplit": null,
+          "newsHeadlines": [
+            "Form 6-K",
+            "707 Cayman Holdings (Nasdaq: JEM) signs 180-day pilot to explore apparel opportunities in Southeast Asia and South America",
+            "707 Cayman Holdings (Nasdaq: JEM) signs MOU with Precious Choice Global to explore computing infrastructure for AI and cryptocurrency projects"
+          ],
+          "newsItems": [
+            {
+              "title": "Form 6-K",
+              "url": "https://www.sec.gov/Archives/edgar/data/2018222/000149315226054895/form6-k.htm",
+              "publisher": "SEC EDGAR",
+              "published_utc": "2026-12-02T21:00:00Z",
+              "source_type": "SEC",
+              "form": "6-K",
+              "rel": "after"
+            },
+            {
+              "title": "707 Cayman Holdings (Nasdaq: JEM) signs 180-day pilot to explore apparel opportunities in Southeast Asia and South America",
+              "url": "https://www.stocktitan.net/news/JEM/707-cayman-holdings-nasdaq-jem-signs-180-day-pilot-to-explore-iydcvqtvpuoq.html",
+              "publisher": "StockTitan",
+              "published_utc": "2026-12-02T08:50:00Z",
+              "source_type": "PR",
+              "rel": "before"
+            },
+            {
+              "title": "707 Cayman Holdings (Nasdaq: JEM) signs MOU with Precious Choice Global to explore computing infrastructure for AI and cryptocurrency projects",
+              "url": "https://www.stocktitan.net/news/JEM/707-cayman-holdings-nasdaq-jem-signs-mou-with-precious-choice-global-s3ar6isykzja.html",
+              "publisher": "StockTitan",
+              "published_utc": "2026-12-01T08:50:00Z",
+              "source_type": "PR",
+              "rel": "before"
+            }
+          ],
+          "newsStatus": "ok",
+          "themes": [
+            {
+              "theme": "AI",
+              "confidence": 0.6,
+              "uncertain": false
+            },
+            {
+              "theme": "Crypto/Bitcoin",
+              "confidence": 0.5,
+              "uncertain": true
+            },
+            {
+              "theme": "Consumer Brand",
+              "confidence": 0.4,
+              "uncertain": true
+            }
+          ],
+          "themeStatus": "ok",
+          "exchange": "XNAS",
+          "tvSymbol": "NASDAQ:JEM",
+          "newsSummary": null,
+          "bullFactors": [],
+          "bearFactors": [],
+          "setupGrade": null
+        },
+        {
+          "sym": "OXBR",
+          "hod": 126,
+          "hodExact": 126.79,
+          "news": [
+            "Oxbridge’s AIGridWorks Targets 30 MW of Data Center Power Capacity in 2027, With Line of Sight to 120 MW"
+          ],
+          "tag": "CONTRACT",
+          "name": "Oxbridge Re Holdings Limited",
+          "sector": "Financial Services",
+          "country": "KY",
+          "floatM": 7.2,
+          "floatTier": "Low",
+          "floatSrc": "FP",
+          "fp": {
+            "hqCountry": "Cayman Islands",
+            "hqCode": "KY",
+            "incCountry": "Cayman Islands",
+            "incCode": "KY",
+            "shares": 8178577,
+            "sharesAsOf": "2026-11-09",
+            "float": 7204149,
+            "floatReliable": true,
+            "canSellNow": true,
+            "canSellHow": [
+              "atm",
+              "resale"
+            ],
+            "canSellLine": null,
+            "otherDilution": null,
+            "pendingRegs": 0,
+            "dilutionRisk": "Medium",
+            "ratings": {
+              "offering": "Medium",
+              "overhead": "High",
+              "historical": "Medium",
+              "cash": "Low"
+            },
+            "cashUsd": 4137000,
+            "netCashUsd": 4276990,
+            "cashAsOf": "2026-09-30",
+            "runwayMonths": 106,
+            "splits": [],
+            "deficiencyNotice": null,
+            "page": null,
+            "built": "2026-12-01 23:25 ET"
+          },
+          "marketCap": "$7M",
+          "riskBadges": [
+            "Float 7.2M"
+          ],
+          "sections": [
+            {
+              "title": "Why it ran",
+              "emoji": null,
+              "bullets": [
+                "No filings or news catalyst — social-driven",
+                "Float 7.2M + RelVol 1342.9x"
+              ],
+              "prose": null
+            }
+          ],
+          "reasons": [
+            "No filings or news catalyst — social-driven",
+            "Float 7.2M + RelVol 1342.9x"
+          ],
+          "insights": [],
+          "jmtNotes": [],
+          "tldr": [],
+          "prevClose": 0.383,
+          "open": 0.4,
+          "gapPct": 4.44,
+          "time": "regular session",
+          "session": "after-hours",
+          "high": 0.8686,
+          "hodTimeExact": "05:13 PM ET",
+          "close": 0.7949,
+          "fade": 8,
+          "fadeExact": 8.48,
+          "vwap": 0.6272,
+          "vsVwap": "above",
+          "pmHigh": 0.4,
+          "volRaw": "36.1M",
+          "volDollar": 22650507,
+          "relVol": 1342.9,
+          "avgVolM": 0.0,
+          "ssr": true,
+          "reverseSplit": null,
+          "newsHeadlines": [
+            "Oxbridge’s AIGridWorks Targets 30 MW of Data Center Power Capacity in 2027, With Line of Sight to 120 MW"
+          ],
+          "newsItems": [
+            {
+              "title": "Oxbridge’s AIGridWorks Targets 30 MW of Data Center Power Capacity in 2027, With Line of Sight to 120 MW",
+              "url": "https://www.stocktitan.net/news/OXBR/oxbridge-s-ai-grid-works-targets-30-mw-of-data-center-power-capacity-nhd4m4dgoiul.html",
+              "publisher": "StockTitan",
+              "published_utc": "2026-11-30T13:00:00Z",
+              "source_type": "PR",
+              "rel": "before"
+            }
+          ],
+          "newsStatus": "ok",
+          "themes": [
+            {
+              "theme": "Data Center",
+              "confidence": 0.95,
+              "uncertain": false
+            },
+            {
+              "theme": "AI",
+              "confidence": 0.7,
+              "uncertain": false
+            }
+          ],
+          "themeStatus": "ok",
+          "exchange": "XNAS",
+          "tvSymbol": "NASDAQ:OXBR",
+          "newsSummary": null,
+          "bullFactors": [],
+          "bearFactors": [],
+          "setupGrade": null
+        },
+        {
+          "sym": "AIXI",
+          "hod": 112,
+          "hodExact": 112.14,
+          "news": [],
+          "tag": "NO-NEWS",
+          "name": "XIAO-I Corporation American Depositary Shares",
+          "sector": "Technology",
+          "country": "CN",
+          "floatM": 268.44,
+          "floatTier": "Mega Thick",
+          "floatSrc": "FP",
+          "fp": {
+            "hqCountry": "China",
+            "hqCode": "CN",
+            "incCountry": "Cayman Islands",
+            "incCode": "KY",
+            "shares": 268437691,
+            "sharesAsOf": "2026-07-30",
+            "float": 268437691,
+            "floatReliable": true,
+            "canSellNow": true,
+            "canSellHow": [
+              "shelf"
+            ],
+            "canSellLine": null,
+            "otherDilution": null,
+            "pendingRegs": 0,
+            "dilutionRisk": "High",
+            "ratings": {
+              "offering": "High",
+              "overhead": "High",
+              "historical": "High",
+              "cash": "Low"
+            },
+            "cashUsd": 3452133,
+            "netCashUsd": 3452133,
+            "cashAsOf": "2026-06-30",
+            "runwayMonths": null,
+            "splits": [],
+            "deficiencyNotice": null,
+            "page": null,
+            "built": "2026-12-01 23:25 ET"
+          },
+          "marketCap": "$628M",
+          "riskBadges": [],
+          "sections": [
+            {
+              "title": "Why it ran",
+              "emoji": null,
+              "bullets": [
+                "No direct catalyst — sector/sympathy driven"
+              ],
+              "prose": null
+            }
+          ],
+          "reasons": [
+            "No direct catalyst — sector/sympathy driven"
+          ],
+          "insights": [],
+          "jmtNotes": [],
+          "tldr": [],
+          "prevClose": 1.4,
+          "open": 2.275,
+          "gapPct": 62.5,
+          "time": "regular session",
+          "session": "morning",
+          "high": 2.97,
+          "hodTimeExact": "10:37 AM ET",
+          "close": 2.34,
+          "fade": 21,
+          "fadeExact": 21.21,
+          "vwap": 2.2246,
+          "vsVwap": "above",
+          "pmHigh": 2.7,
+          "volRaw": "53.1M",
+          "volDollar": 118035917,
+          "relVol": 254.4,
+          "avgVolM": 0.2,
+          "ssr": true,
+          "reverseSplit": null,
+          "newsHeadlines": [],
+          "newsItems": [],
+          "newsStatus": "none",
+          "themes": [
+            {
+              "theme": "China Rig",
+              "confidence": 0.85,
+              "uncertain": false
+            }
+          ],
+          "themeStatus": "ok",
+          "exchange": "XNAS",
+          "tvSymbol": "NASDAQ:AIXI",
+          "newsSummary": null,
+          "bullFactors": [],
+          "bearFactors": [],
+          "setupGrade": null
+        },
+        {
+          "sym": "BYAH",
+          "hod": 104,
+          "hodExact": 104.17,
+          "news": [],
+          "tag": "NO-NEWS",
+          "name": "Park Ha Biological Technology Co., Ltd. Ordinary Shares",
+          "sector": "Consumer Cyclical",
+          "country": "CN",
+          "floatM": 5.02,
+          "floatTier": "Low",
+          "floatSrc": "FP",
+          "fp": {
+            "hqCountry": "China",
+            "hqCode": "CN",
+            "incCountry": "China",
+            "incCode": "CN",
+            "shares": 5465527,
+            "sharesAsOf": "2026-09-11",
+            "float": 5017539,
+            "floatReliable": true,
+            "canSellNow": true,
+            "canSellHow": [
+              "shelf"
+            ],
+            "canSellLine": "Form F-3 universal shelf ($4.24M left). Up to about $4.24M over the next 12 months.",
+            "otherDilution": "A private placement needs no registration",
+            "pendingRegs": 0,
+            "dilutionRisk": "Medium",
+            "ratings": {
+              "offering": "Medium",
+              "overhead": "Low",
+              "historical": "High",
+              "cash": "Low"
+            },
+            "cashUsd": 828482,
+            "netCashUsd": 12131015,
+            "cashAsOf": "2026-04-30",
+            "runwayMonths": 640,
+            "splits": [
+              {
+                "ratio": 8,
+                "direction": "reverse",
+                "effective": "2026-08-06"
+              },
+              {
+                "ratio": 50,
+                "direction": "reverse",
+                "effective": "2026-02-20"
+              }
+            ],
+            "deficiencyNotice": null,
+            "page": null,
+            "built": "2026-12-01 23:25 ET"
+          },
+          "marketCap": "$13M",
+          "riskBadges": [
+            "Float 5.02M"
+          ],
+          "sections": [
+            {
+              "title": "Why it ran",
+              "emoji": null,
+              "bullets": [
+                "No filings or news catalyst — social-driven",
+                "Float 5.02M + RelVol 48.2x"
+              ],
+              "prose": null
+            }
+          ],
+          "reasons": [
+            "No filings or news catalyst — social-driven",
+            "Float 5.02M + RelVol 48.2x"
+          ],
+          "insights": [],
+          "jmtNotes": [],
+          "tldr": [],
+          "prevClose": 1.2,
+          "open": 1.835,
+          "gapPct": 52.92,
+          "time": "premarket",
+          "session": "premarket",
+          "high": 2.45,
+          "hodTimeExact": "05:39 AM ET",
+          "close": 2.36,
+          "fade": 3,
+          "fadeExact": 3.67,
+          "vwap": 2.1116,
+          "vsVwap": "above",
+          "pmHigh": 2.55,
+          "volRaw": "38.4M",
+          "volDollar": 81189645,
+          "relVol": 48.2,
+          "avgVolM": 0.8,
+          "ssr": false,
+          "reverseSplit": null,
+          "newsHeadlines": [],
+          "newsItems": [],
+          "newsStatus": "none",
+          "themes": [
+            {
+              "theme": "China Rig",
+              "confidence": 0.85,
+              "uncertain": false
+            }
+          ],
+          "themeStatus": "ok",
+          "exchange": "XNAS",
+          "tvSymbol": "NASDAQ:BYAH",
+          "newsSummary": null,
+          "bullFactors": [],
+          "bearFactors": [],
+          "setupGrade": null
+        },
+        {
+          "sym": "ANPA",
+          "hod": 103,
+          "hodExact": 103.7,
+          "news": [],
+          "tag": "NO-NEWS",
+          "name": "Rich Sparkle Holdings Limited Ordinary Shares",
+          "sector": "Industrials",
+          "country": "CN",
+          "floatM": 6.64,
+          "floatTier": "Low",
+          "floatSrc": "FP",
+          "fp": {
+            "hqCountry": "China",
+            "hqCode": "CN",
+            "incCountry": null,
+            "incCode": null,
+            "shares": 15101755,
+            "sharesAsOf": "2026-03-31",
+            "float": 6641755,
+            "floatReliable": true,
+            "canSellNow": false,
+            "canSellHow": [
+              "resale"
+            ],
+            "canSellLine": null,
+            "otherDilution": null,
+            "pendingRegs": 0,
+            "dilutionRisk": "Medium",
+            "ratings": {
+              "offering": "Low",
+              "overhead": "Low",
+              "historical": "Medium",
+              "cash": "High"
+            },
+            "cashUsd": 1701066,
+            "netCashUsd": -1079234,
+            "cashAsOf": "2026-03-31",
+            "runwayMonths": -3.1,
+            "splits": [],
+            "deficiencyNotice": null,
+            "page": null,
+            "built": "2026-12-01 23:25 ET"
+          },
+          "marketCap": "$22M",
+          "riskBadges": [
+            "Float 6.64M"
+          ],
+          "sections": [
+            {
+              "title": "Why it ran",
+              "emoji": null,
+              "bullets": [
+                "No filings or news catalyst — social-driven",
+                "Float 6.64M + RelVol 24.5x"
+              ],
+              "prose": null
+            }
+          ],
+          "reasons": [
+            "No filings or news catalyst — social-driven",
+            "Float 6.64M + RelVol 24.5x"
+          ],
+          "insights": [],
+          "jmtNotes": [],
+          "tldr": [],
+          "prevClose": 1.08,
+          "open": 1.2,
+          "gapPct": 11.11,
+          "time": "regular session",
+          "session": "afternoon",
+          "high": 2.2,
+          "hodTimeExact": "12:00 PM ET",
+          "close": 1.47,
+          "fade": 33,
+          "fadeExact": 33.18,
+          "vwap": 1.5298,
+          "vsVwap": "below",
+          "pmHigh": 1.1,
+          "volRaw": "4.3M",
+          "volDollar": 6518863,
+          "relVol": 24.5,
+          "avgVolM": 0.2,
+          "ssr": true,
+          "reverseSplit": null,
+          "newsHeadlines": [],
+          "newsItems": [],
+          "newsStatus": "none",
+          "themes": [
+            {
+              "theme": "China Rig",
+              "confidence": 0.95,
+              "uncertain": false
+            }
+          ],
+          "themeStatus": "ok",
+          "exchange": "XNAS",
+          "tvSymbol": "NASDAQ:ANPA",
+          "newsSummary": null,
+          "bullFactors": [],
+          "bearFactors": [],
+          "setupGrade": null
+        },
+        {
+          "sym": "AMOD",
+          "hod": 78,
+          "hodExact": 78.84,
+          "news": [],
+          "tag": "NO-NEWS",
+          "name": "Alpha Modus Holdings, Inc. Class A Common Stock",
+          "sector": "Technology",
+          "country": "US",
+          "floatM": 8.44,
+          "floatTier": "Low",
+          "floatSrc": "FP",
+          "fp": {
+            "hqCountry": "United States",
+            "hqCode": "US",
+            "incCountry": "United States",
+            "incCode": "US",
+            "shares": 63915726,
+            "sharesAsOf": "2026-11-16",
+            "float": 8441440,
+            "floatReliable": true,
+            "canSellNow": false,
+            "canSellHow": [
+              "atm",
+              "resale"
+            ],
+            "canSellLine": "Not today: no ATM or equity line until Oct 22, 2027 (1-year variable-rate ban from the Oct 22 offering).",
+            "otherDilution": "2.72M shares from convertibles can convert now A private placement needs no registration",
+            "pendingRegs": 0,
+            "dilutionRisk": "Medium",
+            "ratings": {
+              "offering": "High",
+              "overhead": "Low",
+              "historical": "High",
+              "cash": "Medium"
+            },
+            "cashUsd": 355742,
+            "netCashUsd": 5240999,
+            "cashAsOf": "2026-09-30",
+            "runwayMonths": 14.2,
+            "splits": [
+              {
+                "ratio": 40,
+                "direction": "reverse",
+                "effective": "2026-06-15"
+              }
+            ],
+            "deficiencyNotice": "2026-01-16",
+            "page": null,
+            "built": "2026-12-01 23:25 ET"
+          },
+          "marketCap": "$7M",
+          "riskBadges": [
+            "Float 8.44M"
+          ],
+          "sections": [
+            {
+              "title": "Why it ran",
+              "emoji": null,
+              "bullets": [
+                "No filings or news catalyst — social-driven",
+                "Float 8.44M + RelVol 231.3x"
+              ],
+              "prose": null
+            }
+          ],
+          "reasons": [
+            "No filings or news catalyst — social-driven",
+            "Float 8.44M + RelVol 231.3x"
+          ],
+          "insights": [],
+          "jmtNotes": [],
+          "tldr": [],
+          "prevClose": 0.424,
+          "open": 0.5211,
+          "gapPct": 22.9,
+          "time": "regular session",
+          "session": "morning",
+          "high": 0.7583,
+          "hodTimeExact": "11:43 AM ET",
+          "close": 0.1127,
+          "fade": 85,
+          "fadeExact": 85.14,
+          "vwap": 0.3556,
+          "vsVwap": "below",
+          "pmHigh": 0.44,
+          "volRaw": "260.3M",
+          "volDollar": 92556333,
+          "relVol": 231.3,
+          "avgVolM": 1.1,
+          "ssr": true,
+          "reverseSplit": null,
+          "newsHeadlines": [],
+          "newsItems": [],
+          "newsStatus": "none",
+          "themes": [],
+          "themeStatus": "nonews",
+          "exchange": "XNAS",
+          "tvSymbol": "NASDAQ:AMOD",
+          "newsSummary": null,
+          "bullFactors": [],
+          "bearFactors": [],
+          "setupGrade": null
+        }
+      ],
+      "hod": 375,
+      "fade": 20,
+      "hodTime": "regular session",
+      "theme": "Hot Tape",
+      "note": "EZGO led +375.0% (9% fade). 7/10 held <20% fade. news: EZGO — \"Form 6-K\".",
+      "aiSummary": null
+    },
     {
       "date": "2026-12-01",
       "runners": [
