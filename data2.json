@@ -1,7 +1,7 @@
 {
   "schema": "heat-gauge.v1",
-  "exportedAt": "2026-12-01T13:44:37.117900Z",
-  "count": 10369,
+  "exportedAt": "2026-12-02T13:23:20.398757Z",
+  "count": 10378,
   "thresholds": {
     "hodHot": 150,
     "hodNeutralLo": 100,
@@ -9,6 +9,1241 @@
     "fadeCold": 40
   },
   "entries": [
+    {
+      "date": "2026-12-01",
+      "runners": [
+        {
+          "sym": "JEM",
+          "hod": 829,
+          "hodExact": 829.73,
+          "news": [
+            "707 Cayman Holdings (Nasdaq: JEM) signs 180-day pilot to explore apparel opportunities in Southeast Asia and South America",
+            "Form 6-K",
+            "707 Cayman Holdings (Nasdaq: JEM) signs MOU with Precious Choice Global to explore computing infrastructure for AI and cryptocurrency projects"
+          ],
+          "tag": "SYMPATHY",
+          "name": "707 Cayman Holdings Limited Ordinary Shares",
+          "sector": "Consumer Cyclical",
+          "country": "CN",
+          "floatM": 10.63,
+          "floatTier": "Mid",
+          "floatSrc": "FP",
+          "fp": {
+            "hqCountry": "China",
+            "hqCode": "CN",
+            "incCountry": "Hong Kong",
+            "incCode": "HK",
+            "shares": 10662816,
+            "sharesAsOf": "2026-11-24",
+            "float": 10630291,
+            "floatReliable": true,
+            "canSellNow": true,
+            "canSellHow": [
+              "equity_line",
+              "resale"
+            ],
+            "canSellLine": "Hudson Global Ventures Equity Purchase Agreement (ELOC) (162,771 shares left). Up to about $400K over the next 12 months.",
+            "otherDilution": null,
+            "pendingRegs": 0,
+            "dilutionRisk": "Low",
+            "ratings": {
+              "offering": "Low",
+              "overhead": "Low",
+              "historical": "High",
+              "cash": "Low"
+            },
+            "cashUsd": 5100000,
+            "netCashUsd": 9297029,
+            "cashAsOf": "2026-03-31",
+            "runwayMonths": 101.7,
+            "splits": [
+              {
+                "ratio": 12,
+                "direction": "reverse",
+                "effective": "2026-07-14"
+              },
+              {
+                "ratio": 20,
+                "direction": "reverse",
+                "effective": "2026-04-13"
+              }
+            ],
+            "deficiencyNotice": null,
+            "page": null,
+            "built": "2026-12-01 23:25 ET"
+          },
+          "marketCap": "$150M",
+          "riskBadges": [],
+          "sections": [
+            {
+              "title": "Why it ran",
+              "emoji": null,
+              "bullets": [
+                "No filings or news catalyst — social-driven",
+                "Float 10.63M + RelVol 847.6x"
+              ],
+              "prose": null
+            }
+          ],
+          "reasons": [
+            "No filings or news catalyst — social-driven",
+            "Float 10.63M + RelVol 847.6x"
+          ],
+          "insights": [],
+          "jmtNotes": [],
+          "tldr": [],
+          "prevClose": 1.85,
+          "open": 3.935,
+          "gapPct": 112.7,
+          "time": "regular session",
+          "session": "afternoon",
+          "high": 17.2,
+          "hodTimeExact": "12:56 PM ET",
+          "close": 14.03,
+          "fade": 18,
+          "fadeExact": 18.43,
+          "vwap": 8.4004,
+          "vsVwap": "above",
+          "pmHigh": 5.87,
+          "volRaw": "102.9M",
+          "volDollar": 864578266,
+          "relVol": 847.6,
+          "avgVolM": 0.1,
+          "ssr": true,
+          "reverseSplit": null,
+          "newsHeadlines": [
+            "707 Cayman Holdings (Nasdaq: JEM) signs 180-day pilot to explore apparel opportunities in Southeast Asia and South America",
+            "Form 6-K",
+            "707 Cayman Holdings (Nasdaq: JEM) signs MOU with Precious Choice Global to explore computing infrastructure for AI and cryptocurrency projects"
+          ],
+          "newsItems": [
+            {
+              "title": "707 Cayman Holdings (Nasdaq: JEM) signs 180-day pilot to explore apparel opportunities in Southeast Asia and South America",
+              "url": "https://www.stocktitan.net/news/JEM/707-cayman-holdings-nasdaq-jem-signs-180-day-pilot-to-explore-iydcvqtvpuoq.html",
+              "publisher": "StockTitan",
+              "published_utc": "2026-12-02T08:50:00Z",
+              "source_type": "PR",
+              "rel": "after"
+            },
+            {
+              "title": "Form 6-K",
+              "url": "https://www.sec.gov/Archives/edgar/data/2018222/000149315226054741/form6-k.htm",
+              "publisher": "SEC EDGAR",
+              "published_utc": "2026-12-01T21:00:00Z",
+              "source_type": "SEC",
+              "form": "6-K",
+              "rel": "after"
+            },
+            {
+              "title": "707 Cayman Holdings (Nasdaq: JEM) signs MOU with Precious Choice Global to explore computing infrastructure for AI and cryptocurrency projects",
+              "url": "https://www.stocktitan.net/news/JEM/707-cayman-holdings-nasdaq-jem-signs-mou-with-precious-choice-global-s3ar6isykzja.html",
+              "publisher": "StockTitan",
+              "published_utc": "2026-12-01T08:50:00Z",
+              "source_type": "PR",
+              "rel": "before"
+            }
+          ],
+          "newsStatus": "ok",
+          "themes": [
+            {
+              "theme": "China Rig",
+              "confidence": 0.85,
+              "uncertain": false
+            },
+            {
+              "theme": "AI",
+              "confidence": 0.45,
+              "uncertain": true
+            },
+            {
+              "theme": "Crypto/Bitcoin",
+              "confidence": 0.4,
+              "uncertain": true
+            }
+          ],
+          "themeStatus": "ok",
+          "exchange": "XNAS",
+          "tvSymbol": "NASDAQ:JEM",
+          "newsSummary": null,
+          "bullFactors": [],
+          "bearFactors": [],
+          "setupGrade": null
+        },
+        {
+          "sym": "OMH",
+          "hod": 236,
+          "hodExact": 236.68,
+          "news": [
+            "Form 6-K",
+            "424B5 offering"
+          ],
+          "tag": "OFFERING",
+          "name": "Ohmyhome Limited Class A Ordinary Shares",
+          "sector": "Communication Services",
+          "country": "SG",
+          "floatM": 35.33,
+          "floatTier": "Thick",
+          "floatSrc": "FP",
+          "fp": {
+            "hqCountry": "Singapore",
+            "hqCode": "SG",
+            "incCountry": "Cayman Islands",
+            "incCode": "KY",
+            "shares": 35328724,
+            "sharesAsOf": "2026-12-01",
+            "float": 35328724,
+            "floatReliable": true,
+            "canSellNow": true,
+            "canSellHow": [
+              "shelf",
+              "equity_line"
+            ],
+            "canSellLine": null,
+            "otherDilution": null,
+            "pendingRegs": 0,
+            "dilutionRisk": "High",
+            "ratings": {
+              "offering": "High",
+              "overhead": "High",
+              "historical": "High",
+              "cash": "Low"
+            },
+            "cashUsd": 3094408,
+            "netCashUsd": 7094408,
+            "cashAsOf": "2026-06-30",
+            "runwayMonths": null,
+            "splits": [
+              {
+                "ratio": 50,
+                "direction": "reverse",
+                "effective": "2026-08-31"
+              }
+            ],
+            "deficiencyNotice": null,
+            "page": null,
+            "built": "2026-12-01 23:25 ET"
+          },
+          "marketCap": "$396M",
+          "riskBadges": [],
+          "sections": [
+            {
+              "title": "Why it ran",
+              "emoji": null,
+              "bullets": [
+                "No direct catalyst — sector/sympathy driven"
+              ],
+              "prose": null
+            }
+          ],
+          "reasons": [
+            "No direct catalyst — sector/sympathy driven"
+          ],
+          "insights": [],
+          "jmtNotes": [],
+          "tldr": [],
+          "prevClose": 4.28,
+          "open": 4.3,
+          "gapPct": 0.47,
+          "time": "regular session",
+          "session": "afternoon",
+          "high": 14.41,
+          "hodTimeExact": "03:41 PM ET",
+          "close": 11.22,
+          "fade": 22,
+          "fadeExact": 22.14,
+          "vwap": 9.1688,
+          "vsVwap": "above",
+          "pmHigh": 4.42,
+          "volRaw": "95.1M",
+          "volDollar": 871628809,
+          "relVol": 6.2,
+          "avgVolM": 15.4,
+          "ssr": false,
+          "reverseSplit": null,
+          "newsHeadlines": [
+            "Form 6-K",
+            "424B5 offering"
+          ],
+          "newsItems": [
+            {
+              "title": "Form 6-K",
+              "url": "https://www.sec.gov/Archives/edgar/data/1944902/000121390026125481/ea0314042-6k_ohmyswift.htm",
+              "publisher": "SEC EDGAR",
+              "published_utc": "2026-12-01T21:00:00Z",
+              "source_type": "SEC",
+              "form": "6-K",
+              "rel": "after"
+            },
+            {
+              "title": "424B5 offering",
+              "url": "https://www.sec.gov/Archives/edgar/data/1944902/000121390026125231/ea0314041-424b5_ohmyswift.htm",
+              "publisher": "SEC EDGAR",
+              "published_utc": "2026-12-01T21:00:00Z",
+              "source_type": "SEC",
+              "form": "424B5",
+              "rel": "after"
+            }
+          ],
+          "newsStatus": "ok",
+          "themes": [],
+          "themeStatus": "none",
+          "exchange": "XNAS",
+          "tvSymbol": "NASDAQ:OMH",
+          "newsSummary": null,
+          "bullFactors": [],
+          "bearFactors": [],
+          "setupGrade": null
+        },
+        {
+          "sym": "AMBR",
+          "hod": 147,
+          "hodExact": 147.43,
+          "news": [
+            "Form 6-K",
+            "Amber International Holding Limited Announces New Share Repurchase Program of Up to US$20 Million",
+            "Amber International Holding Limited Reports Third Quarter 2026 Unaudited Results: Agentic Revenue Grew 22% QoQ to Two-Thirds of Total Revenue, Record Operating Income; Announces Up to US$20.0 Million Share Repurchase Program",
+            "Amber International Holding Limited to Report Third Quarter 2026 Financial Results and Host Earnings Call on December 1, 2026"
+          ],
+          "tag": "EARNINGS",
+          "name": "Amber International Holding Limited American Depositary Shares",
+          "sector": "Unknown",
+          "country": "SG",
+          "floatM": 54.58,
+          "floatTier": "Mega Thick",
+          "floatSrc": "FP",
+          "fp": {
+            "hqCountry": "Singapore",
+            "hqCode": "SG",
+            "incCountry": null,
+            "incCode": null,
+            "shares": 435143020,
+            "sharesAsOf": "2026-10-23",
+            "float": 54576809,
+            "floatReliable": true,
+            "canSellNow": false,
+            "canSellHow": [],
+            "canSellLine": null,
+            "otherDilution": null,
+            "pendingRegs": 0,
+            "dilutionRisk": "Low",
+            "ratings": {
+              "offering": "Low",
+              "overhead": "Low",
+              "historical": "High",
+              "cash": "Low"
+            },
+            "cashUsd": 83133000,
+            "netCashUsd": 83133000,
+            "cashAsOf": "2026-06-30",
+            "runwayMonths": null,
+            "splits": [],
+            "deficiencyNotice": null,
+            "page": null,
+            "built": "2026-12-01 23:25 ET"
+          },
+          "marketCap": "$622M",
+          "riskBadges": [],
+          "sections": [
+            {
+              "title": "Why it ran",
+              "emoji": null,
+              "bullets": [
+                "Material news catalyst from credible publisher",
+                "Clean capital structure — no active ATM/shelf/ITM warrants"
+              ],
+              "prose": null
+            }
+          ],
+          "reasons": [
+            "Material news catalyst from credible publisher",
+            "Clean capital structure — no active ATM/shelf/ITM warrants"
+          ],
+          "insights": [],
+          "jmtNotes": [],
+          "tldr": [],
+          "prevClose": 0.6426,
+          "open": 0.7732,
+          "gapPct": 20.32,
+          "time": "regular session",
+          "session": "afternoon",
+          "high": 1.59,
+          "hodTimeExact": "01:33 PM ET",
+          "close": 1.43,
+          "fade": 10,
+          "fadeExact": 10.06,
+          "vwap": 1.0134,
+          "vsVwap": "above",
+          "pmHigh": 0.9071,
+          "volRaw": "42.4M",
+          "volDollar": 42989023,
+          "relVol": 439.4,
+          "avgVolM": 0.1,
+          "ssr": true,
+          "reverseSplit": null,
+          "newsHeadlines": [
+            "Form 6-K",
+            "Amber International Holding Limited Announces New Share Repurchase Program of Up to US$20 Million",
+            "Amber International Holding Limited Reports Third Quarter 2026 Unaudited Results: Agentic Revenue Grew 22% QoQ to Two-Thirds of Total Revenue, Record Operating Income; Announces Up to US$20.0 Million Share Repurchase Program",
+            "Amber International Holding Limited to Report Third Quarter 2026 Financial Results and Host Earnings Call on December 1, 2026"
+          ],
+          "newsItems": [
+            {
+              "title": "Form 6-K",
+              "url": "https://www.sec.gov/Archives/edgar/data/1697818/000110465926133082/tm2630983d1_6k.htm",
+              "publisher": "SEC EDGAR",
+              "published_utc": "2026-12-01T21:00:00Z",
+              "source_type": "SEC",
+              "form": "6-K",
+              "rel": "after"
+            },
+            {
+              "title": "Amber International Holding Limited Announces New Share Repurchase Program of Up to US$20 Million",
+              "url": "https://www.stocktitan.net/news/AMBR/amber-international-holding-limited-announces-new-share-repurchase-m9xb106vi03k.html",
+              "publisher": "StockTitan",
+              "published_utc": "2026-12-01T12:00:00Z",
+              "source_type": "PR",
+              "rel": "after"
+            },
+            {
+              "title": "Amber International Holding Limited Reports Third Quarter 2026 Unaudited Results: Agentic Revenue Grew 22% QoQ to Two-Thirds of Total Revenue, Record Operating Income; Announces Up to US$20.0 Million Share Repurchase Program",
+              "url": "https://www.stocktitan.net/news/AMBR/amber-international-holding-limited-reports-third-quarter-2026-t4zse4m8whm7.html",
+              "publisher": "StockTitan",
+              "published_utc": "2026-12-01T11:05:00Z",
+              "source_type": "PR",
+              "rel": "after"
+            },
+            {
+              "title": "Amber International Holding Limited to Report Third Quarter 2026 Financial Results and Host Earnings Call on December 1, 2026",
+              "url": "https://www.stocktitan.net/news/AMBR/amber-international-holding-limited-to-report-third-quarter-2026-xrczcocphp7o.html",
+              "publisher": "StockTitan",
+              "published_utc": "2026-11-24T12:00:00Z",
+              "source_type": "PR",
+              "rel": "before"
+            }
+          ],
+          "newsStatus": "ok",
+          "themes": [
+            {
+              "theme": "AI",
+              "confidence": 0.85,
+              "uncertain": false
+            }
+          ],
+          "themeStatus": "ok",
+          "exchange": "XNAS",
+          "tvSymbol": "NASDAQ:AMBR",
+          "newsSummary": null,
+          "bullFactors": [],
+          "bearFactors": [],
+          "setupGrade": null
+        },
+        {
+          "sym": "HDRN",
+          "hod": 126,
+          "hodExact": 126.8,
+          "news": [
+            "424B3 offering",
+            "Form 8-K",
+            "Hadron Energy Adds Three Nuclear Engineering Leaders with More Than 50 Years of Combined Industry Experience to Accelerate Microreactor Commercialization"
+          ],
+          "tag": "OFFERING",
+          "name": "Hadron Energy, Inc. Common Stock",
+          "sector": "Utilities",
+          "country": "US",
+          "floatM": 16.62,
+          "floatTier": "Mid",
+          "floatSrc": "FP",
+          "fp": {
+            "hqCountry": "United States",
+            "hqCode": "US",
+            "incCountry": "United States",
+            "incCode": "US",
+            "shares": 70974018,
+            "sharesAsOf": "2026-11-05",
+            "float": 16617386,
+            "floatReliable": true,
+            "canSellNow": false,
+            "canSellHow": [
+              "resale"
+            ],
+            "canSellLine": null,
+            "otherDilution": null,
+            "pendingRegs": 0,
+            "dilutionRisk": "Low",
+            "ratings": {
+              "offering": "Low",
+              "overhead": "Medium",
+              "historical": "Low",
+              "cash": "Medium"
+            },
+            "cashUsd": 19667000,
+            "netCashUsd": 18070816,
+            "cashAsOf": "2026-09-30",
+            "runwayMonths": 23.5,
+            "splits": [],
+            "deficiencyNotice": "2026-11-25",
+            "page": null,
+            "built": "2026-12-01 23:25 ET"
+          },
+          "marketCap": "$22M",
+          "riskBadges": [],
+          "sections": [
+            {
+              "title": "Why it ran",
+              "emoji": null,
+              "bullets": [
+                "No filings or news catalyst — social-driven",
+                "Float 16.62M + RelVol 122.1x"
+              ],
+              "prose": null
+            }
+          ],
+          "reasons": [
+            "No filings or news catalyst — social-driven",
+            "Float 16.62M + RelVol 122.1x"
+          ],
+          "insights": [],
+          "jmtNotes": [],
+          "tldr": [],
+          "prevClose": 0.175,
+          "open": 0.182,
+          "gapPct": 4.0,
+          "time": "regular session",
+          "session": "afternoon",
+          "high": 0.3969,
+          "hodTimeExact": "03:32 PM ET",
+          "close": 0.315,
+          "fade": 20,
+          "fadeExact": 20.63,
+          "vwap": 0.3255,
+          "vsVwap": "below",
+          "pmHigh": 0.18,
+          "volRaw": "28.6M",
+          "volDollar": 9319230,
+          "relVol": 122.1,
+          "avgVolM": 0.2,
+          "ssr": true,
+          "reverseSplit": null,
+          "newsHeadlines": [
+            "424B3 offering",
+            "Form 8-K",
+            "Hadron Energy Adds Three Nuclear Engineering Leaders with More Than 50 Years of Combined Industry Experience to Accelerate Microreactor Commercialization"
+          ],
+          "newsItems": [
+            {
+              "title": "424B3 offering",
+              "url": "https://www.sec.gov/Archives/edgar/data/2023730/000119312526478650/hdrn_prosp_424b3_1125202.htm",
+              "publisher": "SEC EDGAR",
+              "published_utc": "2026-11-25T21:00:00Z",
+              "source_type": "SEC",
+              "form": "424B3",
+              "rel": "before"
+            },
+            {
+              "title": "Form 8-K",
+              "url": "https://www.sec.gov/Archives/edgar/data/2023730/000119312526478632/hdrn-20261125.htm",
+              "publisher": "SEC EDGAR",
+              "published_utc": "2026-11-25T21:00:00Z",
+              "source_type": "SEC",
+              "form": "8-K",
+              "rel": "before"
+            },
+            {
+              "title": "Hadron Energy Adds Three Nuclear Engineering Leaders with More Than 50 Years of Combined Industry Experience to Accelerate Microreactor Commercialization",
+              "url": "https://www.stocktitan.net/news/HDRN/hadron-energy-adds-three-nuclear-engineering-leaders-with-more-than-0sfhx59vsdb8.html",
+              "publisher": "StockTitan",
+              "published_utc": "2026-11-24T13:00:00Z",
+              "source_type": "PR",
+              "rel": "before"
+            }
+          ],
+          "newsStatus": "ok",
+          "themes": [
+            {
+              "theme": "Nuclear/Uranium",
+              "confidence": 0.95,
+              "uncertain": false
+            }
+          ],
+          "themeStatus": "ok",
+          "exchange": "XNAS",
+          "tvSymbol": "NASDAQ:HDRN",
+          "newsSummary": null,
+          "bullFactors": [],
+          "bearFactors": [],
+          "setupGrade": null
+        },
+        {
+          "sym": "GLAS",
+          "hod": 110,
+          "hodExact": 110.17,
+          "news": [
+            "Form 6-K"
+          ],
+          "tag": "NO-NEWS",
+          "name": "Glass House Brands Inc.",
+          "sector": "Unknown",
+          "country": "US",
+          "floatM": 98.29,
+          "floatTier": "Mega Thick",
+          "floatSrc": "FP",
+          "fp": {
+            "hqCountry": "United States",
+            "hqCode": "US",
+            "incCountry": "Canada",
+            "incCode": "CA",
+            "shares": 98319196,
+            "sharesAsOf": "2026-11-30",
+            "float": 98290245,
+            "floatReliable": true,
+            "canSellNow": true,
+            "canSellHow": [
+              "atm"
+            ],
+            "canSellLine": null,
+            "otherDilution": null,
+            "pendingRegs": 0,
+            "dilutionRisk": "Medium",
+            "ratings": {
+              "offering": "High",
+              "overhead": "High",
+              "historical": "Medium",
+              "cash": "Low"
+            },
+            "cashUsd": 36300000,
+            "netCashUsd": -33644836,
+            "cashAsOf": "2026-09-30",
+            "runwayMonths": 28.6,
+            "splits": [],
+            "deficiencyNotice": null,
+            "page": null,
+            "built": "2026-12-01 23:25 ET"
+          },
+          "marketCap": "$232M",
+          "riskBadges": [],
+          "sections": [
+            {
+              "title": "Why it ran",
+              "emoji": null,
+              "bullets": [
+                "No direct catalyst — sector/sympathy driven"
+              ],
+              "prose": null
+            }
+          ],
+          "reasons": [
+            "No direct catalyst — sector/sympathy driven"
+          ],
+          "insights": [],
+          "jmtNotes": [],
+          "tldr": [],
+          "prevClose": 1.18,
+          "open": 1.5,
+          "gapPct": 27.12,
+          "time": "regular session",
+          "session": "after-hours",
+          "high": 2.48,
+          "hodTimeExact": "04:41 PM ET",
+          "close": 2.36,
+          "fade": 4,
+          "fadeExact": 4.84,
+          "vwap": 2.0341,
+          "vsVwap": "above",
+          "pmHigh": 1.42,
+          "volRaw": "37.6M",
+          "volDollar": 76468708,
+          "relVol": 13.0,
+          "avgVolM": 2.9,
+          "ssr": false,
+          "reverseSplit": null,
+          "newsHeadlines": [
+            "Form 6-K"
+          ],
+          "newsItems": [
+            {
+              "title": "Form 6-K",
+              "url": "https://www.sec.gov/Archives/edgar/data/1848731/000184873126000045/glas20261216-knewsrelease.htm",
+              "publisher": "SEC EDGAR",
+              "published_utc": "2026-12-01T21:00:00Z",
+              "source_type": "SEC",
+              "form": "6-K",
+              "rel": "after"
+            }
+          ],
+          "newsStatus": "ok",
+          "themes": [],
+          "themeStatus": "none",
+          "exchange": "XNYS",
+          "tvSymbol": "NYSE:GLAS",
+          "newsSummary": null,
+          "bullFactors": [],
+          "bearFactors": [],
+          "setupGrade": null
+        },
+        {
+          "sym": "BIAF",
+          "hod": 104,
+          "hodExact": 104.72,
+          "news": [
+            "Form 8-K",
+            "bioAffinity Technologies Receives Notice of Allowance for Canadian Patent Expanding Global Protection of Method Under Development to Treat Multiple Cancer Types",
+            "S-1/A",
+            "S-3 shelf"
+          ],
+          "tag": "COMPLIANCE",
+          "name": "bioAffinity Technologies, Inc. Common Stock",
+          "sector": "Healthcare",
+          "country": "US",
+          "floatM": 1.81,
+          "floatTier": "Micro",
+          "floatSrc": "AE",
+          "fp": {
+            "hqCountry": "United States",
+            "hqCode": "US",
+            "incCountry": "United States",
+            "incCode": "US",
+            "shares": 2356842,
+            "sharesAsOf": "2026-11-20",
+            "float": 1716679,
+            "floatReliable": false,
+            "canSellNow": false,
+            "canSellHow": [
+              "resale"
+            ],
+            "canSellLine": "Not today: no new shares until Dec 30 (standstill from the Oct 9 offering); no ATM or other equity line until Apr 9, 2027 (variable-rate ban from the Oct 9 offering).",
+            "otherDilution": "536.8K warrant shares can be exercised now (pre-funded)",
+            "pendingRegs": 1,
+            "dilutionRisk": "High",
+            "ratings": {
+              "offering": "Low",
+              "overhead": "High",
+              "historical": "High",
+              "cash": "High"
+            },
+            "cashUsd": 2550034,
+            "netCashUsd": 2554009,
+            "cashAsOf": "2026-09-30",
+            "runwayMonths": 3.7,
+            "splits": [
+              {
+                "ratio": 15,
+                "direction": "reverse",
+                "effective": "2026-08-24"
+              },
+              {
+                "ratio": 30,
+                "direction": "reverse",
+                "effective": "2025-09-19"
+              }
+            ],
+            "deficiencyNotice": "2026-07-31",
+            "page": null,
+            "built": "2026-12-01 23:25 ET"
+          },
+          "marketCap": "$6M",
+          "riskBadges": [
+            "Float 1.81M"
+          ],
+          "sections": [
+            {
+              "title": "Why it ran",
+              "emoji": null,
+              "bullets": [
+                "No filings or news catalyst — social-driven",
+                "Float 1.81M + RelVol 845.6x"
+              ],
+              "prose": null
+            }
+          ],
+          "reasons": [
+            "No filings or news catalyst — social-driven",
+            "Float 1.81M + RelVol 845.6x"
+          ],
+          "insights": [],
+          "jmtNotes": [],
+          "tldr": [],
+          "prevClose": 1.48,
+          "open": 1.48,
+          "gapPct": 0.0,
+          "time": "regular session",
+          "session": "afternoon",
+          "high": 3.0299,
+          "hodTimeExact": "12:27 PM ET",
+          "close": 2.65,
+          "fade": 12,
+          "fadeExact": 12.54,
+          "vwap": 2.5053,
+          "vsVwap": "above",
+          "pmHigh": 1.8,
+          "volRaw": "53.2M",
+          "volDollar": 133212977,
+          "relVol": 845.6,
+          "avgVolM": 0.1,
+          "ssr": false,
+          "reverseSplit": null,
+          "newsHeadlines": [
+            "Form 8-K",
+            "bioAffinity Technologies Receives Notice of Allowance for Canadian Patent Expanding Global Protection of Method Under Development to Treat Multiple Cancer Types",
+            "S-1/A",
+            "S-3 shelf"
+          ],
+          "newsItems": [
+            {
+              "title": "Form 8-K",
+              "url": "https://www.sec.gov/Archives/edgar/data/1712762/000149315226054778/form8-k.htm",
+              "publisher": "SEC EDGAR",
+              "published_utc": "2026-12-01T21:00:00Z",
+              "source_type": "SEC",
+              "form": "8-K",
+              "rel": "after"
+            },
+            {
+              "title": "bioAffinity Technologies Receives Notice of Allowance for Canadian Patent Expanding Global Protection of Method Under Development to Treat Multiple Cancer Types",
+              "url": "https://www.stocktitan.net/news/BIAF/bio-affinity-technologies-receives-notice-of-allowance-for-canadian-73obhybn4cf4.html",
+              "publisher": "StockTitan",
+              "published_utc": "2026-12-01T13:00:00Z",
+              "source_type": "PR",
+              "rel": "before"
+            },
+            {
+              "title": "S-1/A",
+              "url": "https://www.sec.gov/Archives/edgar/data/1712762/000149315226054208/forms-1a.htm",
+              "publisher": "SEC EDGAR",
+              "published_utc": "2026-11-25T21:00:00Z",
+              "source_type": "SEC",
+              "form": "S-1/A",
+              "rel": "before"
+            },
+            {
+              "title": "S-3 shelf",
+              "url": "https://www.sec.gov/Archives/edgar/data/1712762/000149315226054052/forms-3.htm",
+              "publisher": "SEC EDGAR",
+              "published_utc": "2026-11-24T21:00:00Z",
+              "source_type": "SEC",
+              "form": "S-3",
+              "rel": "before"
+            }
+          ],
+          "newsStatus": "ok",
+          "themes": [
+            {
+              "theme": "Biotech-Clinical",
+              "confidence": 0.85,
+              "uncertain": false
+            },
+            {
+              "theme": "Medical Device",
+              "confidence": 0.6,
+              "uncertain": false
+            }
+          ],
+          "themeStatus": "ok",
+          "exchange": "XNAS",
+          "tvSymbol": "NASDAQ:BIAF",
+          "newsSummary": null,
+          "bullFactors": [],
+          "bearFactors": [],
+          "setupGrade": null
+        },
+        {
+          "sym": "TPST",
+          "hod": 88,
+          "hodExact": 88.82,
+          "news": [
+            "Tempest Therapeutics Reports Positive Initial Phase 1 Results for TPST-4903 Dual-Targeting In Vivo CAR-T in Relapsed or Refractory Multiple Myeloma",
+            "Form 8-K"
+          ],
+          "tag": "PHASE-1",
+          "name": "Tempest Therapeutics, Inc. Common Stock",
+          "sector": "Healthcare",
+          "country": "US",
+          "floatM": 7.8,
+          "floatTier": "Low",
+          "floatSrc": "FP",
+          "fp": {
+            "hqCountry": "United States",
+            "hqCode": "US",
+            "incCountry": "United States",
+            "incCode": "US",
+            "shares": 23678599,
+            "sharesAsOf": "2026-11-30",
+            "float": 7802140,
+            "floatReliable": true,
+            "canSellNow": true,
+            "canSellHow": [
+              "equity_line",
+              "resale"
+            ],
+            "canSellLine": "Lincoln Park Capital purchase agreement ($3.63M left: 7,650,000 registered shares); S-3 universal shelf ($2.06M left); S-3 shelf 333-299142 ($2.06M left); S-3 shelf 333-297061 ($2.06M left). Up to about $2.06M over the next 12 months (the baby-shelf limit is per company: the shelves share it).",
+            "otherDilution": "3.11M warrant shares can be exercised now (pre-funded) A private placement needs no registration",
+            "pendingRegs": 0,
+            "dilutionRisk": "High",
+            "ratings": {
+              "offering": "Medium",
+              "overhead": "High",
+              "historical": "High",
+              "cash": "High"
+            },
+            "cashUsd": 897000,
+            "netCashUsd": -8212067,
+            "cashAsOf": "2026-09-30",
+            "runwayMonths": null,
+            "splits": [
+              {
+                "ratio": 13,
+                "direction": "reverse",
+                "effective": "2025-04-09"
+              },
+              {
+                "ratio": 15,
+                "direction": "reverse",
+                "effective": "2021-06-28"
+              },
+              {
+                "ratio": 15,
+                "direction": "reverse",
+                "effective": "2018-12-10"
+              }
+            ],
+            "deficiencyNotice": "2026-01-09",
+            "page": null,
+            "built": "2026-12-01 23:25 ET"
+          },
+          "marketCap": "$11M",
+          "riskBadges": [
+            "Float 7.8M"
+          ],
+          "sections": [
+            {
+              "title": "Why it ran",
+              "emoji": null,
+              "bullets": [
+                "Material news catalyst from credible publisher",
+                "Clean capital structure — no active ATM/shelf/ITM warrants"
+              ],
+              "prose": null
+            }
+          ],
+          "reasons": [
+            "Material news catalyst from credible publisher",
+            "Clean capital structure — no active ATM/shelf/ITM warrants"
+          ],
+          "insights": [],
+          "jmtNotes": [],
+          "tldr": [],
+          "prevClose": 0.3032,
+          "open": 0.4713,
+          "gapPct": 55.43,
+          "time": "regular session",
+          "session": "morning",
+          "high": 0.5725,
+          "hodTimeExact": "09:43 AM ET",
+          "close": 0.474,
+          "fade": 17,
+          "fadeExact": 17.21,
+          "vwap": 0.4744,
+          "vsVwap": "below",
+          "pmHigh": 0.4732,
+          "volRaw": "343.6M",
+          "volDollar": 163011560,
+          "relVol": 149.4,
+          "avgVolM": 2.3,
+          "ssr": false,
+          "reverseSplit": null,
+          "newsHeadlines": [
+            "Tempest Therapeutics Reports Positive Initial Phase 1 Results for TPST-4903 Dual-Targeting In Vivo CAR-T in Relapsed or Refractory Multiple Myeloma",
+            "Form 8-K"
+          ],
+          "newsItems": [
+            {
+              "title": "Tempest Therapeutics Reports Positive Initial Phase 1 Results for TPST-4903 Dual-Targeting In Vivo CAR-T in Relapsed or Refractory Multiple Myeloma",
+              "url": "https://www.stocktitan.net/news/TPST/tempest-therapeutics-reports-positive-initial-phase-1-results-for-z2e5wh9sop20.html",
+              "publisher": "StockTitan",
+              "published_utc": "2026-12-01T13:11:00Z",
+              "source_type": "PR",
+              "rel": "before"
+            },
+            {
+              "title": "Form 8-K",
+              "url": "https://www.sec.gov/Archives/edgar/data/1544227/000121390026124969/ea0313913-8k_tempest.htm",
+              "publisher": "SEC EDGAR",
+              "published_utc": "2026-11-30T21:00:00Z",
+              "source_type": "SEC",
+              "form": "8-K",
+              "rel": "before"
+            }
+          ],
+          "newsStatus": "ok",
+          "themes": [
+            {
+              "theme": "Biotech-Clinical",
+              "confidence": 0.95,
+              "uncertain": false
+            }
+          ],
+          "themeStatus": "ok",
+          "exchange": "XNAS",
+          "tvSymbol": "NASDAQ:TPST",
+          "newsSummary": null,
+          "bullFactors": [],
+          "bearFactors": [],
+          "setupGrade": null
+        },
+        {
+          "sym": "INHD",
+          "hod": 87,
+          "hodExact": 87.72,
+          "news": [],
+          "tag": "NO-NEWS",
+          "name": "Inno Holdings Inc. Common Stock",
+          "sector": "Technology",
+          "country": "HK",
+          "floatM": 2.57,
+          "floatTier": "Micro",
+          "floatSrc": "AE",
+          "fp": {
+            "hqCountry": "Hong Kong",
+            "hqCode": "HK",
+            "incCountry": "United States",
+            "incCode": "US",
+            "shares": 3104581,
+            "sharesAsOf": "2026-11-20",
+            "float": 2574161,
+            "floatReliable": false,
+            "canSellNow": true,
+            "canSellHow": [
+              "atm",
+              "equity_line",
+              "resale"
+            ],
+            "canSellLine": null,
+            "otherDilution": "A private placement needs no registration",
+            "pendingRegs": 0,
+            "dilutionRisk": "High",
+            "ratings": {
+              "offering": "High",
+              "overhead": "High",
+              "historical": "High",
+              "cash": "Medium"
+            },
+            "cashUsd": 33238616,
+            "netCashUsd": 26139079,
+            "cashAsOf": "2026-06-30",
+            "runwayMonths": 20.6,
+            "splits": [
+              {
+                "ratio": 20,
+                "direction": "reverse",
+                "effective": "2026-05-04"
+              },
+              {
+                "ratio": 24,
+                "direction": "reverse",
+                "effective": "2025-12-22"
+              },
+              {
+                "ratio": 10,
+                "direction": "reverse",
+                "effective": "2024-10-10"
+              }
+            ],
+            "deficiencyNotice": null,
+            "page": null,
+            "built": "2026-12-01 23:25 ET"
+          },
+          "marketCap": "$9M",
+          "riskBadges": [
+            "Float 2.57M"
+          ],
+          "sections": [
+            {
+              "title": "Why it ran",
+              "emoji": null,
+              "bullets": [
+                "No direct catalyst — sector/sympathy driven"
+              ],
+              "prose": null
+            }
+          ],
+          "reasons": [
+            "No direct catalyst — sector/sympathy driven"
+          ],
+          "insights": [],
+          "jmtNotes": [],
+          "tldr": [],
+          "prevClose": 1.71,
+          "open": 1.72,
+          "gapPct": 0.58,
+          "time": "regular session",
+          "session": "after-hours",
+          "high": 3.21,
+          "hodTimeExact": "04:19 PM ET",
+          "close": 2.86,
+          "fade": 10,
+          "fadeExact": 10.9,
+          "vwap": 2.6671,
+          "vsVwap": "above",
+          "pmHigh": 1.7925,
+          "volRaw": "3.7M",
+          "volDollar": 9825556,
+          "relVol": 2.1,
+          "avgVolM": 1.7,
+          "ssr": false,
+          "reverseSplit": null,
+          "newsHeadlines": [],
+          "newsItems": [],
+          "newsStatus": "none",
+          "themes": [
+            {
+              "theme": "China Rig",
+              "confidence": 0.95,
+              "uncertain": false
+            }
+          ],
+          "themeStatus": "ok",
+          "exchange": "XNAS",
+          "tvSymbol": "NASDAQ:INHD",
+          "newsSummary": null,
+          "bullFactors": [],
+          "bearFactors": [],
+          "setupGrade": null
+        },
+        {
+          "sym": "YOUL",
+          "hod": 81,
+          "hodExact": 81.18,
+          "news": [
+            "Form 6-K",
+            "Youlife Launches Embodied AI Data Business with Initial Pilots in China and Southeast Asia Expansion Strategy"
+          ],
+          "tag": "SYMPATHY",
+          "name": "Youlife Group Inc. American Depositary Shares",
+          "sector": "Consumer Defensive",
+          "country": "CN",
+          "floatM": 58.4,
+          "floatTier": "Mega Thick",
+          "floatSrc": "FP",
+          "fp": {
+            "hqCountry": "China",
+            "hqCode": "CN",
+            "incCountry": null,
+            "incCode": null,
+            "shares": 81278320,
+            "sharesAsOf": "2026-11-03",
+            "float": 58398307,
+            "floatReliable": true,
+            "canSellNow": false,
+            "canSellHow": [
+              "resale"
+            ],
+            "canSellLine": "Not today: no new shares until May 3, 2027 (standstill from the Nov 4 offering).",
+            "otherDilution": null,
+            "pendingRegs": 0,
+            "dilutionRisk": "Low",
+            "ratings": {
+              "offering": "Medium",
+              "overhead": "Low",
+              "historical": "Low",
+              "cash": "Low"
+            },
+            "cashUsd": 19163360,
+            "netCashUsd": 3316398,
+            "cashAsOf": "2026-06-30",
+            "runwayMonths": null,
+            "splits": [],
+            "deficiencyNotice": null,
+            "page": null,
+            "built": "2026-12-01 23:25 ET"
+          },
+          "marketCap": "$20M",
+          "riskBadges": [],
+          "sections": [
+            {
+              "title": "Why it ran",
+              "emoji": null,
+              "bullets": [
+                "No direct catalyst — sector/sympathy driven"
+              ],
+              "prose": null
+            }
+          ],
+          "reasons": [
+            "No direct catalyst — sector/sympathy driven"
+          ],
+          "insights": [],
+          "jmtNotes": [],
+          "tldr": [],
+          "prevClose": 0.1541,
+          "open": 0.1652,
+          "gapPct": 7.2,
+          "time": "regular session",
+          "session": "after-hours",
+          "high": 0.2792,
+          "hodTimeExact": "08:55 PM ET",
+          "close": 0.243,
+          "fade": 12,
+          "fadeExact": 12.97,
+          "vwap": 0.2225,
+          "vsVwap": "above",
+          "pmHigh": 0.1576,
+          "volRaw": "13.5M",
+          "volDollar": 3010964,
+          "relVol": 12.4,
+          "avgVolM": 1.1,
+          "ssr": true,
+          "reverseSplit": null,
+          "newsHeadlines": [
+            "Form 6-K",
+            "Youlife Launches Embodied AI Data Business with Initial Pilots in China and Southeast Asia Expansion Strategy"
+          ],
+          "newsItems": [
+            {
+              "title": "Form 6-K",
+              "url": "https://www.sec.gov/Archives/edgar/data/2028177/000121390026125228/ea0314056-6k_youlife.htm",
+              "publisher": "SEC EDGAR",
+              "published_utc": "2026-12-01T21:00:00Z",
+              "source_type": "SEC",
+              "form": "6-K",
+              "rel": "after"
+            },
+            {
+              "title": "Youlife Launches Embodied AI Data Business with Initial Pilots in China and Southeast Asia Expansion Strategy",
+              "url": "https://www.stocktitan.net/news/YOUL/youlife-launches-embodied-ai-data-business-with-initial-pilots-in-iwd4x31nc5av.html",
+              "publisher": "StockTitan",
+              "published_utc": "2026-12-01T13:30:00Z",
+              "source_type": "PR",
+              "rel": "before"
+            }
+          ],
+          "newsStatus": "ok",
+          "themes": [
+            {
+              "theme": "AI",
+              "confidence": 0.7,
+              "uncertain": false
+            },
+            {
+              "theme": "China Rig",
+              "confidence": 0.6,
+              "uncertain": false
+            }
+          ],
+          "themeStatus": "ok",
+          "exchange": "XNAS",
+          "tvSymbol": "NASDAQ:YOUL",
+          "newsSummary": null,
+          "bullFactors": [],
+          "bearFactors": [],
+          "setupGrade": null
+        }
+      ],
+      "hod": 829,
+      "fade": 14,
+      "hodTime": "regular session",
+      "theme": "Hot Tape",
+      "note": "JEM led +829.73% (18% fade). 7/9 held <20% fade. news: JEM — \"707 Cayman Holdings (Nasdaq: JEM) signs 180-day pilot to explore apparel opportunities in Southeast Asia and South America\".",
+      "aiSummary": null
+    },
     {
       "date": "2026-11-30",
       "runners": [
