@@ -1,7 +1,7 @@
 {
   "schema": "heat-gauge.v1",
-  "exportedAt": "2026-12-02T22:36:01.595544Z",
-  "count": 10388,
+  "exportedAt": "2026-12-04T13:04:07.159045Z",
+  "count": 10398,
   "thresholds": {
     "hodHot": 150,
     "hodNeutralLo": 100,
@@ -9,6 +9,1321 @@
     "fadeCold": 40
   },
   "entries": [
+    {
+      "date": "2026-12-03",
+      "runners": [
+        {
+          "sym": "INV",
+          "hod": 489,
+          "hodExact": 489.39,
+          "news": [
+            "Form 8-K",
+            "Innventure, Inc. Commences Voluntary Chapter 11 Cases to Conduct Court-Supervised Sale Process"
+          ],
+          "tag": "BANKRUPTCY",
+          "name": "Innventure, Inc. Common Stock",
+          "sector": "Financial Services",
+          "country": "US",
+          "floatM": 92.53,
+          "floatTier": "Mega Thick",
+          "floatSrc": "FP",
+          "fp": {
+            "hqCountry": "United States",
+            "hqCode": "US",
+            "incCountry": "United States",
+            "incCode": "US",
+            "shares": 104700186,
+            "sharesAsOf": "2026-11-09",
+            "float": 92529489,
+            "floatReliable": true,
+            "canSellNow": true,
+            "canSellHow": [
+              "atm",
+              "equity_line",
+              "resale"
+            ],
+            "canSellLine": null,
+            "otherDilution": null,
+            "pendingRegs": 0,
+            "dilutionRisk": "High",
+            "ratings": {
+              "offering": "High",
+              "overhead": "High",
+              "historical": "High",
+              "cash": "High"
+            },
+            "cashUsd": 26952000,
+            "netCashUsd": 5556796,
+            "cashAsOf": "2026-09-30",
+            "runwayMonths": 1.7,
+            "splits": [],
+            "deficiencyNotice": "2026-04-30",
+            "page": null,
+            "built": "2026-12-03 23:43 ET"
+          },
+          "marketCap": "$29M",
+          "riskBadges": [],
+          "sections": [
+            {
+              "title": "Why it ran",
+              "emoji": null,
+              "bullets": [
+                "No direct catalyst — sector/sympathy driven"
+              ],
+              "prose": null
+            }
+          ],
+          "reasons": [
+            "No direct catalyst — sector/sympathy driven"
+          ],
+          "insights": [],
+          "jmtNotes": [],
+          "tldr": [],
+          "prevClose": 0.0509,
+          "open": 0.0838,
+          "gapPct": 64.64,
+          "time": "regular session",
+          "session": "morning",
+          "high": 0.3,
+          "hodTimeExact": "10:59 AM ET",
+          "close": 0.275,
+          "fade": 8,
+          "fadeExact": 8.33,
+          "vwap": 0.152,
+          "vsVwap": "above",
+          "pmHigh": 0.0883,
+          "volRaw": "1615.9M",
+          "volDollar": 245620510,
+          "relVol": 207.9,
+          "avgVolM": 7.8,
+          "ssr": true,
+          "reverseSplit": null,
+          "newsHeadlines": [
+            "Form 8-K",
+            "Innventure, Inc. Commences Voluntary Chapter 11 Cases to Conduct Court-Supervised Sale Process"
+          ],
+          "newsItems": [
+            {
+              "title": "Form 8-K",
+              "url": "https://www.sec.gov/Archives/edgar/data/2001557/000200155726000209/innv-20261202.htm",
+              "publisher": "SEC EDGAR",
+              "published_utc": "2026-12-03T21:00:00Z",
+              "source_type": "SEC",
+              "form": "8-K",
+              "rel": "after"
+            },
+            {
+              "title": "Innventure, Inc. Commences Voluntary Chapter 11 Cases to Conduct Court-Supervised Sale Process",
+              "url": "https://www.stocktitan.net/news/INV/innventure-inc-commences-voluntary-chapter-11-cases-to-conduct-court-c259hmjp9rks.html",
+              "publisher": "StockTitan",
+              "published_utc": "2026-12-02T19:00:00Z",
+              "source_type": "PR",
+              "rel": "before"
+            }
+          ],
+          "newsStatus": "ok",
+          "themes": [],
+          "themeStatus": "none",
+          "exchange": "XNAS",
+          "tvSymbol": "NASDAQ:INV",
+          "newsSummary": null,
+          "bullFactors": [],
+          "bearFactors": [],
+          "setupGrade": null
+        },
+        {
+          "sym": "AUID",
+          "hod": 250,
+          "hodExact": 250.03,
+          "news": [],
+          "tag": "NO-NEWS",
+          "name": "authID Inc. Common Stock",
+          "sector": "Technology",
+          "country": "US",
+          "floatM": 14.53,
+          "floatTier": "Mid",
+          "floatSrc": "FP",
+          "fp": {
+            "hqCountry": "United States",
+            "hqCode": "US",
+            "incCountry": "United States",
+            "incCode": "US",
+            "shares": 16720339,
+            "sharesAsOf": "2026-11-25",
+            "float": 14525301,
+            "floatReliable": true,
+            "canSellNow": true,
+            "canSellHow": [
+              "shelf",
+              "resale"
+            ],
+            "canSellLine": "Form S-3 universal shelf ($2.43M left). Up to about $2.43M over the next 12 months.",
+            "otherDilution": "1.51M warrant shares can be exercised now (pre-funded)",
+            "pendingRegs": 0,
+            "dilutionRisk": "High",
+            "ratings": {
+              "offering": "Medium",
+              "overhead": "High",
+              "historical": "Medium",
+              "cash": "High"
+            },
+            "cashUsd": 954483,
+            "netCashUsd": -4229810,
+            "cashAsOf": "2026-09-30",
+            "runwayMonths": 0.7,
+            "splits": [
+              {
+                "ratio": 8,
+                "direction": "reverse",
+                "effective": "2023-07-07"
+              }
+            ],
+            "deficiencyNotice": "2026-08-21",
+            "page": null,
+            "built": "2026-12-03 23:43 ET"
+          },
+          "marketCap": "$7M",
+          "riskBadges": [],
+          "sections": [
+            {
+              "title": "Why it ran",
+              "emoji": null,
+              "bullets": [
+                "No filings or news catalyst — social-driven",
+                "Float 14.53M + RelVol 568.3x"
+              ],
+              "prose": null
+            }
+          ],
+          "reasons": [
+            "No filings or news catalyst — social-driven",
+            "Float 14.53M + RelVol 568.3x"
+          ],
+          "insights": [],
+          "jmtNotes": [],
+          "tldr": [],
+          "prevClose": 0.1627,
+          "open": 0.2092,
+          "gapPct": 28.55,
+          "time": "regular session",
+          "session": "afternoon",
+          "high": 0.5695,
+          "hodTimeExact": "03:36 PM ET",
+          "close": 0.4237,
+          "fade": 25,
+          "fadeExact": 25.6,
+          "vwap": 0.3181,
+          "vsVwap": "above",
+          "pmHigh": 0.228,
+          "volRaw": "425.5M",
+          "volDollar": 135347451,
+          "relVol": 568.3,
+          "avgVolM": 0.7,
+          "ssr": false,
+          "reverseSplit": null,
+          "newsHeadlines": [],
+          "newsItems": [],
+          "newsStatus": "none",
+          "themes": [],
+          "themeStatus": "nonews",
+          "exchange": "XNAS",
+          "tvSymbol": "NASDAQ:AUID",
+          "newsSummary": null,
+          "bullFactors": [],
+          "bearFactors": [],
+          "setupGrade": null
+        },
+        {
+          "sym": "QXL",
+          "hod": 240,
+          "hodExact": 240.0,
+          "news": [
+            "Quantum X Labs Aligns with U.S. Government's Push for Quantum-Resistant Cybersecurity, Demonstrating Encryption Breakthrough Using IBM and IonQ Technologies",
+            "Quantum X Labs Signs a Quantum Computing Systems Manufacturing and Sales Agreement with Odem Scientific Applications",
+            "Proxy"
+          ],
+          "tag": "CONTRACT",
+          "name": "Quantum X Labs Inc. Common Stock",
+          "sector": "Technology",
+          "country": "IL",
+          "floatM": 18.4,
+          "floatTier": "Mid",
+          "floatSrc": "FP",
+          "fp": {
+            "hqCountry": "Israel",
+            "hqCode": "IL",
+            "incCountry": "United States",
+            "incCode": "US",
+            "shares": 22125921,
+            "sharesAsOf": "2026-11-23",
+            "float": 18398873,
+            "floatReliable": true,
+            "canSellNow": false,
+            "canSellHow": [],
+            "canSellLine": null,
+            "otherDilution": "2.07M warrant shares can be exercised now (pre-funded) 588.6K more resellable from Jan 29, 2027 (Rule 144) A private placement needs no registration",
+            "pendingRegs": 0,
+            "dilutionRisk": "Medium",
+            "ratings": {
+              "offering": "Low",
+              "overhead": "Medium",
+              "historical": "High",
+              "cash": "High"
+            },
+            "cashUsd": 2515000,
+            "netCashUsd": 727611,
+            "cashAsOf": "2026-09-30",
+            "runwayMonths": 5.8,
+            "splits": [
+              {
+                "ratio": 4,
+                "direction": "reverse",
+                "effective": "2025-03-14"
+              },
+              {
+                "ratio": 4,
+                "direction": "reverse",
+                "effective": "2024-06-09"
+              },
+              {
+                "ratio": 28,
+                "direction": "reverse",
+                "effective": "2022-09-06"
+              }
+            ],
+            "deficiencyNotice": null,
+            "page": null,
+            "built": "2026-12-03 23:43 ET"
+          },
+          "marketCap": "$92M",
+          "riskBadges": [],
+          "sections": [
+            {
+              "title": "Why it ran",
+              "emoji": null,
+              "bullets": [
+                "Material news catalyst from credible publisher",
+                "Clean capital structure — no active ATM/shelf/ITM warrants"
+              ],
+              "prose": null
+            }
+          ],
+          "reasons": [
+            "Material news catalyst from credible publisher",
+            "Clean capital structure — no active ATM/shelf/ITM warrants"
+          ],
+          "insights": [],
+          "jmtNotes": [],
+          "tldr": [],
+          "prevClose": 2,
+          "open": 6.25,
+          "gapPct": 212.5,
+          "time": "regular session",
+          "session": "morning",
+          "high": 6.8,
+          "hodTimeExact": "09:57 AM ET",
+          "close": 4.17,
+          "fade": 38,
+          "fadeExact": 38.68,
+          "vwap": 5.3569,
+          "vsVwap": "below",
+          "pmHigh": 6.11,
+          "volRaw": "124.5M",
+          "volDollar": 666900810,
+          "relVol": 3686.1,
+          "avgVolM": 0.0,
+          "ssr": false,
+          "reverseSplit": null,
+          "newsHeadlines": [
+            "Quantum X Labs Aligns with U.S. Government's Push for Quantum-Resistant Cybersecurity, Demonstrating Encryption Breakthrough Using IBM and IonQ Technologies",
+            "Quantum X Labs Signs a Quantum Computing Systems Manufacturing and Sales Agreement with Odem Scientific Applications",
+            "Proxy"
+          ],
+          "newsItems": [
+            {
+              "title": "Quantum X Labs Aligns with U.S. Government's Push for Quantum-Resistant Cybersecurity, Demonstrating Encryption Breakthrough Using IBM and IonQ Technologies",
+              "url": "https://www.stocktitan.net/news/QXL/quantum-x-labs-aligns-with-u-s-government-s-push-for-quantum-d63564md3hfd.html",
+              "publisher": "StockTitan",
+              "published_utc": "2026-12-03T12:48:00Z",
+              "source_type": "PR",
+              "rel": "before"
+            },
+            {
+              "title": "Quantum X Labs Signs a Quantum Computing Systems Manufacturing and Sales Agreement with Odem Scientific Applications",
+              "url": "https://www.stocktitan.net/news/QXL/quantum-x-labs-signs-a-quantum-computing-systems-manufacturing-and-yi47ikm085gq.html",
+              "publisher": "StockTitan",
+              "published_utc": "2026-11-30T13:05:00Z",
+              "source_type": "PR",
+              "rel": "before"
+            },
+            {
+              "title": "Proxy",
+              "url": "https://www.sec.gov/Archives/edgar/data/797542/000149315226054458/formdef14a.htm",
+              "publisher": "SEC EDGAR",
+              "published_utc": "2026-11-27T21:00:00Z",
+              "source_type": "SEC",
+              "form": "DEF 14A",
+              "rel": "before"
+            }
+          ],
+          "newsStatus": "ok",
+          "themes": [
+            {
+              "theme": "Quantum",
+              "confidence": 0.95,
+              "uncertain": false
+            },
+            {
+              "theme": "Cybersecurity",
+              "confidence": 0.85,
+              "uncertain": false
+            }
+          ],
+          "themeStatus": "ok",
+          "exchange": "XNAS",
+          "tvSymbol": "NASDAQ:QXL",
+          "newsSummary": null,
+          "bullFactors": [],
+          "bearFactors": [],
+          "setupGrade": null
+        },
+        {
+          "sym": "CCTG",
+          "hod": 219,
+          "hodExact": 219.68,
+          "news": [],
+          "tag": "NO-NEWS",
+          "name": "CCSC Technology International Holdings Limited Class A Ordinary Shares",
+          "sector": "Industrials",
+          "country": "HK",
+          "floatM": 0.64,
+          "floatTier": "Nano",
+          "floatSrc": "FP",
+          "fp": {
+            "hqCountry": "Hong Kong",
+            "hqCode": "HK",
+            "incCountry": "Cayman Islands",
+            "incCode": "KY",
+            "shares": 679009,
+            "sharesAsOf": "2026-11-24",
+            "float": 636897,
+            "floatReliable": true,
+            "canSellNow": true,
+            "canSellHow": [
+              "shelf"
+            ],
+            "canSellLine": null,
+            "otherDilution": null,
+            "pendingRegs": 0,
+            "dilutionRisk": "Medium",
+            "ratings": {
+              "offering": "Low",
+              "overhead": "Low",
+              "historical": "High",
+              "cash": "High"
+            },
+            "cashUsd": 4093878,
+            "netCashUsd": 988384,
+            "cashAsOf": "2026-03-31",
+            "runwayMonths": 2.6,
+            "splits": [
+              {
+                "ratio": 20,
+                "direction": "reverse",
+                "effective": "2026-11-24"
+              },
+              {
+                "ratio": 10,
+                "direction": "reverse",
+                "effective": "2026-01-23"
+              }
+            ],
+            "deficiencyNotice": null,
+            "page": null,
+            "built": "2026-12-03 23:43 ET"
+          },
+          "marketCap": "$8M",
+          "riskBadges": [
+            "Float 0.64M"
+          ],
+          "sections": [
+            {
+              "title": "Why it ran",
+              "emoji": null,
+              "bullets": [
+                "No filings or news catalyst — social-driven",
+                "Float 0.64M + RelVol 1561.1x"
+              ],
+              "prose": null
+            }
+          ],
+          "reasons": [
+            "No filings or news catalyst — social-driven",
+            "Float 0.64M + RelVol 1561.1x"
+          ],
+          "insights": [],
+          "jmtNotes": [],
+          "tldr": [],
+          "prevClose": 5.005,
+          "open": 7.91,
+          "gapPct": 58.04,
+          "time": "regular session",
+          "session": "afternoon",
+          "high": 16,
+          "hodTimeExact": "01:51 PM ET",
+          "close": 12.31,
+          "fade": 23,
+          "fadeExact": 23.06,
+          "vwap": 11.4348,
+          "vsVwap": "above",
+          "pmHigh": 14.48,
+          "volRaw": "20.4M",
+          "volDollar": 233567602,
+          "relVol": 1561.1,
+          "avgVolM": 0.0,
+          "ssr": true,
+          "reverseSplit": "20:1",
+          "newsHeadlines": [],
+          "newsItems": [],
+          "newsStatus": "none",
+          "themes": [
+            {
+              "theme": "China Rig",
+              "confidence": 0.95,
+              "uncertain": false
+            }
+          ],
+          "themeStatus": "ok",
+          "exchange": "XNAS",
+          "tvSymbol": "NASDAQ:CCTG",
+          "newsSummary": null,
+          "bullFactors": [],
+          "bearFactors": [],
+          "setupGrade": null
+        },
+        {
+          "sym": "FGL",
+          "hod": 179,
+          "hodExact": 179.73,
+          "news": [
+            "Form 6-K"
+          ],
+          "tag": "NO-NEWS",
+          "name": "Founder Group Limited Class A Ordinary Shares",
+          "sector": "Industrials",
+          "country": "MY",
+          "floatM": 7.57,
+          "floatTier": "Low",
+          "floatSrc": "FP",
+          "fp": {
+            "hqCountry": "Malaysia",
+            "hqCode": "MY",
+            "incCountry": "British Virgin Islands",
+            "incCode": "VG",
+            "shares": 8331786,
+            "sharesAsOf": "2026-11-26",
+            "float": 7574507,
+            "floatReliable": true,
+            "canSellNow": false,
+            "canSellHow": [
+              "resale"
+            ],
+            "canSellLine": null,
+            "otherDilution": "4.00M shares from convertibles can convert now",
+            "pendingRegs": 0,
+            "dilutionRisk": "Medium",
+            "ratings": {
+              "offering": "Low",
+              "overhead": "Low",
+              "historical": "High",
+              "cash": "Medium"
+            },
+            "cashUsd": 17773947,
+            "netCashUsd": -34316166,
+            "cashAsOf": "2026-06-30",
+            "runwayMonths": 6.5,
+            "splits": [
+              {
+                "ratio": 100,
+                "direction": "reverse",
+                "effective": "2026-09-01"
+              },
+              {
+                "ratio": 100,
+                "direction": "reverse",
+                "effective": "2026-02-10"
+              }
+            ],
+            "deficiencyNotice": null,
+            "page": null,
+            "built": "2026-12-03 23:43 ET"
+          },
+          "marketCap": "$10M",
+          "riskBadges": [
+            "Float 7.57M"
+          ],
+          "sections": [
+            {
+              "title": "Why it ran",
+              "emoji": null,
+              "bullets": [
+                "No filings or news catalyst — social-driven",
+                "Float 7.57M + RelVol 25.4x"
+              ],
+              "prose": null
+            }
+          ],
+          "reasons": [
+            "No filings or news catalyst — social-driven",
+            "Float 7.57M + RelVol 25.4x"
+          ],
+          "insights": [],
+          "jmtNotes": [],
+          "tldr": [],
+          "prevClose": 0.5255,
+          "open": 1.05,
+          "gapPct": 99.81,
+          "time": "regular session",
+          "session": "morning",
+          "high": 1.47,
+          "hodTimeExact": "11:48 AM ET",
+          "close": 1.17,
+          "fade": 20,
+          "fadeExact": 20.41,
+          "vwap": 1.1259,
+          "vsVwap": "above",
+          "pmHigh": 1.425,
+          "volRaw": "175.4M",
+          "volDollar": 197498220,
+          "relVol": 25.4,
+          "avgVolM": 6.9,
+          "ssr": false,
+          "reverseSplit": null,
+          "newsHeadlines": [
+            "Form 6-K"
+          ],
+          "newsItems": [
+            {
+              "title": "Form 6-K",
+              "url": "https://www.sec.gov/Archives/edgar/data/1989930/000121390026126141/ea0314257-6k_founder.htm",
+              "publisher": "SEC EDGAR",
+              "published_utc": "2026-12-03T21:00:00Z",
+              "source_type": "SEC",
+              "form": "6-K",
+              "rel": "after"
+            }
+          ],
+          "newsStatus": "ok",
+          "themes": [
+            {
+              "theme": "China Rig",
+              "confidence": 0.85,
+              "uncertain": false
+            }
+          ],
+          "themeStatus": "ok",
+          "exchange": "XNAS",
+          "tvSymbol": "NASDAQ:FGL",
+          "newsSummary": null,
+          "bullFactors": [],
+          "bearFactors": [],
+          "setupGrade": null
+        },
+        {
+          "sym": "RETO",
+          "hod": 173,
+          "hodExact": 173.96,
+          "news": [],
+          "tag": "NO-NEWS",
+          "name": "ReTo Eco-Solutions, Inc. Class A Shares",
+          "sector": "Basic Materials",
+          "country": "CN",
+          "floatM": 0.87,
+          "floatTier": "Nano",
+          "floatSrc": "FP",
+          "fp": {
+            "hqCountry": "China",
+            "hqCode": "CN",
+            "incCountry": "British Virgin Islands",
+            "incCode": "VG",
+            "shares": 1874969,
+            "sharesAsOf": "2026-11-18",
+            "float": 874656,
+            "floatReliable": true,
+            "canSellNow": true,
+            "canSellHow": [
+              "shelf",
+              "resale"
+            ],
+            "canSellLine": null,
+            "otherDilution": "37.1K resellable from Dec 12, 2026 (Rule 144) A private placement needs no registration",
+            "pendingRegs": 0,
+            "dilutionRisk": "Medium",
+            "ratings": {
+              "offering": "High",
+              "overhead": "Low",
+              "historical": "High",
+              "cash": "Low"
+            },
+            "cashUsd": 16275,
+            "netCashUsd": 14236004,
+            "cashAsOf": "2026-06-30",
+            "runwayMonths": null,
+            "splits": [
+              {
+                "ratio": 8,
+                "direction": "reverse",
+                "effective": "2026-11-02"
+              },
+              {
+                "ratio": 20,
+                "direction": "reverse",
+                "effective": "2026-10-02"
+              },
+              {
+                "ratio": 4,
+                "direction": "reverse",
+                "effective": "2026-05-18"
+              },
+              {
+                "ratio": 5,
+                "direction": "reverse",
+                "effective": "2025-11-03"
+              },
+              {
+                "ratio": 10,
+                "direction": "reverse",
+                "effective": "2024-03-01"
+              }
+            ],
+            "deficiencyNotice": null,
+            "page": null,
+            "built": "2026-12-03 23:43 ET"
+          },
+          "marketCap": "$19M",
+          "riskBadges": [
+            "Float 0.87M"
+          ],
+          "sections": [
+            {
+              "title": "Why it ran",
+              "emoji": null,
+              "bullets": [
+                "No direct catalyst — sector/sympathy driven"
+              ],
+              "prose": null
+            }
+          ],
+          "reasons": [
+            "No direct catalyst — sector/sympathy driven"
+          ],
+          "insights": [],
+          "jmtNotes": [],
+          "tldr": [],
+          "prevClose": 30.99,
+          "open": 29.745,
+          "gapPct": -4.02,
+          "time": "regular session",
+          "session": "afternoon",
+          "high": 84.9,
+          "hodTimeExact": "12:04 PM ET",
+          "close": 10.37,
+          "fade": 87,
+          "fadeExact": 87.79,
+          "vwap": 38.0315,
+          "vsVwap": "below",
+          "pmHigh": 34.4442,
+          "volRaw": "9.3M",
+          "volDollar": 351982255,
+          "relVol": 2.6,
+          "avgVolM": 3.5,
+          "ssr": true,
+          "reverseSplit": null,
+          "newsHeadlines": [],
+          "newsItems": [],
+          "newsStatus": "none",
+          "themes": [
+            {
+              "theme": "China Rig",
+              "confidence": 0.95,
+              "uncertain": false
+            }
+          ],
+          "themeStatus": "ok",
+          "exchange": "XNAS",
+          "tvSymbol": "NASDAQ:RETO",
+          "newsSummary": null,
+          "bullFactors": [],
+          "bearFactors": [],
+          "setupGrade": null
+        },
+        {
+          "sym": "GIXI",
+          "hod": 92,
+          "hodExact": 92.55,
+          "news": [
+            "Form 6-K",
+            "Gix Internet: Quantum X Labs Aligns with U.S. Government's Push for Quantum-Resistant Cybersecurity, Demonstrating Encryption Breakthrough Using IBM and IonQ Technologies"
+          ],
+          "tag": "CONTRACT",
+          "name": "Gix Internet Ltd. Ordinary Shares",
+          "sector": "Technology",
+          "country": "IL",
+          "floatM": 2.38,
+          "floatTier": "Micro",
+          "floatSrc": "AE",
+          "fp": {
+            "hqCountry": "Israel",
+            "hqCode": "IL",
+            "incCountry": "Israel",
+            "incCode": "IL",
+            "shares": 2492351,
+            "sharesAsOf": "2026-06-18",
+            "float": 2382674,
+            "floatReliable": false,
+            "canSellNow": false,
+            "canSellHow": [],
+            "canSellLine": null,
+            "otherDilution": null,
+            "pendingRegs": 0,
+            "dilutionRisk": "Low",
+            "ratings": {
+              "offering": "Low",
+              "overhead": "Low",
+              "historical": "Low",
+              "cash": "Unknown"
+            },
+            "cashUsd": null,
+            "netCashUsd": null,
+            "cashAsOf": null,
+            "runwayMonths": null,
+            "splits": [],
+            "deficiencyNotice": null,
+            "page": null,
+            "built": "2026-12-03 23:43 ET"
+          },
+          "marketCap": "$10M",
+          "riskBadges": [
+            "Float 2.38M"
+          ],
+          "sections": [
+            {
+              "title": "Why it ran",
+              "emoji": null,
+              "bullets": [
+                "Material news catalyst from credible publisher",
+                "Clean capital structure — no active ATM/shelf/ITM warrants"
+              ],
+              "prose": null
+            }
+          ],
+          "reasons": [
+            "Material news catalyst from credible publisher",
+            "Clean capital structure — no active ATM/shelf/ITM warrants"
+          ],
+          "insights": [],
+          "jmtNotes": [],
+          "tldr": [],
+          "prevClose": 3.09,
+          "open": 5.55,
+          "gapPct": 79.61,
+          "time": "regular session",
+          "session": "morning",
+          "high": 5.9499,
+          "hodTimeExact": "10:08 AM ET",
+          "close": 4.1,
+          "fade": 31,
+          "fadeExact": 31.09,
+          "vwap": 4.8519,
+          "vsVwap": "below",
+          "pmHigh": 4.25,
+          "volRaw": "15.8M",
+          "volDollar": 76700475,
+          "relVol": 1044.2,
+          "avgVolM": 0.0,
+          "ssr": false,
+          "reverseSplit": null,
+          "newsHeadlines": [
+            "Form 6-K",
+            "Gix Internet: Quantum X Labs Aligns with U.S. Government's Push for Quantum-Resistant Cybersecurity, Demonstrating Encryption Breakthrough Using IBM and IonQ Technologies"
+          ],
+          "newsItems": [
+            {
+              "title": "Form 6-K",
+              "url": "https://www.sec.gov/Archives/edgar/data/1782265/000149315226055247/form6-k.htm",
+              "publisher": "SEC EDGAR",
+              "published_utc": "2026-12-03T21:00:00Z",
+              "source_type": "SEC",
+              "form": "6-K",
+              "rel": "after"
+            },
+            {
+              "title": "Gix Internet: Quantum X Labs Aligns with U.S. Government's Push for Quantum-Resistant Cybersecurity, Demonstrating Encryption Breakthrough Using IBM and IonQ Technologies",
+              "url": "https://www.stocktitan.net/news/GIXI/gix-internet-quantum-x-labs-aligns-with-u-s-government-s-push-for-uj3vudtyotcy.html",
+              "publisher": "StockTitan",
+              "published_utc": "2026-12-03T14:08:00Z",
+              "source_type": "PR",
+              "rel": "before"
+            }
+          ],
+          "newsStatus": "ok",
+          "themes": [
+            {
+              "theme": "Quantum",
+              "confidence": 0.95,
+              "uncertain": false
+            },
+            {
+              "theme": "Cybersecurity",
+              "confidence": 0.92,
+              "uncertain": false
+            }
+          ],
+          "themeStatus": "ok",
+          "exchange": "XNAS",
+          "tvSymbol": "NASDAQ:GIXI",
+          "newsSummary": null,
+          "bullFactors": [],
+          "bearFactors": [],
+          "setupGrade": null
+        },
+        {
+          "sym": "LICN",
+          "hod": 84,
+          "hodExact": 84.44,
+          "news": [
+            "Form 6-K",
+            "Lichen International Limited Enters into Hong Kong Financial Market – Applications for SFC Type 1 and Type 6 Licences to Be Filed Shortly"
+          ],
+          "tag": "COMPLIANCE",
+          "name": "Lichen China Limited Class A Ordinary Shares",
+          "sector": "Industrials",
+          "country": "CN",
+          "floatM": 0.64,
+          "floatTier": "Nano",
+          "floatSrc": "AE",
+          "fp": {
+            "hqCountry": "China",
+            "hqCode": "CN",
+            "incCountry": "Cayman Islands",
+            "incCode": "KY",
+            "shares": 692029,
+            "sharesAsOf": "2026-12-02",
+            "float": 692013,
+            "floatReliable": false,
+            "canSellNow": true,
+            "canSellHow": [
+              "shelf"
+            ],
+            "canSellLine": null,
+            "otherDilution": null,
+            "pendingRegs": 0,
+            "dilutionRisk": "Medium",
+            "ratings": {
+              "offering": "High",
+              "overhead": "Low",
+              "historical": "High",
+              "cash": "Medium"
+            },
+            "cashUsd": 2888512,
+            "netCashUsd": 2085642,
+            "cashAsOf": "2026-06-30",
+            "runwayMonths": 15,
+            "splits": [
+              {
+                "ratio": 200,
+                "direction": "reverse",
+                "effective": "2025-03-03"
+              },
+              {
+                "ratio": 100,
+                "direction": "reverse",
+                "effective": "2026-11-19"
+              }
+            ],
+            "deficiencyNotice": null,
+            "page": null,
+            "built": "2026-12-03 23:43 ET"
+          },
+          "marketCap": "$1M",
+          "riskBadges": [
+            "Float 0.64M"
+          ],
+          "sections": [
+            {
+              "title": "Why it ran",
+              "emoji": null,
+              "bullets": [
+                "No direct catalyst — sector/sympathy driven"
+              ],
+              "prose": null
+            }
+          ],
+          "reasons": [
+            "No direct catalyst — sector/sympathy driven"
+          ],
+          "insights": [],
+          "jmtNotes": [],
+          "tldr": [],
+          "prevClose": 1.35,
+          "open": 2.01,
+          "gapPct": 48.89,
+          "time": "premarket",
+          "session": "premarket",
+          "high": 2.49,
+          "hodTimeExact": "05:11 AM ET",
+          "close": 2.14,
+          "fade": 14,
+          "fadeExact": 14.06,
+          "vwap": 2.4503,
+          "vsVwap": "below",
+          "pmHigh": 3.28,
+          "volRaw": "23.4M",
+          "volDollar": 57323627,
+          "relVol": 5.6,
+          "avgVolM": 4.2,
+          "ssr": true,
+          "reverseSplit": "100:1",
+          "newsHeadlines": [
+            "Form 6-K",
+            "Lichen International Limited Enters into Hong Kong Financial Market – Applications for SFC Type 1 and Type 6 Licences to Be Filed Shortly"
+          ],
+          "newsItems": [
+            {
+              "title": "Form 6-K",
+              "url": "https://www.sec.gov/Archives/edgar/data/1876766/000118518526005740/licn6k120126.htm",
+              "publisher": "SEC EDGAR",
+              "published_utc": "2026-12-02T21:00:00Z",
+              "source_type": "SEC",
+              "form": "6-K",
+              "rel": "before"
+            },
+            {
+              "title": "Lichen International Limited Enters into Hong Kong Financial Market – Applications for SFC Type 1 and Type 6 Licences to Be Filed Shortly",
+              "url": "https://www.stocktitan.net/news/LICN/lichen-international-limited-enters-into-hong-kong-financial-market-gino3cirz5nf.html",
+              "publisher": "StockTitan",
+              "published_utc": "2026-11-30T11:00:00Z",
+              "source_type": "PR",
+              "rel": "before"
+            }
+          ],
+          "newsStatus": "ok",
+          "themes": [
+            {
+              "theme": "China Rig",
+              "confidence": 0.85,
+              "uncertain": false
+            },
+            {
+              "theme": "Fintech/Payments",
+              "confidence": 0.6,
+              "uncertain": false
+            }
+          ],
+          "themeStatus": "ok",
+          "exchange": "XNAS",
+          "tvSymbol": "NASDAQ:LICN",
+          "newsSummary": null,
+          "bullFactors": [],
+          "bearFactors": [],
+          "setupGrade": null
+        },
+        {
+          "sym": "WQEY",
+          "hod": 79,
+          "hodExact": 79.35,
+          "news": [
+            "Eco Wave Power, SEALCOIN, SEALSQ and WISeQey Advance Toward End-to-End Autonomous Energy Transactions Following Quantum Days Demonstration",
+            "WISeQey, Wecan and SEALSQ Bring Post-Quantum Readiness Solutions to the Financial Sector"
+          ],
+          "tag": "SYMPATHY",
+          "name": "WISeQey Corp Ordinary Shares",
+          "sector": "Unknown",
+          "country": "VG",
+          "floatM": 3.89,
+          "floatTier": "Micro",
+          "floatSrc": "FP",
+          "fp": {
+            "hqCountry": "British Virgin Islands",
+            "hqCode": "VG",
+            "incCountry": "British Virgin Islands",
+            "incCode": "VG",
+            "shares": 6000894,
+            "sharesAsOf": "2026-10-29",
+            "float": 3894167,
+            "floatReliable": true,
+            "canSellNow": false,
+            "canSellHow": [],
+            "canSellLine": null,
+            "otherDilution": null,
+            "pendingRegs": 0,
+            "dilutionRisk": "Low",
+            "ratings": {
+              "offering": "Low",
+              "overhead": "Low",
+              "historical": "Low",
+              "cash": "Unknown"
+            },
+            "cashUsd": null,
+            "netCashUsd": null,
+            "cashAsOf": null,
+            "runwayMonths": null,
+            "splits": [],
+            "deficiencyNotice": null,
+            "page": null,
+            "built": "2026-12-03 23:43 ET"
+          },
+          "marketCap": "$66M",
+          "riskBadges": [
+            "Float 3.89M"
+          ],
+          "sections": [
+            {
+              "title": "Why it ran",
+              "emoji": null,
+              "bullets": [
+                "No filings or news catalyst — social-driven",
+                "Float 3.89M + RelVol 37.3x"
+              ],
+              "prose": null
+            }
+          ],
+          "reasons": [
+            "No filings or news catalyst — social-driven",
+            "Float 3.89M + RelVol 37.3x"
+          ],
+          "insights": [],
+          "jmtNotes": [],
+          "tldr": [],
+          "prevClose": 7.36,
+          "open": 9.51,
+          "gapPct": 29.21,
+          "time": "regular session",
+          "session": "after-hours",
+          "high": 13.1999,
+          "hodTimeExact": "04:03 PM ET",
+          "close": 11,
+          "fade": 16,
+          "fadeExact": 16.67,
+          "vwap": 10.5889,
+          "vsVwap": "above",
+          "pmHigh": 12.26,
+          "volRaw": "1.7M",
+          "volDollar": 17541254,
+          "relVol": 37.3,
+          "avgVolM": 0.0,
+          "ssr": false,
+          "reverseSplit": null,
+          "newsHeadlines": [
+            "Eco Wave Power, SEALCOIN, SEALSQ and WISeQey Advance Toward End-to-End Autonomous Energy Transactions Following Quantum Days Demonstration",
+            "WISeQey, Wecan and SEALSQ Bring Post-Quantum Readiness Solutions to the Financial Sector"
+          ],
+          "newsItems": [
+            {
+              "title": "Eco Wave Power, SEALCOIN, SEALSQ and WISeQey Advance Toward End-to-End Autonomous Energy Transactions Following Quantum Days Demonstration",
+              "url": "https://www.stocktitan.net/news/WAVE/eco-wave-power-sealcoin-sealsq-and-wi-se-qey-advance-toward-end-to-2yma4hglmkoi.html",
+              "publisher": "StockTitan",
+              "published_utc": "2026-12-03T13:30:00Z",
+              "source_type": "PR",
+              "rel": "after"
+            },
+            {
+              "title": "WISeQey, Wecan and SEALSQ Bring Post-Quantum Readiness Solutions to the Financial Sector",
+              "url": "https://www.stocktitan.net/news/WQEY/wi-se-qey-wecan-and-sealsq-bring-post-quantum-readiness-solutions-to-87f6rysdau3a.html",
+              "publisher": "StockTitan",
+              "published_utc": "2026-11-30T13:30:00Z",
+              "source_type": "PR",
+              "rel": "before"
+            }
+          ],
+          "newsStatus": "ok",
+          "themes": [
+            {
+              "theme": "Quantum",
+              "confidence": 0.75,
+              "uncertain": false
+            },
+            {
+              "theme": "Fintech/Payments",
+              "confidence": 0.6,
+              "uncertain": false
+            }
+          ],
+          "themeStatus": "ok",
+          "exchange": "XNAS",
+          "tvSymbol": "NASDAQ:WQEY",
+          "newsSummary": null,
+          "bullFactors": [],
+          "bearFactors": [],
+          "setupGrade": null
+        },
+        {
+          "sym": "QCLS",
+          "hod": 76,
+          "hodExact": 76.61,
+          "news": [
+            "Q/C Technologies Begins Development of the Q/C LightDAC™, an Optical Digital-to-Analog Converter and the First Device on Its Optical Computing Roadmap",
+            "Form 8-K"
+          ],
+          "tag": "CONTRACT",
+          "name": "Q/C Technologies, Inc. Common Stock",
+          "sector": "Technology",
+          "country": "US",
+          "floatM": 7.89,
+          "floatTier": "Low",
+          "floatSrc": "AE",
+          "fp": {
+            "hqCountry": "United States",
+            "hqCode": "US",
+            "incCountry": "United States",
+            "incCode": "US",
+            "shares": 13361473,
+            "sharesAsOf": "2026-12-01",
+            "float": 6288278,
+            "floatReliable": false,
+            "canSellNow": true,
+            "canSellHow": [
+              "shelf",
+              "resale"
+            ],
+            "canSellLine": null,
+            "otherDilution": "924.0K shares from convertibles can convert now A private placement needs no registration",
+            "pendingRegs": 0,
+            "dilutionRisk": "High",
+            "ratings": {
+              "offering": "Medium",
+              "overhead": "High",
+              "historical": "High",
+              "cash": "Medium"
+            },
+            "cashUsd": 9390321,
+            "netCashUsd": 7791707,
+            "cashAsOf": "2026-09-30",
+            "runwayMonths": 10.6,
+            "splits": [
+              {
+                "ratio": 100,
+                "direction": "reverse",
+                "effective": "2025-09-02"
+              },
+              {
+                "ratio": 30,
+                "direction": "reverse",
+                "effective": "2024-02-15"
+              },
+              {
+                "ratio": 2,
+                "direction": "reverse",
+                "effective": "2021-04-19"
+              },
+              {
+                "ratio": 8,
+                "direction": "reverse",
+                "effective": "2019-11-25"
+              }
+            ],
+            "deficiencyNotice": "2026-11-13",
+            "page": null,
+            "built": "2026-12-03 23:43 ET"
+          },
+          "marketCap": "$6M",
+          "riskBadges": [
+            "Float 7.89M"
+          ],
+          "sections": [
+            {
+              "title": "Why it ran",
+              "emoji": null,
+              "bullets": [
+                "No filings or news catalyst — social-driven",
+                "Float 7.89M + RelVol 165.1x"
+              ],
+              "prose": null
+            }
+          ],
+          "reasons": [
+            "No filings or news catalyst — social-driven",
+            "Float 7.89M + RelVol 165.1x"
+          ],
+          "insights": [],
+          "jmtNotes": [],
+          "tldr": [],
+          "prevClose": 0.2865,
+          "open": 0.3549,
+          "gapPct": 23.87,
+          "time": "regular session",
+          "session": "afternoon",
+          "high": 0.506,
+          "hodTimeExact": "03:30 PM ET",
+          "close": 0.4547,
+          "fade": 10,
+          "fadeExact": 10.14,
+          "vwap": 0.4144,
+          "vsVwap": "above",
+          "pmHigh": 0.3899,
+          "volRaw": "66.0M",
+          "volDollar": 27364649,
+          "relVol": 165.1,
+          "avgVolM": 0.4,
+          "ssr": true,
+          "reverseSplit": null,
+          "newsHeadlines": [
+            "Q/C Technologies Begins Development of the Q/C LightDAC™, an Optical Digital-to-Analog Converter and the First Device on Its Optical Computing Roadmap",
+            "Form 8-K"
+          ],
+          "newsItems": [
+            {
+              "title": "Q/C Technologies Begins Development of the Q/C LightDAC™, an Optical Digital-to-Analog Converter and the First Device on Its Optical Computing Roadmap",
+              "url": "https://www.stocktitan.net/news/QCLS/q-c-technologies-begins-development-of-the-q-c-light-dactm-an-5ezft5p0grim.html",
+              "publisher": "StockTitan",
+              "published_utc": "2026-12-03T14:15:00Z",
+              "source_type": "PR",
+              "rel": "after"
+            },
+            {
+              "title": "Form 8-K",
+              "url": "https://www.sec.gov/Archives/edgar/data/1321834/000149315226054517/form8-k.htm",
+              "publisher": "SEC EDGAR",
+              "published_utc": "2026-11-27T21:00:00Z",
+              "source_type": "SEC",
+              "form": "8-K",
+              "rel": "before"
+            }
+          ],
+          "newsStatus": "ok",
+          "themes": [
+            {
+              "theme": "Quantum",
+              "confidence": 0.95,
+              "uncertain": false
+            },
+            {
+              "theme": "Semiconductor",
+              "confidence": 0.75,
+              "uncertain": false
+            },
+            {
+              "theme": "Data Center",
+              "confidence": 0.6,
+              "uncertain": false
+            }
+          ],
+          "themeStatus": "ok",
+          "exchange": "XNAS",
+          "tvSymbol": "NASDAQ:QCLS",
+          "newsSummary": null,
+          "bullFactors": [],
+          "bearFactors": [],
+          "setupGrade": null
+        }
+      ],
+      "hod": 489,
+      "fade": 27,
+      "hodTime": "regular session",
+      "theme": "Hot Tape",
+      "note": "INV led +489.39% (8% fade). 4/10 held <20% fade. news: INV — \"Form 8-K\".",
+      "aiSummary": null
+    },
     {
       "date": "2026-12-02",
       "runners": [
