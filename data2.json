@@ -1,7 +1,7 @@
 {
   "schema": "heat-gauge.v1",
-  "exportedAt": "2026-12-07T13:08:35.137590Z",
-  "count": 10408,
+  "exportedAt": "2026-12-07T21:37:12.968985Z",
+  "count": 10418,
   "thresholds": {
     "hodHot": 150,
     "hodNeutralLo": 100,
@@ -9,6 +9,1196 @@
     "fadeCold": 40
   },
   "entries": [
+    {
+      "date": "2026-12-07",
+      "runners": [
+        {
+          "sym": "WFF",
+          "hod": 297,
+          "hodExact": 297.15,
+          "news": [],
+          "tag": "NO-NEWS",
+          "name": "WF Holding Limited Ordinary Shares",
+          "sector": "Industrials",
+          "country": "MY",
+          "floatM": 5.84,
+          "floatTier": "Low",
+          "floatSrc": "FP",
+          "fp": {
+            "hqCountry": "Malaysia",
+            "hqCode": "MY",
+            "incCountry": "Cayman Islands",
+            "incCode": "KY",
+            "shares": 5838318,
+            "sharesAsOf": "2026-10-30",
+            "float": 5838318,
+            "floatReliable": true,
+            "canSellNow": true,
+            "canSellHow": [
+              "shelf",
+              "resale"
+            ],
+            "canSellLine": "F-3 shelf ($380.11M left). Up to about $380.11M over the next 12 months.",
+            "otherDilution": "A private placement needs no registration",
+            "pendingRegs": 0,
+            "dilutionRisk": "High",
+            "ratings": {
+              "offering": "High",
+              "overhead": "High",
+              "historical": "High",
+              "cash": "Medium"
+            },
+            "cashUsd": 1360903,
+            "netCashUsd": 14262145,
+            "cashAsOf": "2026-06-30",
+            "runwayMonths": 14.8,
+            "splits": [
+              {
+                "ratio": 25,
+                "direction": "reverse",
+                "effective": "2026-10-30"
+              },
+              {
+                "ratio": 5,
+                "direction": "reverse",
+                "effective": "2026-04-13"
+              }
+            ],
+            "deficiencyNotice": null,
+            "page": null,
+            "built": "2026-12-06 11:21 ET"
+          },
+          "marketCap": "$7M",
+          "riskBadges": [
+            "Float 5.84M"
+          ],
+          "sections": [
+            {
+              "title": "Why it ran",
+              "emoji": null,
+              "bullets": [
+                "No filings or news catalyst — social-driven",
+                "Float 5.84M + RelVol 15.6x"
+              ],
+              "prose": null
+            }
+          ],
+          "reasons": [
+            "No filings or news catalyst — social-driven",
+            "Float 5.84M + RelVol 15.6x"
+          ],
+          "insights": [],
+          "jmtNotes": [],
+          "tldr": [],
+          "prevClose": 0.7151,
+          "open": 1.71,
+          "gapPct": 139.13,
+          "time": "regular session",
+          "session": "after-hours",
+          "high": 2.84,
+          "hodTimeExact": "11:01 PM ET",
+          "close": 1.16,
+          "fade": 59,
+          "fadeExact": 59.15,
+          "vwap": 1.8483,
+          "vsVwap": "below",
+          "pmHigh": null,
+          "volRaw": "161.8M",
+          "volDollar": 298974432,
+          "relVol": 15.6,
+          "avgVolM": 10.4,
+          "ssr": false,
+          "reverseSplit": null,
+          "newsHeadlines": [],
+          "newsItems": [],
+          "newsStatus": "none",
+          "themes": [
+            {
+              "theme": "China Rig",
+              "confidence": 0.85,
+              "uncertain": false
+            }
+          ],
+          "themeStatus": "ok",
+          "exchange": "XNAS",
+          "tvSymbol": "NASDAQ:WFF",
+          "newsSummary": null,
+          "bullFactors": [],
+          "bearFactors": [],
+          "setupGrade": null
+        },
+        {
+          "sym": "ELRY",
+          "hod": 215,
+          "hodExact": 215.06,
+          "news": [
+            "Merger comms"
+          ],
+          "tag": "MERGER",
+          "name": "Elroy Air, Inc. Common Stock",
+          "sector": "Financial Services",
+          "country": "US",
+          "floatM": 23.04,
+          "floatTier": "Thick",
+          "floatSrc": "AE",
+          "fp": null,
+          "marketCap": "$189M",
+          "riskBadges": [],
+          "sections": [
+            {
+              "title": "Why it ran",
+              "emoji": null,
+              "bullets": [
+                "Material news catalyst from credible publisher",
+                "Clean capital structure — no active ATM/shelf/ITM warrants"
+              ],
+              "prose": null
+            }
+          ],
+          "reasons": [
+            "Material news catalyst from credible publisher",
+            "Clean capital structure — no active ATM/shelf/ITM warrants"
+          ],
+          "insights": [],
+          "jmtNotes": [],
+          "tldr": [],
+          "prevClose": 3.9,
+          "open": 3.85,
+          "gapPct": -1.28,
+          "time": "regular session",
+          "session": "afternoon",
+          "high": 12.2874,
+          "hodTimeExact": "02:39 PM ET",
+          "close": 6.95,
+          "fade": 43,
+          "fadeExact": 43.44,
+          "vwap": 7.3529,
+          "vsVwap": "below",
+          "pmHigh": 4,
+          "volRaw": "2.4M",
+          "volDollar": 17931245,
+          "relVol": 2.6,
+          "avgVolM": 0.9,
+          "ssr": false,
+          "reverseSplit": null,
+          "newsHeadlines": [
+            "Merger comms"
+          ],
+          "newsItems": [
+            {
+              "title": "Merger comms",
+              "url": "https://www.sec.gov/Archives/edgar/data/2088805/000121390026125716/ea0314236-425_inflection7.htm",
+              "publisher": "SEC EDGAR",
+              "published_utc": "2026-12-02T21:00:00Z",
+              "source_type": "SEC",
+              "form": "425",
+              "rel": "before"
+            }
+          ],
+          "newsStatus": "ok",
+          "themes": [
+            {
+              "theme": "Fintech/Payments",
+              "confidence": 0.6,
+              "uncertain": false
+            }
+          ],
+          "themeStatus": "ok",
+          "exchange": "XNAS",
+          "tvSymbol": "NASDAQ:ELRY",
+          "newsSummary": null,
+          "bullFactors": [],
+          "bearFactors": [],
+          "setupGrade": null
+        },
+        {
+          "sym": "JLHL",
+          "hod": 142,
+          "hodExact": 142.73,
+          "news": [],
+          "tag": "NO-NEWS",
+          "name": "Julong Holding Limited Class A Ordinary Shares",
+          "sector": "Basic Materials",
+          "country": "CN",
+          "floatM": 14.45,
+          "floatTier": "Mid",
+          "floatSrc": "FP",
+          "fp": {
+            "hqCountry": "China",
+            "hqCode": "CN",
+            "incCountry": "Cayman Islands",
+            "incCode": "KY",
+            "shares": 24448632,
+            "sharesAsOf": "2026-11-16",
+            "float": 14448632,
+            "floatReliable": true,
+            "canSellNow": true,
+            "canSellHow": [
+              "shelf",
+              "resale"
+            ],
+            "canSellLine": "Universal shelf (Form F-3) ($200.00M left). Up to about $200.00M over the next 12 months.",
+            "otherDilution": "2.25M warrant shares can be exercised now (pre-funded)",
+            "pendingRegs": 0,
+            "dilutionRisk": "Medium",
+            "ratings": {
+              "offering": "High",
+              "overhead": "Low",
+              "historical": "Low",
+              "cash": "Medium"
+            },
+            "cashUsd": 6262903,
+            "netCashUsd": 3599717,
+            "cashAsOf": "2026-03-31",
+            "runwayMonths": 8.36,
+            "splits": [],
+            "deficiencyNotice": null,
+            "page": null,
+            "built": "2026-12-06 11:21 ET"
+          },
+          "marketCap": "$230M",
+          "riskBadges": [],
+          "sections": [
+            {
+              "title": "Why it ran",
+              "emoji": null,
+              "bullets": [
+                "No filings or news catalyst — social-driven",
+                "Float 14.45M + RelVol 19.1x"
+              ],
+              "prose": null
+            }
+          ],
+          "reasons": [
+            "No filings or news catalyst — social-driven",
+            "Float 14.45M + RelVol 19.1x"
+          ],
+          "insights": [],
+          "jmtNotes": [],
+          "tldr": [],
+          "prevClose": 4.227,
+          "open": 4.71,
+          "gapPct": 11.43,
+          "time": "regular session",
+          "session": "after-hours",
+          "high": 10.26,
+          "hodTimeExact": "05:06 PM ET",
+          "close": 9.42,
+          "fade": 8,
+          "fadeExact": 8.19,
+          "vwap": 8.653,
+          "vsVwap": "above",
+          "pmHigh": 5.37,
+          "volRaw": "17.8M",
+          "volDollar": 154022569,
+          "relVol": 19.1,
+          "avgVolM": 0.9,
+          "ssr": false,
+          "reverseSplit": null,
+          "newsHeadlines": [],
+          "newsItems": [],
+          "newsStatus": "none",
+          "themes": [
+            {
+              "theme": "China Rig",
+              "confidence": 0.85,
+              "uncertain": false
+            }
+          ],
+          "themeStatus": "ok",
+          "exchange": "XNAS",
+          "tvSymbol": "NASDAQ:JLHL",
+          "newsSummary": null,
+          "bullFactors": [],
+          "bearFactors": [],
+          "setupGrade": null
+        },
+        {
+          "sym": "CHGA",
+          "hod": 118,
+          "hodExact": 118.85,
+          "news": [
+            "Change Agents Announces Successful Commercial Launch of Beacon AI Search Optimization Platform; First Case Study Demonstrates 144% Increase in AI Search Visibility"
+          ],
+          "tag": "CONTRACT",
+          "name": "Change Agents Corporation Common Stock",
+          "sector": "Technology",
+          "country": "US",
+          "floatM": 1.66,
+          "floatTier": "Micro",
+          "floatSrc": "FP",
+          "fp": {
+            "hqCountry": "United States",
+            "hqCode": "US",
+            "incCountry": "United States",
+            "incCode": "US",
+            "shares": 1786274,
+            "sharesAsOf": "2026-11-22",
+            "float": 1655762,
+            "floatReliable": true,
+            "canSellNow": false,
+            "canSellHow": [
+              "resale"
+            ],
+            "canSellLine": "Not today. Next: Primary S-1 best-efforts units pending, not effective yet. Once effective: up to about $10.00M over 12 months.",
+            "otherDilution": "349.5K warrant shares can be exercised now (pre-funded) 996.4K shares from convertibles can convert now A private placement needs no registration",
+            "pendingRegs": 1,
+            "dilutionRisk": "High",
+            "ratings": {
+              "offering": "High",
+              "overhead": "High",
+              "historical": "High",
+              "cash": "High"
+            },
+            "cashUsd": 304814,
+            "netCashUsd": -2442653,
+            "cashAsOf": "2026-09-30",
+            "runwayMonths": -1.1,
+            "splits": [
+              {
+                "ratio": 20,
+                "direction": "reverse",
+                "effective": "2026-08-31"
+              },
+              {
+                "ratio": 15,
+                "direction": "reverse",
+                "effective": "2024-10-25"
+              }
+            ],
+            "deficiencyNotice": "2026-04-17",
+            "page": null,
+            "built": "2026-12-06 11:21 ET"
+          },
+          "marketCap": "$2M",
+          "riskBadges": [
+            "Float 1.66M"
+          ],
+          "sections": [
+            {
+              "title": "Why it ran",
+              "emoji": null,
+              "bullets": [
+                "No filings or news catalyst — social-driven",
+                "Float 1.66M + RelVol 19.7x"
+              ],
+              "prose": null
+            }
+          ],
+          "reasons": [
+            "No filings or news catalyst — social-driven",
+            "Float 1.66M + RelVol 19.7x"
+          ],
+          "insights": [],
+          "jmtNotes": [],
+          "tldr": [],
+          "prevClose": 0.626,
+          "open": 0.61,
+          "gapPct": -2.56,
+          "time": "regular session",
+          "session": "afternoon",
+          "high": 1.37,
+          "hodTimeExact": "03:58 PM ET",
+          "close": 1.16,
+          "fade": 15,
+          "fadeExact": 15.33,
+          "vwap": 1.0528,
+          "vsVwap": "above",
+          "pmHigh": 0.7417,
+          "volRaw": "58.8M",
+          "volDollar": 61921961,
+          "relVol": 19.7,
+          "avgVolM": 3.0,
+          "ssr": false,
+          "reverseSplit": null,
+          "newsHeadlines": [
+            "Change Agents Announces Successful Commercial Launch of Beacon AI Search Optimization Platform; First Case Study Demonstrates 144% Increase in AI Search Visibility"
+          ],
+          "newsItems": [
+            {
+              "title": "Change Agents Announces Successful Commercial Launch of Beacon AI Search Optimization Platform; First Case Study Demonstrates 144% Increase in AI Search Visibility",
+              "url": "https://www.stocktitan.net/news/CHGA/change-agents-announces-successful-commercial-launch-of-beacon-ai-w0vh8dmf3lea.html",
+              "publisher": "StockTitan",
+              "published_utc": "2026-12-07T14:00:00Z",
+              "source_type": "PR",
+              "rel": "after"
+            }
+          ],
+          "newsStatus": "ok",
+          "themes": [
+            {
+              "theme": "AI",
+              "confidence": 0.95,
+              "uncertain": false
+            }
+          ],
+          "themeStatus": "ok",
+          "exchange": "XNAS",
+          "tvSymbol": "NASDAQ:CHGA",
+          "newsSummary": null,
+          "bullFactors": [],
+          "bearFactors": [],
+          "setupGrade": null
+        },
+        {
+          "sym": "TWG",
+          "hod": 98,
+          "hodExact": 98.82,
+          "news": [
+            "Form 6-K"
+          ],
+          "tag": "NO-NEWS",
+          "name": "Top Wealth Group Holding Limited Class A Ordinary Shares",
+          "sector": "Consumer Defensive",
+          "country": "FR",
+          "floatM": 1.02,
+          "floatTier": "Micro",
+          "floatSrc": "FP",
+          "fp": {
+            "hqCountry": "France",
+            "hqCode": "FR",
+            "incCountry": "Cayman Islands",
+            "incCode": "KY",
+            "shares": 1127493,
+            "sharesAsOf": "2026-11-24",
+            "float": 1017374,
+            "floatReliable": true,
+            "canSellNow": true,
+            "canSellHow": [
+              "atm",
+              "resale"
+            ],
+            "canSellLine": "Chaince Securities ATM ($200.00M left) (sells under shelf 333-296301, not on top of it); Form F-3 universal shelf (primary) ($200.00M left). Up to about $200.00M over the next 12 months (the ATM sells under shelf 333-296301, not on top).",
+            "otherDilution": null,
+            "pendingRegs": 0,
+            "dilutionRisk": "High",
+            "ratings": {
+              "offering": "High",
+              "overhead": "High",
+              "historical": "High",
+              "cash": "Low"
+            },
+            "cashUsd": 295256,
+            "netCashUsd": 78455397,
+            "cashAsOf": "2026-06-30",
+            "runwayMonths": 190.8,
+            "splits": [
+              {
+                "ratio": 100,
+                "direction": "reverse",
+                "effective": "2026-10-26"
+              },
+              {
+                "ratio": 90,
+                "direction": "reverse",
+                "effective": "2025-07-21"
+              }
+            ],
+            "deficiencyNotice": null,
+            "page": null,
+            "built": "2026-12-06 11:21 ET"
+          },
+          "marketCap": "$3M",
+          "riskBadges": [
+            "Float 1.02M"
+          ],
+          "sections": [
+            {
+              "title": "Why it ran",
+              "emoji": null,
+              "bullets": [
+                "No direct catalyst — sector/sympathy driven"
+              ],
+              "prose": null
+            }
+          ],
+          "reasons": [
+            "No direct catalyst — sector/sympathy driven"
+          ],
+          "insights": [],
+          "jmtNotes": [],
+          "tldr": [],
+          "prevClose": 1.7,
+          "open": 2.825,
+          "gapPct": 66.18,
+          "time": "regular session",
+          "session": "after-hours",
+          "high": 3.38,
+          "hodTimeExact": "10:03 PM ET",
+          "close": 2.23,
+          "fade": 34,
+          "fadeExact": 34.02,
+          "vwap": 2.8683,
+          "vsVwap": "below",
+          "pmHigh": null,
+          "volRaw": "24.3M",
+          "volDollar": 69744874,
+          "relVol": 3.7,
+          "avgVolM": 6.5,
+          "ssr": false,
+          "reverseSplit": null,
+          "newsHeadlines": [
+            "Form 6-K"
+          ],
+          "newsItems": [
+            {
+              "title": "Form 6-K",
+              "url": "https://www.sec.gov/Archives/edgar/data/1978057/000121390026126663/ea0314525-6k_topweal.htm",
+              "publisher": "SEC EDGAR",
+              "published_utc": "2026-12-04T21:00:00Z",
+              "source_type": "SEC",
+              "form": "6-K",
+              "rel": "before"
+            }
+          ],
+          "newsStatus": "ok",
+          "themes": [],
+          "themeStatus": "none",
+          "exchange": "XNAS",
+          "tvSymbol": "NASDAQ:TWG",
+          "newsSummary": null,
+          "bullFactors": [],
+          "bearFactors": [],
+          "setupGrade": null
+        },
+        {
+          "sym": "POAS",
+          "hod": 95,
+          "hodExact": 95.88,
+          "news": [
+            "Phaos Technology Holdings (Cayman) Limited Signs Memorandum of Understanding to Acquire 20% Interest in Unicons, Advancing Its Southeast Asia Growth Strategy",
+            "Form 6-K",
+            "Phaos Technology Holdings (Cayman) Limited Appoints Gan Hong Loon as Chief Executive Officer and Ng Huijun as Interim Chief Financial Officer",
+            "Phaos Technology Holdings (Cayman) Limited Completes Advanced Photonics Laboratory at Leading Singapore Research Institution to Advance Next-Generation Light-Based Computing"
+          ],
+          "tag": "ACQUISITION",
+          "name": "Phaos Technology Holdings (Cayman) Limited",
+          "sector": "Healthcare",
+          "country": "SG",
+          "floatM": 1.1,
+          "floatTier": "Micro",
+          "floatSrc": "FP",
+          "fp": {
+            "hqCountry": "Singapore",
+            "hqCode": "SG",
+            "incCountry": "Singapore",
+            "incCode": "SG",
+            "shares": 2104812,
+            "sharesAsOf": "2026-10-20",
+            "float": 1096458,
+            "floatReliable": true,
+            "canSellNow": false,
+            "canSellHow": [
+              "resale"
+            ],
+            "canSellLine": "Not today. Next: High West Partners purchase agreement filed Commencement Date after effectiveness; F-1 follow-on units offering pending, not effective yet. Once effective: up to about $724K over 12 months.",
+            "otherDilution": null,
+            "pendingRegs": 1,
+            "dilutionRisk": "High",
+            "ratings": {
+              "offering": "High",
+              "overhead": "High",
+              "historical": "Low",
+              "cash": "High"
+            },
+            "cashUsd": 598430,
+            "netCashUsd": -4549714,
+            "cashAsOf": "2026-04-30",
+            "runwayMonths": -6.4,
+            "splits": [
+              {
+                "ratio": 15,
+                "direction": "reverse",
+                "effective": "2026-10-12"
+              }
+            ],
+            "deficiencyNotice": null,
+            "page": null,
+            "built": "2026-12-06 11:21 ET"
+          },
+          "marketCap": "$4M",
+          "riskBadges": [
+            "Float 1.1M"
+          ],
+          "sections": [
+            {
+              "title": "Why it ran",
+              "emoji": null,
+              "bullets": [
+                "No direct catalyst — sector/sympathy driven"
+              ],
+              "prose": null
+            }
+          ],
+          "reasons": [
+            "No direct catalyst — sector/sympathy driven"
+          ],
+          "insights": [],
+          "jmtNotes": [],
+          "tldr": [],
+          "prevClose": 1.46,
+          "open": 2.7,
+          "gapPct": 84.93,
+          "time": "premarket",
+          "session": "premarket",
+          "high": 2.8599,
+          "hodTimeExact": "07:54 AM ET",
+          "close": 2.09,
+          "fade": 26,
+          "fadeExact": 26.92,
+          "vwap": 2.3963,
+          "vsVwap": "below",
+          "pmHigh": 3.8,
+          "volRaw": "49.4M",
+          "volDollar": 118401550,
+          "relVol": 5.1,
+          "avgVolM": 9.8,
+          "ssr": false,
+          "reverseSplit": null,
+          "newsHeadlines": [
+            "Phaos Technology Holdings (Cayman) Limited Signs Memorandum of Understanding to Acquire 20% Interest in Unicons, Advancing Its Southeast Asia Growth Strategy",
+            "Form 6-K",
+            "Phaos Technology Holdings (Cayman) Limited Appoints Gan Hong Loon as Chief Executive Officer and Ng Huijun as Interim Chief Financial Officer",
+            "Phaos Technology Holdings (Cayman) Limited Completes Advanced Photonics Laboratory at Leading Singapore Research Institution to Advance Next-Generation Light-Based Computing"
+          ],
+          "newsItems": [
+            {
+              "title": "Phaos Technology Holdings (Cayman) Limited Signs Memorandum of Understanding to Acquire 20% Interest in Unicons, Advancing Its Southeast Asia Growth Strategy",
+              "url": "https://www.stocktitan.net/news/POAS/phaos-technology-holdings-cayman-limited-signs-memorandum-of-d8bu48y0nb66.html",
+              "publisher": "StockTitan",
+              "published_utc": "2026-12-07T11:30:00Z",
+              "source_type": "PR",
+              "rel": "before"
+            },
+            {
+              "title": "Form 6-K",
+              "url": "https://www.sec.gov/Archives/edgar/data/2024258/000149315226055145/form6-k.htm",
+              "publisher": "SEC EDGAR",
+              "published_utc": "2026-12-03T21:00:00Z",
+              "source_type": "SEC",
+              "form": "6-K",
+              "rel": "before"
+            },
+            {
+              "title": "Phaos Technology Holdings (Cayman) Limited Appoints Gan Hong Loon as Chief Executive Officer and Ng Huijun as Interim Chief Financial Officer",
+              "url": "https://www.stocktitan.net/news/POAS/phaos-technology-holdings-cayman-limited-appoints-gan-hong-loon-as-9i972pr4fwxg.html",
+              "publisher": "StockTitan",
+              "published_utc": "2026-12-03T12:00:00Z",
+              "source_type": "PR",
+              "rel": "before"
+            },
+            {
+              "title": "Phaos Technology Holdings (Cayman) Limited Completes Advanced Photonics Laboratory at Leading Singapore Research Institution to Advance Next-Generation Light-Based Computing",
+              "url": "https://www.stocktitan.net/news/POAS/phaos-technology-holdings-cayman-limited-completes-advanced-3rictkgrm7xx.html",
+              "publisher": "StockTitan",
+              "published_utc": "2026-12-02T10:13:00Z",
+              "source_type": "PR",
+              "rel": "before"
+            }
+          ],
+          "newsStatus": "ok",
+          "themes": [
+            {
+              "theme": "AI",
+              "confidence": 0.6,
+              "uncertain": false
+            },
+            {
+              "theme": "Semiconductor",
+              "confidence": 0.5,
+              "uncertain": true
+            }
+          ],
+          "themeStatus": "ok",
+          "exchange": "XASE",
+          "tvSymbol": "AMEX:POAS",
+          "newsSummary": null,
+          "bullFactors": [],
+          "bearFactors": [],
+          "setupGrade": null
+        },
+        {
+          "sym": "ZYN",
+          "hod": 85,
+          "hodExact": 85.06,
+          "news": [
+            "Form 6-K"
+          ],
+          "tag": "SYMPATHY",
+          "name": "PTL LTD Class A Ordinary Shares",
+          "sector": "Industrials",
+          "country": "HK",
+          "floatM": 6.14,
+          "floatTier": "Low",
+          "floatSrc": "AE",
+          "fp": {
+            "hqCountry": "Hong Kong",
+            "hqCode": "HK",
+            "incCountry": null,
+            "incCode": null,
+            "shares": 6281122,
+            "sharesAsOf": "2026-04-30",
+            "float": 6140497,
+            "floatReliable": false,
+            "canSellNow": true,
+            "canSellHow": [
+              "shelf"
+            ],
+            "canSellLine": null,
+            "otherDilution": null,
+            "pendingRegs": 0,
+            "dilutionRisk": "Medium",
+            "ratings": {
+              "offering": "High",
+              "overhead": "Low",
+              "historical": "High",
+              "cash": "Medium"
+            },
+            "cashUsd": 8958176,
+            "netCashUsd": 6954371,
+            "cashAsOf": "2026-06-30",
+            "runwayMonths": 18.4,
+            "splits": [
+              {
+                "ratio": 80,
+                "direction": "reverse",
+                "effective": "2026-02-27"
+              }
+            ],
+            "deficiencyNotice": null,
+            "page": null,
+            "built": "2026-12-06 11:21 ET"
+          },
+          "marketCap": "$2M",
+          "riskBadges": [
+            "Float 6.14M"
+          ],
+          "sections": [
+            {
+              "title": "Why it ran",
+              "emoji": null,
+              "bullets": [
+                "No direct catalyst — sector/sympathy driven"
+              ],
+              "prose": null
+            }
+          ],
+          "reasons": [
+            "No direct catalyst — sector/sympathy driven"
+          ],
+          "insights": [],
+          "jmtNotes": [],
+          "tldr": [],
+          "prevClose": 0.2464,
+          "open": 0.3564,
+          "gapPct": 44.66,
+          "time": "premarket",
+          "session": "premarket",
+          "high": 0.456,
+          "hodTimeExact": "06:50 AM ET",
+          "close": 0.3946,
+          "fade": 13,
+          "fadeExact": 13.46,
+          "vwap": 0.3829,
+          "vsVwap": "above",
+          "pmHigh": 0.66,
+          "volRaw": "194.7M",
+          "volDollar": 74560230,
+          "relVol": 13.1,
+          "avgVolM": 14.9,
+          "ssr": false,
+          "reverseSplit": null,
+          "newsHeadlines": [
+            "Form 6-K"
+          ],
+          "newsItems": [
+            {
+              "title": "Form 6-K",
+              "url": "https://www.sec.gov/Archives/edgar/data/2016337/000121390026126900/ea0314539-6k_ptl.htm",
+              "publisher": "SEC EDGAR",
+              "published_utc": "2026-12-04T21:00:00Z",
+              "source_type": "SEC",
+              "form": "6-K",
+              "rel": "before"
+            }
+          ],
+          "newsStatus": "ok",
+          "themes": [
+            {
+              "theme": "China Rig",
+              "confidence": 0.85,
+              "uncertain": false
+            }
+          ],
+          "themeStatus": "ok",
+          "exchange": "XNAS",
+          "tvSymbol": "NASDAQ:ZYN",
+          "newsSummary": null,
+          "bullFactors": [],
+          "bearFactors": [],
+          "setupGrade": null
+        },
+        {
+          "sym": "IZM",
+          "hod": 84,
+          "hodExact": 84.02,
+          "news": [
+            "Form 6-K",
+            "ICZOOM Group Inc. Receives Nasdaq Staff Delisting Determination; Intends to Request Hearing"
+          ],
+          "tag": "COMPLIANCE",
+          "name": "ICZOOM Group Inc. Class A Ordinary Shares",
+          "sector": "Technology",
+          "country": "CN",
+          "floatM": 1.55,
+          "floatTier": "Micro",
+          "floatSrc": "FP",
+          "fp": {
+            "hqCountry": "China",
+            "hqCode": "CN",
+            "incCountry": "Cayman Islands",
+            "incCode": "KY",
+            "shares": 2403622,
+            "sharesAsOf": "2026-09-15",
+            "float": 1554268,
+            "floatReliable": true,
+            "canSellNow": true,
+            "canSellHow": [
+              "shelf"
+            ],
+            "canSellLine": "Form F-3 universal shelf (Class A shares, debt, warrants, units, rights) ($650K left). Up to about $650K over the next 12 months.",
+            "otherDilution": null,
+            "pendingRegs": 0,
+            "dilutionRisk": "Low",
+            "ratings": {
+              "offering": "Low",
+              "overhead": "Low",
+              "historical": "Low",
+              "cash": "Unknown"
+            },
+            "cashUsd": 8379492,
+            "netCashUsd": 3221778,
+            "cashAsOf": "2025-06-30",
+            "runwayMonths": null,
+            "splits": [
+              {
+                "ratio": 5,
+                "direction": "reverse",
+                "effective": "2026-09-15"
+              }
+            ],
+            "deficiencyNotice": null,
+            "page": null,
+            "built": "2026-12-06 11:21 ET"
+          },
+          "marketCap": "$2M",
+          "riskBadges": [
+            "Float 1.55M"
+          ],
+          "sections": [
+            {
+              "title": "Why it ran",
+              "emoji": null,
+              "bullets": [
+                "No direct catalyst — sector/sympathy driven"
+              ],
+              "prose": null
+            }
+          ],
+          "reasons": [
+            "No direct catalyst — sector/sympathy driven"
+          ],
+          "insights": [],
+          "jmtNotes": [],
+          "tldr": [],
+          "prevClose": 0.5706,
+          "open": 0.57,
+          "gapPct": -0.11,
+          "time": "regular session",
+          "session": "afternoon",
+          "high": 1.05,
+          "hodTimeExact": "03:32 PM ET",
+          "close": 0.828,
+          "fade": 21,
+          "fadeExact": 21.14,
+          "vwap": 0.8333,
+          "vsVwap": "below",
+          "pmHigh": 0.63,
+          "volRaw": "6.3M",
+          "volDollar": 5253187,
+          "relVol": 6.6,
+          "avgVolM": 1.0,
+          "ssr": false,
+          "reverseSplit": null,
+          "newsHeadlines": [
+            "Form 6-K",
+            "ICZOOM Group Inc. Receives Nasdaq Staff Delisting Determination; Intends to Request Hearing"
+          ],
+          "newsItems": [
+            {
+              "title": "Form 6-K",
+              "url": "https://www.sec.gov/Archives/edgar/data/1854572/000121390026124711/ea0313838-6k_iczoom.htm",
+              "publisher": "SEC EDGAR",
+              "published_utc": "2026-11-30T21:00:00Z",
+              "source_type": "SEC",
+              "form": "6-K",
+              "rel": "before"
+            },
+            {
+              "title": "ICZOOM Group Inc. Receives Nasdaq Staff Delisting Determination; Intends to Request Hearing",
+              "url": "https://www.stocktitan.net/news/IZM/iczoom-group-inc-receives-nasdaq-staff-delisting-determination-crgqyi2vlae0.html",
+              "publisher": "StockTitan",
+              "published_utc": "2026-11-30T14:00:00Z",
+              "source_type": "PR",
+              "rel": "before"
+            }
+          ],
+          "newsStatus": "ok",
+          "themes": [
+            {
+              "theme": "Nasdaq Compliance",
+              "confidence": 0.95,
+              "uncertain": false
+            },
+            {
+              "theme": "China Rig",
+              "confidence": 0.7,
+              "uncertain": false
+            }
+          ],
+          "themeStatus": "ok",
+          "exchange": "XNAS",
+          "tvSymbol": "NASDAQ:IZM",
+          "newsSummary": null,
+          "bullFactors": [],
+          "bearFactors": [],
+          "setupGrade": null
+        },
+        {
+          "sym": "EQS",
+          "hod": 78,
+          "hodExact": 78.86,
+          "news": [],
+          "tag": "NO-NEWS",
+          "name": "Equus Total Return, Inc.",
+          "sector": "Financial Services",
+          "country": "US",
+          "floatM": 7.08,
+          "floatTier": "Low",
+          "floatSrc": "AE",
+          "fp": {
+            "hqCountry": "United States",
+            "hqCode": "US",
+            "incCountry": "United States",
+            "incCode": "US",
+            "shares": 13966696,
+            "sharesAsOf": "2026-06-30",
+            "float": 12935328,
+            "floatReliable": false,
+            "canSellNow": false,
+            "canSellHow": [],
+            "canSellLine": "Not today. Nothing registered is effective or pending.",
+            "otherDilution": null,
+            "pendingRegs": 0,
+            "dilutionRisk": "Low",
+            "ratings": {
+              "offering": "Low",
+              "overhead": "Medium",
+              "historical": "Low",
+              "cash": "Low"
+            },
+            "cashUsd": 219000,
+            "netCashUsd": -3456556,
+            "cashAsOf": "2026-06-30",
+            "runwayMonths": null,
+            "splits": [],
+            "deficiencyNotice": "2026-10-13",
+            "page": null,
+            "built": "2026-12-06 11:21 ET"
+          },
+          "marketCap": "$7M",
+          "riskBadges": [
+            "Float 7.08M"
+          ],
+          "sections": [
+            {
+              "title": "Why it ran",
+              "emoji": null,
+              "bullets": [
+                "No filings or news catalyst — social-driven",
+                "Float 7.08M + RelVol 16.0x"
+              ],
+              "prose": null
+            }
+          ],
+          "reasons": [
+            "No filings or news catalyst — social-driven",
+            "Float 7.08M + RelVol 16.0x"
+          ],
+          "insights": [],
+          "jmtNotes": [],
+          "tldr": [],
+          "prevClose": 0.4895,
+          "open": 0.69,
+          "gapPct": 40.96,
+          "time": "regular session",
+          "session": "morning",
+          "high": 0.8755,
+          "hodTimeExact": "11:36 AM ET",
+          "close": 0.5278,
+          "fade": 39,
+          "fadeExact": 39.71,
+          "vwap": 0.6446,
+          "vsVwap": "below",
+          "pmHigh": null,
+          "volRaw": "1.7M",
+          "volDollar": 1088129,
+          "relVol": 16.0,
+          "avgVolM": 0.1,
+          "ssr": false,
+          "reverseSplit": null,
+          "newsHeadlines": [],
+          "newsItems": [],
+          "newsStatus": "none",
+          "themes": [],
+          "themeStatus": "nonews",
+          "exchange": "XNYS",
+          "tvSymbol": "NYSE:EQS",
+          "newsSummary": null,
+          "bullFactors": [],
+          "bearFactors": [],
+          "setupGrade": null
+        },
+        {
+          "sym": "VEEA",
+          "hod": 77,
+          "hodExact": 77.18,
+          "news": [
+            "Veea and NovaGen Longevity Sign Definitive Share Exchange Agreement"
+          ],
+          "tag": "MERGER",
+          "name": "Veea Inc. Common Stock",
+          "sector": "Technology",
+          "country": "US",
+          "floatM": 2.02,
+          "floatTier": "Micro",
+          "floatSrc": "FP",
+          "fp": {
+            "hqCountry": "United States",
+            "hqCode": "US",
+            "incCountry": "United States",
+            "incCode": "US",
+            "shares": 4071515,
+            "sharesAsOf": "2026-11-10",
+            "float": 2020000,
+            "floatReliable": true,
+            "canSellNow": true,
+            "canSellHow": [
+              "atm"
+            ],
+            "canSellLine": "Roth ATM ($3.15M left) (sells under shelf 333-297083, not on top of it); White Lion ELOC; S-3 universal shelf (primary) ($4.75M left). Up to about $4.75M over the next 12 months (the ATM sells under shelf 333-297083, not on top).",
+            "otherDilution": "434.7K shares from convertibles can convert now",
+            "pendingRegs": 0,
+            "dilutionRisk": "Medium",
+            "ratings": {
+              "offering": "Medium",
+              "overhead": "Low",
+              "historical": "High",
+              "cash": "High"
+            },
+            "cashUsd": 1585589,
+            "netCashUsd": -24520232,
+            "cashAsOf": "2026-09-30",
+            "runwayMonths": -1.2,
+            "splits": [
+              {
+                "ratio": 20,
+                "direction": "reverse",
+                "effective": "2026-08-31"
+              }
+            ],
+            "deficiencyNotice": "2026-04-02",
+            "page": null,
+            "built": "2026-12-06 11:21 ET"
+          },
+          "marketCap": "$29M",
+          "riskBadges": [
+            "Float 2.02M"
+          ],
+          "sections": [
+            {
+              "title": "Why it ran",
+              "emoji": null,
+              "bullets": [
+                "No filings or news catalyst — social-driven",
+                "Float 2.02M + RelVol 17.4x"
+              ],
+              "prose": null
+            }
+          ],
+          "reasons": [
+            "No filings or news catalyst — social-driven",
+            "Float 2.02M + RelVol 17.4x"
+          ],
+          "insights": [],
+          "jmtNotes": [],
+          "tldr": [],
+          "prevClose": 5.61,
+          "open": 5.75,
+          "gapPct": 2.5,
+          "time": "regular session",
+          "session": "afternoon",
+          "high": 9.94,
+          "hodTimeExact": "12:06 PM ET",
+          "close": 7.19,
+          "fade": 27,
+          "fadeExact": 27.67,
+          "vwap": 8.8649,
+          "vsVwap": "below",
+          "pmHigh": null,
+          "volRaw": "17.1M",
+          "volDollar": 151161137,
+          "relVol": 17.4,
+          "avgVolM": 1.0,
+          "ssr": false,
+          "reverseSplit": null,
+          "newsHeadlines": [
+            "Veea and NovaGen Longevity Sign Definitive Share Exchange Agreement"
+          ],
+          "newsItems": [
+            {
+              "title": "Veea and NovaGen Longevity Sign Definitive Share Exchange Agreement",
+              "url": "https://www.stocktitan.net/news/VEEA/veea-and-nova-gen-longevity-sign-definitive-share-exchange-1rzjwhjtucox.html",
+              "publisher": "StockTitan",
+              "published_utc": "2026-12-07T20:50:00Z",
+              "source_type": "PR",
+              "rel": "after"
+            }
+          ],
+          "newsStatus": "ok",
+          "themes": [
+            {
+              "theme": "AI",
+              "confidence": 0.6,
+              "uncertain": false
+            }
+          ],
+          "themeStatus": "ok",
+          "exchange": "XNAS",
+          "tvSymbol": "NASDAQ:VEEA",
+          "newsSummary": null,
+          "bullFactors": [],
+          "bearFactors": [],
+          "setupGrade": null
+        }
+      ],
+      "hod": 297,
+      "fade": 28,
+      "hodTime": "regular session",
+      "theme": "Active Tape",
+      "note": "WFF led +297.15% (59% fade). 3/10 held <20% fade. news: ELRY — \"Merger comms\".",
+      "aiSummary": null
+    },
     {
       "date": "2026-12-04",
       "runners": [
