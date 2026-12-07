@@ -1,7 +1,7 @@
 {
   "schema": "heat-gauge.v1",
-  "exportedAt": "2026-12-04T13:04:07.159045Z",
-  "count": 10398,
+  "exportedAt": "2026-12-07T13:08:35.137590Z",
+  "count": 10408,
   "thresholds": {
     "hodHot": 150,
     "hodNeutralLo": 100,
@@ -9,6 +9,1373 @@
     "fadeCold": 40
   },
   "entries": [
+    {
+      "date": "2026-12-04",
+      "runners": [
+        {
+          "sym": "EVRL",
+          "hod": 298,
+          "hodExact": 298.52,
+          "news": [
+            "Form 8-K",
+            "Everli and Visa announce exclusive partnership to power every order, as Visa showcases Everli as its model for marketplace payments",
+            "Everli’s Majority Stockholder Converts Bonus into Everli Shares"
+          ],
+          "tag": "CONTRACT",
+          "name": "Everli Global Holdings Inc. Class A Common Stock",
+          "sector": "Industrials",
+          "country": "US",
+          "floatM": 5.76,
+          "floatTier": "Low",
+          "floatSrc": "FP",
+          "fp": {
+            "hqCountry": "United States",
+            "hqCode": "US",
+            "incCountry": "Cayman Islands",
+            "incCode": "KY",
+            "shares": 24192981,
+            "sharesAsOf": "2026-11-30",
+            "float": 5755245,
+            "floatReliable": true,
+            "canSellNow": false,
+            "canSellHow": [],
+            "canSellLine": null,
+            "otherDilution": "5.77M shares from convertibles can convert now A private placement needs no registration",
+            "pendingRegs": 0,
+            "dilutionRisk": "Medium",
+            "ratings": {
+              "offering": "Low",
+              "overhead": "Low",
+              "historical": "Low",
+              "cash": "High"
+            },
+            "cashUsd": 470000,
+            "netCashUsd": null,
+            "cashAsOf": "2026-09-30",
+            "runwayMonths": 0.3,
+            "splits": [],
+            "deficiencyNotice": null,
+            "page": null,
+            "built": "2026-12-06 11:21 ET"
+          },
+          "marketCap": "$30M",
+          "riskBadges": [
+            "Float 5.76M"
+          ],
+          "sections": [
+            {
+              "title": "Why it ran",
+              "emoji": null,
+              "bullets": [
+                "Material news catalyst from credible publisher",
+                "Clean capital structure — no active ATM/shelf/ITM warrants"
+              ],
+              "prose": null
+            }
+          ],
+          "reasons": [
+            "Material news catalyst from credible publisher",
+            "Clean capital structure — no active ATM/shelf/ITM warrants"
+          ],
+          "insights": [],
+          "jmtNotes": [],
+          "tldr": [],
+          "prevClose": 0.4592,
+          "open": 1.465,
+          "gapPct": 219.03,
+          "time": "premarket",
+          "session": "premarket",
+          "high": 1.83,
+          "hodTimeExact": "06:25 AM ET",
+          "close": 1.24,
+          "fade": 32,
+          "fadeExact": 32.24,
+          "vwap": 1.4594,
+          "vsVwap": "below",
+          "pmHigh": 2.23,
+          "volRaw": "196.5M",
+          "volDollar": 286738229,
+          "relVol": 45.6,
+          "avgVolM": 4.3,
+          "ssr": true,
+          "reverseSplit": null,
+          "newsHeadlines": [
+            "Form 8-K",
+            "Everli and Visa announce exclusive partnership to power every order, as Visa showcases Everli as its model for marketplace payments",
+            "Everli’s Majority Stockholder Converts Bonus into Everli Shares"
+          ],
+          "newsItems": [
+            {
+              "title": "Form 8-K",
+              "url": "https://www.sec.gov/Archives/edgar/data/2016221/000121390026126949/ea0314496-8k_everli.htm",
+              "publisher": "SEC EDGAR",
+              "published_utc": "2026-12-04T21:00:00Z",
+              "source_type": "SEC",
+              "form": "8-K",
+              "rel": "after"
+            },
+            {
+              "title": "Everli and Visa announce exclusive partnership to power every order, as Visa showcases Everli as its model for marketplace payments",
+              "url": "https://www.stocktitan.net/news/EVRL/everli-and-visa-announce-exclusive-partnership-to-power-every-order-thu1fr9ko5f0.html",
+              "publisher": "StockTitan",
+              "published_utc": "2026-12-03T12:30:00Z",
+              "source_type": "PR",
+              "rel": "before"
+            },
+            {
+              "title": "Everli’s Majority Stockholder Converts Bonus into Everli Shares",
+              "url": "https://www.stocktitan.net/news/EVRL/everli-s-majority-stockholder-converts-bonus-into-everli-3snkt305h0yf.html",
+              "publisher": "StockTitan",
+              "published_utc": "2026-11-30T13:30:00Z",
+              "source_type": "PR",
+              "rel": "before"
+            }
+          ],
+          "newsStatus": "ok",
+          "themes": [
+            {
+              "theme": "Fintech/Payments",
+              "confidence": 0.95,
+              "uncertain": false
+            }
+          ],
+          "themeStatus": "ok",
+          "exchange": "XNAS",
+          "tvSymbol": "NASDAQ:EVRL",
+          "newsSummary": null,
+          "bullFactors": [],
+          "bearFactors": [],
+          "setupGrade": null
+        },
+        {
+          "sym": "GOVX",
+          "hod": 297,
+          "hodExact": 297.23,
+          "news": [
+            "GeoVax Announces Pricing of Upsized $5.92 Million Underwritten Public Offering",
+            "S-1/A",
+            "Form 8-K"
+          ],
+          "tag": "OFFERING",
+          "name": "GeoVax Labs, Inc. New",
+          "sector": "Healthcare",
+          "country": "US",
+          "floatM": 0.55,
+          "floatTier": "Nano",
+          "floatSrc": "AE",
+          "fp": {
+            "hqCountry": "United States",
+            "hqCode": "US",
+            "incCountry": "United States",
+            "incCode": "US",
+            "shares": 545483,
+            "sharesAsOf": "2026-09-14",
+            "float": 545479,
+            "floatReliable": false,
+            "canSellNow": false,
+            "canSellHow": [
+              "resale"
+            ],
+            "canSellLine": "Room opens again Jan 26, 2027, when the Jan 26, 2026 sale leaves the 12-month window.",
+            "otherDilution": "A private placement needs no registration",
+            "pendingRegs": 1,
+            "dilutionRisk": "High",
+            "ratings": {
+              "offering": "Low",
+              "overhead": "High",
+              "historical": "High",
+              "cash": "High"
+            },
+            "cashUsd": 2150946,
+            "netCashUsd": -1005003,
+            "cashAsOf": "2026-09-30",
+            "runwayMonths": -0.59,
+            "splits": [
+              {
+                "ratio": 24,
+                "direction": "reverse",
+                "effective": "2026-11-11"
+              },
+              {
+                "ratio": 25,
+                "direction": "reverse",
+                "effective": "2026-01-12"
+              },
+              {
+                "ratio": 15,
+                "direction": "reverse",
+                "effective": "2024-01-31"
+              },
+              {
+                "ratio": 20,
+                "direction": "reverse",
+                "effective": "2020-09-24"
+              }
+            ],
+            "deficiencyNotice": "2026-07-10",
+            "page": null,
+            "built": "2026-12-06 11:21 ET"
+          },
+          "marketCap": "$5M",
+          "riskBadges": [
+            "Float 0.55M"
+          ],
+          "sections": [
+            {
+              "title": "Why it ran",
+              "emoji": null,
+              "bullets": [
+                "No filings or news catalyst — social-driven",
+                "Float 0.55M + RelVol 30.6x"
+              ],
+              "prose": null
+            }
+          ],
+          "reasons": [
+            "No filings or news catalyst — social-driven",
+            "Float 0.55M + RelVol 30.6x"
+          ],
+          "insights": [],
+          "jmtNotes": [],
+          "tldr": [],
+          "prevClose": 5.41,
+          "open": 5.5,
+          "gapPct": 1.66,
+          "time": "regular session",
+          "session": "afternoon",
+          "high": 21.49,
+          "hodTimeExact": "12:25 PM ET",
+          "close": 8.31,
+          "fade": 61,
+          "fadeExact": 61.33,
+          "vwap": 13.6334,
+          "vsVwap": "below",
+          "pmHigh": 5.5,
+          "volRaw": "21.9M",
+          "volDollar": 298578658,
+          "relVol": 30.6,
+          "avgVolM": 0.7,
+          "ssr": false,
+          "reverseSplit": "24:1",
+          "newsHeadlines": [
+            "GeoVax Announces Pricing of Upsized $5.92 Million Underwritten Public Offering",
+            "S-1/A",
+            "Form 8-K"
+          ],
+          "newsItems": [
+            {
+              "title": "GeoVax Announces Pricing of Upsized $5.92 Million Underwritten Public Offering",
+              "url": "https://www.stocktitan.net/news/GOVX/geo-vax-announces-pricing-of-upsized-5-92-million-underwritten-68mmggt1xwrg.html",
+              "publisher": "StockTitan",
+              "published_utc": "2026-12-04T20:49:00Z",
+              "source_type": "PR",
+              "rel": "after"
+            },
+            {
+              "title": "S-1/A",
+              "url": "https://www.sec.gov/Archives/edgar/data/832489/000118518526005677/govxs1a1112226.htm",
+              "publisher": "SEC EDGAR",
+              "published_utc": "2026-11-30T21:00:00Z",
+              "source_type": "SEC",
+              "form": "S-1/A",
+              "rel": "before"
+            },
+            {
+              "title": "Form 8-K",
+              "url": "https://www.sec.gov/Archives/edgar/data/832489/000118518526005675/govx8k112726.htm",
+              "publisher": "SEC EDGAR",
+              "published_utc": "2026-11-30T21:00:00Z",
+              "source_type": "SEC",
+              "form": "8-K",
+              "rel": "before"
+            }
+          ],
+          "newsStatus": "ok",
+          "themes": [
+            {
+              "theme": "Biotech-Clinical",
+              "confidence": 0.7,
+              "uncertain": false
+            }
+          ],
+          "themeStatus": "ok",
+          "exchange": "XNAS",
+          "tvSymbol": "NASDAQ:GOVX",
+          "newsSummary": null,
+          "bullFactors": [],
+          "bearFactors": [],
+          "setupGrade": null
+        },
+        {
+          "sym": "EHGO",
+          "hod": 129,
+          "hodExact": 129.23,
+          "news": [
+            "Form 6-K"
+          ],
+          "tag": "RETAIL PUMP",
+          "name": "Eshallgo International Inc Class A Ordinary Shares",
+          "sector": "Industrials",
+          "country": "CN",
+          "floatM": 1.1,
+          "floatTier": "Micro",
+          "floatSrc": "FP",
+          "fp": {
+            "hqCountry": "China",
+            "hqCode": "CN",
+            "incCountry": "Cayman Islands",
+            "incCode": "KY",
+            "shares": 1180515,
+            "sharesAsOf": "2026-10-21",
+            "float": 1097315,
+            "floatReliable": true,
+            "canSellNow": false,
+            "canSellHow": [],
+            "canSellLine": "Room opens again Jun 25, 2027, when the Jun 25, 2026 sale leaves the 12-month window.",
+            "otherDilution": null,
+            "pendingRegs": 1,
+            "dilutionRisk": "High",
+            "ratings": {
+              "offering": "High",
+              "overhead": "High",
+              "historical": "High",
+              "cash": "Medium"
+            },
+            "cashUsd": 5089321,
+            "netCashUsd": 3546753,
+            "cashAsOf": "2026-03-31",
+            "runwayMonths": 11.5,
+            "splits": [
+              {
+                "ratio": 5,
+                "direction": "reverse",
+                "effective": "2026-10-21"
+              },
+              {
+                "ratio": 16,
+                "direction": "reverse",
+                "effective": "2026-04-20"
+              }
+            ],
+            "deficiencyNotice": null,
+            "page": null,
+            "built": "2026-12-06 11:21 ET"
+          },
+          "marketCap": "$4M",
+          "riskBadges": [
+            "Float 1.1M"
+          ],
+          "sections": [
+            {
+              "title": "Why it ran",
+              "emoji": null,
+              "bullets": [
+                "No filings or news catalyst — social-driven",
+                "Float 1.1M + RelVol 688.6x"
+              ],
+              "prose": null
+            }
+          ],
+          "reasons": [
+            "No filings or news catalyst — social-driven",
+            "Float 1.1M + RelVol 688.6x"
+          ],
+          "insights": [],
+          "jmtNotes": [],
+          "tldr": [],
+          "prevClose": 1.95,
+          "open": 3.68,
+          "gapPct": 88.72,
+          "time": "premarket",
+          "session": "premarket",
+          "high": 4.4699,
+          "hodTimeExact": "07:24 AM ET",
+          "close": 3.45,
+          "fade": 22,
+          "fadeExact": 22.82,
+          "vwap": 3.8176,
+          "vsVwap": "below",
+          "pmHigh": 5.29,
+          "volRaw": "37.3M",
+          "volDollar": 142329500,
+          "relVol": 688.6,
+          "avgVolM": 0.1,
+          "ssr": false,
+          "reverseSplit": null,
+          "newsHeadlines": [
+            "Form 6-K"
+          ],
+          "newsItems": [
+            {
+              "title": "Form 6-K",
+              "url": "https://www.sec.gov/Archives/edgar/data/1879754/000118518526005708/ehgo6k113026.htm",
+              "publisher": "SEC EDGAR",
+              "published_utc": "2026-12-01T21:00:00Z",
+              "source_type": "SEC",
+              "form": "6-K",
+              "rel": "before"
+            }
+          ],
+          "newsStatus": "ok",
+          "themes": [
+            {
+              "theme": "China Rig",
+              "confidence": 0.95,
+              "uncertain": false
+            }
+          ],
+          "themeStatus": "ok",
+          "exchange": "XNAS",
+          "tvSymbol": "NASDAQ:EHGO",
+          "newsSummary": null,
+          "bullFactors": [],
+          "bearFactors": [],
+          "setupGrade": null
+        },
+        {
+          "sym": "JAGX",
+          "hod": 123,
+          "hodExact": 123.43,
+          "news": [
+            "Form 8-K"
+          ],
+          "tag": "COMPLIANCE",
+          "name": "Jaguar Health, Inc.",
+          "sector": "Healthcare",
+          "country": "US",
+          "floatM": 0.53,
+          "floatTier": "Nano",
+          "floatSrc": "FP",
+          "fp": {
+            "hqCountry": "United States",
+            "hqCode": "US",
+            "incCountry": "United States",
+            "incCode": "US",
+            "shares": 533839,
+            "sharesAsOf": "2026-11-13",
+            "float": 533460,
+            "floatReliable": true,
+            "canSellNow": true,
+            "canSellHow": [
+              "atm",
+              "resale"
+            ],
+            "canSellLine": null,
+            "otherDilution": "2.65M shares from convertibles can convert now A private placement needs no registration",
+            "pendingRegs": 0,
+            "dilutionRisk": "High",
+            "ratings": {
+              "offering": "High",
+              "overhead": "High",
+              "historical": "High",
+              "cash": "High"
+            },
+            "cashUsd": 5528000,
+            "netCashUsd": -1659367,
+            "cashAsOf": "2026-09-30",
+            "runwayMonths": 1.1,
+            "splits": [
+              {
+                "ratio": 25,
+                "direction": "reverse",
+                "effective": "2026-11-24"
+              },
+              {
+                "ratio": 15,
+                "direction": "reverse",
+                "effective": "2026-09-17"
+              },
+              {
+                "ratio": 35,
+                "direction": "reverse",
+                "effective": "2026-04-30"
+              },
+              {
+                "ratio": 25,
+                "direction": "reverse",
+                "effective": "2025-03-24"
+              },
+              {
+                "ratio": 60,
+                "direction": "reverse",
+                "effective": "2024-05-23"
+              },
+              {
+                "ratio": 75,
+                "direction": "reverse",
+                "effective": "2023-01-23"
+              }
+            ],
+            "deficiencyNotice": "2026-11-27",
+            "page": null,
+            "built": "2026-12-06 11:21 ET"
+          },
+          "marketCap": "$5M",
+          "riskBadges": [
+            "Float 0.53M"
+          ],
+          "sections": [
+            {
+              "title": "Why it ran",
+              "emoji": null,
+              "bullets": [
+                "No direct catalyst — sector/sympathy driven"
+              ],
+              "prose": null
+            }
+          ],
+          "reasons": [
+            "No direct catalyst — sector/sympathy driven"
+          ],
+          "insights": [],
+          "jmtNotes": [],
+          "tldr": [],
+          "prevClose": 5.25,
+          "open": 5.12,
+          "gapPct": -2.48,
+          "time": "regular session",
+          "session": "afternoon",
+          "high": 11.73,
+          "hodTimeExact": "12:46 PM ET",
+          "close": 8.48,
+          "fade": 27,
+          "fadeExact": 27.71,
+          "vwap": 8.8546,
+          "vsVwap": "below",
+          "pmHigh": 5.4726,
+          "volRaw": "10.2M",
+          "volDollar": 90604633,
+          "relVol": 14.4,
+          "avgVolM": 0.7,
+          "ssr": true,
+          "reverseSplit": "25:1",
+          "newsHeadlines": [
+            "Form 8-K"
+          ],
+          "newsItems": [
+            {
+              "title": "Form 8-K",
+              "url": "https://www.sec.gov/Archives/edgar/data/1585608/000119312526486999/d173252d8k.htm",
+              "publisher": "SEC EDGAR",
+              "published_utc": "2026-12-03T21:00:00Z",
+              "source_type": "SEC",
+              "form": "8-K",
+              "rel": "before"
+            }
+          ],
+          "newsStatus": "ok",
+          "themes": [],
+          "themeStatus": "none",
+          "exchange": "XNAS",
+          "tvSymbol": "NASDAQ:JAGX",
+          "newsSummary": null,
+          "bullFactors": [],
+          "bearFactors": [],
+          "setupGrade": null
+        },
+        {
+          "sym": "PLAG",
+          "hod": 113,
+          "hodExact": 113.03,
+          "news": [
+            "Form 8-K",
+            "Planet Green Holdings Corp. to Present on the Emerging Growth Conference on December 10, 2026",
+            "Planet Green Holdings Secures Right to Begin Selling Registered Lactoferrin Tablet Ahead of Regulatory Transfer"
+          ],
+          "tag": "COMPLIANCE",
+          "name": "Planet Green Holdings Corp.",
+          "sector": "Industrials",
+          "country": "US",
+          "floatM": 11.9,
+          "floatTier": "Mid",
+          "floatSrc": "AE",
+          "fp": {
+            "hqCountry": "United States",
+            "hqCode": "US",
+            "incCountry": "United States",
+            "incCode": "US",
+            "shares": 14489869,
+            "sharesAsOf": "2026-11-24",
+            "float": 11940669,
+            "floatReliable": false,
+            "canSellNow": true,
+            "canSellHow": [
+              "atm"
+            ],
+            "canSellLine": "Craft ATM ($22.51M left) (sells under shelf 333-294386, not on top of it); S-3 universal shelf (primary) ($2.87M left). Up to about $2.87M over the next 12 months (the ATM sells under shelf 333-294386, not on top).",
+            "otherDilution": null,
+            "pendingRegs": 0,
+            "dilutionRisk": "Medium",
+            "ratings": {
+              "offering": "Medium",
+              "overhead": "High",
+              "historical": "Medium",
+              "cash": "Medium"
+            },
+            "cashUsd": 356476,
+            "netCashUsd": -3246300,
+            "cashAsOf": "2026-09-30",
+            "runwayMonths": 6.8,
+            "splits": [
+              {
+                "ratio": 10,
+                "direction": "reverse",
+                "effective": "2024-06-03"
+              },
+              {
+                "ratio": 32,
+                "direction": "reverse",
+                "effective": "2007-05-19"
+              }
+            ],
+            "deficiencyNotice": "2025-12-09",
+            "page": null,
+            "built": "2026-12-06 11:21 ET"
+          },
+          "marketCap": "$6M",
+          "riskBadges": [],
+          "sections": [
+            {
+              "title": "Why it ran",
+              "emoji": null,
+              "bullets": [
+                "No filings or news catalyst — social-driven",
+                "Float 11.9M + RelVol 20.4x"
+              ],
+              "prose": null
+            }
+          ],
+          "reasons": [
+            "No filings or news catalyst — social-driven",
+            "Float 11.9M + RelVol 20.4x"
+          ],
+          "insights": [],
+          "jmtNotes": [],
+          "tldr": [],
+          "prevClose": 0.399,
+          "open": 0.5759,
+          "gapPct": 44.34,
+          "time": "regular session",
+          "session": "morning",
+          "high": 0.85,
+          "hodTimeExact": "11:26 AM ET",
+          "close": 0.4,
+          "fade": 52,
+          "fadeExact": 52.94,
+          "vwap": 0.5908,
+          "vsVwap": "below",
+          "pmHigh": 0.3979,
+          "volRaw": "103.6M",
+          "volDollar": 61211798,
+          "relVol": 20.4,
+          "avgVolM": 5.1,
+          "ssr": false,
+          "reverseSplit": null,
+          "newsHeadlines": [
+            "Form 8-K",
+            "Planet Green Holdings Corp. to Present on the Emerging Growth Conference on December 10, 2026",
+            "Planet Green Holdings Secures Right to Begin Selling Registered Lactoferrin Tablet Ahead of Regulatory Transfer"
+          ],
+          "newsItems": [
+            {
+              "title": "Form 8-K",
+              "url": "https://www.sec.gov/Archives/edgar/data/1117057/000121390026126226/ea0314402-8k_planet.htm",
+              "publisher": "SEC EDGAR",
+              "published_utc": "2026-12-03T21:00:00Z",
+              "source_type": "SEC",
+              "form": "8-K",
+              "rel": "before"
+            },
+            {
+              "title": "Planet Green Holdings Corp. to Present on the Emerging Growth Conference on December 10, 2026",
+              "url": "https://www.stocktitan.net/news/PLAG/planet-green-holdings-corp-to-present-on-the-emerging-growth-kaf4fxzm18qd.html",
+              "publisher": "StockTitan",
+              "published_utc": "2026-12-03T12:00:00Z",
+              "source_type": "PR",
+              "rel": "before"
+            },
+            {
+              "title": "Planet Green Holdings Secures Right to Begin Selling Registered Lactoferrin Tablet Ahead of Regulatory Transfer",
+              "url": "https://www.stocktitan.net/news/PLAG/planet-green-holdings-secures-right-to-begin-selling-registered-umgp2tfh9edb.html",
+              "publisher": "StockTitan",
+              "published_utc": "2026-11-30T12:00:00Z",
+              "source_type": "PR",
+              "rel": "before"
+            }
+          ],
+          "newsStatus": "ok",
+          "themes": [
+            {
+              "theme": "Biotech-FDA",
+              "confidence": 0.75,
+              "uncertain": false
+            },
+            {
+              "theme": "Medical Device",
+              "confidence": 0.65,
+              "uncertain": false
+            }
+          ],
+          "themeStatus": "ok",
+          "exchange": "XASE",
+          "tvSymbol": "AMEX:PLAG",
+          "newsSummary": null,
+          "bullFactors": [],
+          "bearFactors": [],
+          "setupGrade": null
+        },
+        {
+          "sym": "POLA",
+          "hod": 111,
+          "hodExact": 111.15,
+          "news": [
+            "T3 Defense and Polar Power Sign Strategic Memorandum of Understanding to Jointly Pursue Defense Contracts in the U.S., Israel and Allied Markets"
+          ],
+          "tag": "CONTRACT",
+          "name": "Polar Power, Inc. Common Stock",
+          "sector": "Technology",
+          "country": "US",
+          "floatM": 7.43,
+          "floatTier": "Low",
+          "floatSrc": "FP",
+          "fp": {
+            "hqCountry": "United States",
+            "hqCode": "US",
+            "incCountry": "United States",
+            "incCode": "US",
+            "shares": 8243654,
+            "sharesAsOf": "2026-11-23",
+            "float": 7433583,
+            "floatReliable": true,
+            "canSellNow": true,
+            "canSellHow": [
+              "shelf",
+              "equity_line",
+              "resale"
+            ],
+            "canSellLine": null,
+            "otherDilution": "11.65M shares from convertibles can convert now A private placement needs no registration",
+            "pendingRegs": 0,
+            "dilutionRisk": "High",
+            "ratings": {
+              "offering": "Medium",
+              "overhead": "High",
+              "historical": "High",
+              "cash": "High"
+            },
+            "cashUsd": 16000,
+            "netCashUsd": -2263000,
+            "cashAsOf": "2026-09-30",
+            "runwayMonths": -2.12,
+            "splits": [
+              {
+                "ratio": 7,
+                "direction": "reverse",
+                "effective": "2024-11-19"
+              }
+            ],
+            "deficiencyNotice": "2026-05-07",
+            "page": null,
+            "built": "2026-12-06 11:21 ET"
+          },
+          "marketCap": "$3M",
+          "riskBadges": [
+            "Float 7.43M"
+          ],
+          "sections": [
+            {
+              "title": "Why it ran",
+              "emoji": null,
+              "bullets": [
+                "Material news catalyst from credible publisher",
+                "Clean capital structure — no active ATM/shelf/ITM warrants"
+              ],
+              "prose": null
+            }
+          ],
+          "reasons": [
+            "Material news catalyst from credible publisher",
+            "Clean capital structure — no active ATM/shelf/ITM warrants"
+          ],
+          "insights": [],
+          "jmtNotes": [],
+          "tldr": [],
+          "prevClose": 0.1965,
+          "open": 0.3903,
+          "gapPct": 98.63,
+          "time": "premarket",
+          "session": "premarket",
+          "high": 0.4149,
+          "hodTimeExact": "08:44 AM ET",
+          "close": 0.3707,
+          "fade": 10,
+          "fadeExact": 10.65,
+          "vwap": 0.3647,
+          "vsVwap": "above",
+          "pmHigh": 0.4467,
+          "volRaw": "324.0M",
+          "volDollar": 118155902,
+          "relVol": 22.1,
+          "avgVolM": 14.6,
+          "ssr": true,
+          "reverseSplit": null,
+          "newsHeadlines": [
+            "T3 Defense and Polar Power Sign Strategic Memorandum of Understanding to Jointly Pursue Defense Contracts in the U.S., Israel and Allied Markets"
+          ],
+          "newsItems": [
+            {
+              "title": "T3 Defense and Polar Power Sign Strategic Memorandum of Understanding to Jointly Pursue Defense Contracts in the U.S., Israel and Allied Markets",
+              "url": "https://www.stocktitan.net/news/POLA/t3-defense-and-polar-power-sign-strategic-memorandum-of-vdzsgeghrek6.html",
+              "publisher": "StockTitan",
+              "published_utc": "2026-12-04T12:00:00Z",
+              "source_type": "PR",
+              "rel": "before"
+            }
+          ],
+          "newsStatus": "ok",
+          "themes": [
+            {
+              "theme": "Defense",
+              "confidence": 0.95,
+              "uncertain": false
+            }
+          ],
+          "themeStatus": "ok",
+          "exchange": "XNAS",
+          "tvSymbol": "NASDAQ:POLA",
+          "newsSummary": null,
+          "bullFactors": [],
+          "bearFactors": [],
+          "setupGrade": null
+        },
+        {
+          "sym": "SXTC",
+          "hod": 95,
+          "hodExact": 95.16,
+          "news": [],
+          "tag": "NO-NEWS",
+          "name": "China SXT Pharmaceuticals, Inc. Class A Ordinary Shares",
+          "sector": "Healthcare",
+          "country": "CN",
+          "floatM": 0.69,
+          "floatTier": "Nano",
+          "floatSrc": "FP",
+          "fp": {
+            "hqCountry": "China",
+            "hqCode": "CN",
+            "incCountry": "British Virgin Islands",
+            "incCode": "VG",
+            "shares": 686777,
+            "sharesAsOf": "2026-10-26",
+            "float": 686775,
+            "floatReliable": true,
+            "canSellNow": true,
+            "canSellHow": [
+              "atm",
+              "resale"
+            ],
+            "canSellLine": "Univest ATM ($28.35M left) (sells under shelf 333-291428, not on top of it); Smart Mart pre-paid purchase facility ($28.35M left); F-3 shelf 333-291428 ($506.59M left). Up to about $506.59M over the next 12 months (the ATM sells under shelf 333-291428, not on top).",
+            "otherDilution": null,
+            "pendingRegs": 0,
+            "dilutionRisk": "High",
+            "ratings": {
+              "offering": "High",
+              "overhead": "High",
+              "historical": "High",
+              "cash": "Low"
+            },
+            "cashUsd": 28175865,
+            "netCashUsd": 46047666,
+            "cashAsOf": "2026-03-31",
+            "runwayMonths": 140.9,
+            "splits": [
+              {
+                "ratio": 25,
+                "direction": "reverse",
+                "effective": "2023-10-05"
+              },
+              {
+                "ratio": 8,
+                "direction": "reverse",
+                "effective": "2025-02-25"
+              },
+              {
+                "ratio": 150,
+                "direction": "reverse",
+                "effective": "2026-02-03"
+              },
+              {
+                "ratio": 80,
+                "direction": "reverse",
+                "effective": "2026-08-10"
+              },
+              {
+                "ratio": 100,
+                "direction": "reverse",
+                "effective": "2026-10-26"
+              }
+            ],
+            "deficiencyNotice": null,
+            "page": null,
+            "built": "2026-12-06 11:21 ET"
+          },
+          "marketCap": "$2M",
+          "riskBadges": [
+            "Float 0.69M"
+          ],
+          "sections": [
+            {
+              "title": "Why it ran",
+              "emoji": null,
+              "bullets": [
+                "No filings or news catalyst — social-driven",
+                "Float 0.69M + RelVol 95.5x"
+              ],
+              "prose": null
+            }
+          ],
+          "reasons": [
+            "No filings or news catalyst — social-driven",
+            "Float 0.69M + RelVol 95.5x"
+          ],
+          "insights": [],
+          "jmtNotes": [],
+          "tldr": [],
+          "prevClose": 3.1,
+          "open": 4.81,
+          "gapPct": 55.16,
+          "time": "premarket",
+          "session": "premarket",
+          "high": 6.05,
+          "hodTimeExact": "08:59 AM ET",
+          "close": 3.5,
+          "fade": 42,
+          "fadeExact": 42.15,
+          "vwap": 4.8892,
+          "vsVwap": "below",
+          "pmHigh": 6.44,
+          "volRaw": "23.6M",
+          "volDollar": 115358381,
+          "relVol": 95.5,
+          "avgVolM": 0.2,
+          "ssr": false,
+          "reverseSplit": null,
+          "newsHeadlines": [],
+          "newsItems": [],
+          "newsStatus": "none",
+          "themes": [
+            {
+              "theme": "China Rig",
+              "confidence": 0.95,
+              "uncertain": false
+            }
+          ],
+          "themeStatus": "ok",
+          "exchange": "XNAS",
+          "tvSymbol": "NASDAQ:SXTC",
+          "newsSummary": null,
+          "bullFactors": [],
+          "bearFactors": [],
+          "setupGrade": null
+        },
+        {
+          "sym": "ABTS",
+          "hod": 93,
+          "hodExact": 93.44,
+          "news": [
+            "Form 6-K",
+            "Abits Group Announces Share Consolidation"
+          ],
+          "tag": "RETAIL PUMP",
+          "name": "Abits Group Inc Ordinary Shares",
+          "sector": "Financial Services",
+          "country": "HK",
+          "floatM": 0.14,
+          "floatTier": "Nano",
+          "floatSrc": "AE",
+          "fp": {
+            "hqCountry": "Hong Kong",
+            "hqCode": "HK",
+            "incCountry": "British Virgin Islands",
+            "incCode": "VG",
+            "shares": 161565,
+            "sharesAsOf": "2026-11-12",
+            "float": 161565,
+            "floatReliable": false,
+            "canSellNow": false,
+            "canSellHow": [
+              "equity_line",
+              "resale"
+            ],
+            "canSellLine": "Not today. Nothing registered is effective or pending.",
+            "otherDilution": "5.36M warrant shares can be exercised now (pre-funded)",
+            "pendingRegs": 0,
+            "dilutionRisk": "Medium",
+            "ratings": {
+              "offering": "Low",
+              "overhead": "High",
+              "historical": "Medium",
+              "cash": "Low"
+            },
+            "cashUsd": 1524839,
+            "netCashUsd": -6431146,
+            "cashAsOf": "2026-06-30",
+            "runwayMonths": 80.3,
+            "splits": [
+              {
+                "ratio": 22,
+                "direction": "reverse",
+                "effective": "2026-12-07"
+              },
+              {
+                "ratio": 15,
+                "direction": "reverse",
+                "effective": "2025-03-10"
+              }
+            ],
+            "deficiencyNotice": null,
+            "page": null,
+            "built": "2026-12-06 11:21 ET"
+          },
+          "marketCap": "$0M",
+          "riskBadges": [
+            "Float 0.14M"
+          ],
+          "sections": [
+            {
+              "title": "Why it ran",
+              "emoji": null,
+              "bullets": [
+                "No filings or news catalyst — social-driven",
+                "Float 0.14M + RelVol 999.3x"
+              ],
+              "prose": null
+            }
+          ],
+          "reasons": [
+            "No filings or news catalyst — social-driven",
+            "Float 0.14M + RelVol 999.3x"
+          ],
+          "insights": [],
+          "jmtNotes": [],
+          "tldr": [],
+          "prevClose": 0.09,
+          "open": 0.11,
+          "gapPct": 22.22,
+          "time": "premarket",
+          "session": "premarket",
+          "high": 0.1741,
+          "hodTimeExact": "07:40 AM ET",
+          "close": 0.0834,
+          "fade": 52,
+          "fadeExact": 52.1,
+          "vwap": 0.141,
+          "vsVwap": "below",
+          "pmHigh": 4.4924,
+          "volRaw": "258.2M",
+          "volDollar": 36411144,
+          "relVol": 999.3,
+          "avgVolM": 0.3,
+          "ssr": true,
+          "reverseSplit": null,
+          "newsHeadlines": [
+            "Form 6-K",
+            "Abits Group Announces Share Consolidation"
+          ],
+          "newsItems": [
+            {
+              "title": "Form 6-K",
+              "url": "https://www.sec.gov/Archives/edgar/data/1864055/000149315226055191/form6-k.htm",
+              "publisher": "SEC EDGAR",
+              "published_utc": "2026-12-03T21:00:00Z",
+              "source_type": "SEC",
+              "form": "6-K",
+              "rel": "before"
+            },
+            {
+              "title": "Abits Group Announces Share Consolidation",
+              "url": "https://www.stocktitan.net/news/ABTS/abits-group-announces-share-bfy3j9l2lexs.html",
+              "publisher": "StockTitan",
+              "published_utc": "2026-12-03T17:00:00Z",
+              "source_type": "PR",
+              "rel": "before"
+            }
+          ],
+          "newsStatus": "ok",
+          "themes": [
+            {
+              "theme": "China Rig",
+              "confidence": 0.92,
+              "uncertain": false
+            }
+          ],
+          "themeStatus": "ok",
+          "exchange": "XNAS",
+          "tvSymbol": "NASDAQ:ABTS",
+          "newsSummary": null,
+          "bullFactors": [],
+          "bearFactors": [],
+          "setupGrade": null
+        },
+        {
+          "sym": "NCI",
+          "hod": 87,
+          "hodExact": 87.03,
+          "news": [],
+          "tag": "NO-NEWS",
+          "name": "Neo-Concept International Group Holdings Limited Class A Ordinary Shares",
+          "sector": "Consumer Cyclical",
+          "country": "HK",
+          "floatM": 1.11,
+          "floatTier": "Micro",
+          "floatSrc": "AE",
+          "fp": {
+            "hqCountry": "Hong Kong",
+            "hqCode": "HK",
+            "incCountry": "Hong Kong",
+            "incCode": "HK",
+            "shares": 1060280,
+            "sharesAsOf": "2026-11-17",
+            "float": 1042780,
+            "floatReliable": false,
+            "canSellNow": true,
+            "canSellHow": [
+              "shelf",
+              "resale"
+            ],
+            "canSellLine": "F-3 shelf $100M ($2.48M left). Up to about $2.48M over the next 12 months.",
+            "otherDilution": null,
+            "pendingRegs": 0,
+            "dilutionRisk": "Medium",
+            "ratings": {
+              "offering": "Medium",
+              "overhead": "Low",
+              "historical": "High",
+              "cash": "High"
+            },
+            "cashUsd": 1285921,
+            "netCashUsd": -373590,
+            "cashAsOf": "2026-06-30",
+            "runwayMonths": -0.39,
+            "splits": [
+              {
+                "ratio": 8,
+                "direction": "reverse",
+                "effective": "2026-11-10"
+              },
+              {
+                "ratio": 8,
+                "direction": "reverse",
+                "effective": "2026-05-19"
+              },
+              {
+                "ratio": 5,
+                "direction": "reverse",
+                "effective": "2025-06-16"
+              }
+            ],
+            "deficiencyNotice": null,
+            "page": null,
+            "built": "2026-12-06 11:21 ET"
+          },
+          "marketCap": "$4M",
+          "riskBadges": [
+            "Float 1.11M"
+          ],
+          "sections": [
+            {
+              "title": "Why it ran",
+              "emoji": null,
+              "bullets": [
+                "No direct catalyst — sector/sympathy driven"
+              ],
+              "prose": null
+            }
+          ],
+          "reasons": [
+            "No direct catalyst — sector/sympathy driven"
+          ],
+          "insights": [],
+          "jmtNotes": [],
+          "tldr": [],
+          "prevClose": 3.16,
+          "open": 3.1,
+          "gapPct": -1.9,
+          "time": "regular session",
+          "session": "after-hours",
+          "high": 5.91,
+          "hodTimeExact": "04:19 PM ET",
+          "close": 4.13,
+          "fade": 30,
+          "fadeExact": 30.12,
+          "vwap": 4.3264,
+          "vsVwap": "below",
+          "pmHigh": null,
+          "volRaw": "648K",
+          "volDollar": 2805147,
+          "relVol": 10.8,
+          "avgVolM": 0.1,
+          "ssr": false,
+          "reverseSplit": "8:1",
+          "newsHeadlines": [],
+          "newsItems": [],
+          "newsStatus": "none",
+          "themes": [
+            {
+              "theme": "China Rig",
+              "confidence": 0.95,
+              "uncertain": false
+            }
+          ],
+          "themeStatus": "ok",
+          "exchange": "XNAS",
+          "tvSymbol": "NASDAQ:NCI",
+          "newsSummary": null,
+          "bullFactors": [],
+          "bearFactors": [],
+          "setupGrade": null
+        },
+        {
+          "sym": "SPWR",
+          "hod": 85,
+          "hodExact": 85.78,
+          "news": [
+            "Form 8-K",
+            "SunPower Receives Notice of Deficiency from Nasdaq Related to Delayed Filing of Quarterly Report on Form 10-Q for Third Quarter 2026"
+          ],
+          "tag": "COMPLIANCE",
+          "name": "SunPower Inc. Common Stock",
+          "sector": "Industrials",
+          "country": "US",
+          "floatM": 7.19,
+          "floatTier": "Low",
+          "floatSrc": "FP",
+          "fp": {
+            "hqCountry": "United States",
+            "hqCode": "US",
+            "incCountry": "United States",
+            "incCode": "US",
+            "shares": 9353225,
+            "sharesAsOf": "2026-11-18",
+            "float": 7193950,
+            "floatReliable": true,
+            "canSellNow": false,
+            "canSellHow": [
+              "resale"
+            ],
+            "canSellLine": "Not today: Not S-3 Eligible.",
+            "otherDilution": null,
+            "pendingRegs": 0,
+            "dilutionRisk": "High",
+            "ratings": {
+              "offering": "High",
+              "overhead": "High",
+              "historical": "High",
+              "cash": "High"
+            },
+            "cashUsd": 5209000,
+            "netCashUsd": -190177775,
+            "cashAsOf": "2026-06-28",
+            "runwayMonths": null,
+            "splits": [
+              {
+                "ratio": 35,
+                "direction": "reverse",
+                "effective": "2026-11-18"
+              }
+            ],
+            "deficiencyNotice": "2026-07-22",
+            "page": null,
+            "built": "2026-12-06 11:21 ET"
+          },
+          "marketCap": "$34M",
+          "riskBadges": [
+            "Float 7.19M"
+          ],
+          "sections": [
+            {
+              "title": "Why it ran",
+              "emoji": null,
+              "bullets": [
+                "No filings or news catalyst — social-driven",
+                "Float 7.19M + RelVol 24.5x"
+              ],
+              "prose": null
+            }
+          ],
+          "reasons": [
+            "No filings or news catalyst — social-driven",
+            "Float 7.19M + RelVol 24.5x"
+          ],
+          "insights": [],
+          "jmtNotes": [],
+          "tldr": [],
+          "prevClose": 2.32,
+          "open": 2.34,
+          "gapPct": 0.86,
+          "time": "regular session",
+          "session": "afternoon",
+          "high": 4.31,
+          "hodTimeExact": "02:21 PM ET",
+          "close": 3.6,
+          "fade": 16,
+          "fadeExact": 16.47,
+          "vwap": 3.6762,
+          "vsVwap": "below",
+          "pmHigh": 2.45,
+          "volRaw": "7.2M",
+          "volDollar": 26351851,
+          "relVol": 24.5,
+          "avgVolM": 0.3,
+          "ssr": false,
+          "reverseSplit": "35:1",
+          "newsHeadlines": [
+            "Form 8-K",
+            "SunPower Receives Notice of Deficiency from Nasdaq Related to Delayed Filing of Quarterly Report on Form 10-Q for Third Quarter 2026"
+          ],
+          "newsItems": [
+            {
+              "title": "Form 8-K",
+              "url": "https://www.sec.gov/Archives/edgar/data/1838987/000121390026124574/ea0313709-8k_sunpower.htm",
+              "publisher": "SEC EDGAR",
+              "published_utc": "2026-11-27T21:00:00Z",
+              "source_type": "SEC",
+              "form": "8-K",
+              "rel": "before"
+            },
+            {
+              "title": "SunPower Receives Notice of Deficiency from Nasdaq Related to Delayed Filing of Quarterly Report on Form 10-Q for Third Quarter 2026",
+              "url": "https://www.stocktitan.net/news/SPWR/sun-power-receives-notice-of-deficiency-from-nasdaq-related-to-lbygz97pizgw.html",
+              "publisher": "StockTitan",
+              "published_utc": "2026-11-27T18:20:00Z",
+              "source_type": "PR",
+              "rel": "before"
+            }
+          ],
+          "newsStatus": "ok",
+          "themes": [
+            {
+              "theme": "Nasdaq Compliance",
+              "confidence": 0.95,
+              "uncertain": false
+            }
+          ],
+          "themeStatus": "ok",
+          "exchange": "XNAS",
+          "tvSymbol": "NASDAQ:SPWR",
+          "newsSummary": null,
+          "bullFactors": [],
+          "bearFactors": [],
+          "setupGrade": null
+        }
+      ],
+      "hod": 298,
+      "fade": 34,
+      "hodTime": "premarket",
+      "theme": "Active Tape",
+      "note": "EVRL led +298.52% (32% fade). 2/10 held <20% fade. news: EVRL — \"Form 8-K\".",
+      "aiSummary": null
+    },
     {
       "date": "2026-12-03",
       "runners": [
