@@ -1,7 +1,7 @@
 {
   "schema": "heat-gauge.v1",
-  "exportedAt": "2026-12-07T21:37:12.968985Z",
-  "count": 10418,
+  "exportedAt": "2026-12-08T21:23:42.615574Z",
+  "count": 10428,
   "thresholds": {
     "hodHot": 150,
     "hodNeutralLo": 100,
@@ -9,6 +9,1176 @@
     "fadeCold": 40
   },
   "entries": [
+    {
+      "date": "2026-12-08",
+      "runners": [
+        {
+          "sym": "FAMI",
+          "hod": 441,
+          "hodExact": 441.34,
+          "news": [],
+          "tag": "NO-NEWS",
+          "name": "Farmmi, Inc. Class A Ordinary Shares",
+          "sector": "Consumer Defensive",
+          "country": "CN",
+          "floatM": 42.43,
+          "floatTier": "Thick",
+          "floatSrc": "FP",
+          "fp": {
+            "hqCountry": "China",
+            "hqCode": "CN",
+            "incCountry": "Cayman Islands",
+            "incCode": "KY",
+            "shares": 42437950,
+            "sharesAsOf": "2026-06-26",
+            "float": 42430122,
+            "floatReliable": true,
+            "canSellNow": false,
+            "canSellHow": [
+              "resale"
+            ],
+            "canSellLine": null,
+            "otherDilution": "5.00M warrant shares can be exercised now (pre-funded) 50.44M shares from convertibles can convert now",
+            "pendingRegs": 0,
+            "dilutionRisk": "Medium",
+            "ratings": {
+              "offering": "Low",
+              "overhead": "Medium",
+              "historical": "High",
+              "cash": "Low"
+            },
+            "cashUsd": 249252,
+            "netCashUsd": null,
+            "cashAsOf": "2026-03-31",
+            "runwayMonths": 53.7,
+            "splits": [
+              {
+                "ratio": 12,
+                "direction": "reverse",
+                "effective": "2025-03-17"
+              },
+              {
+                "ratio": 8,
+                "direction": "reverse",
+                "effective": "2023-09-21"
+              }
+            ],
+            "deficiencyNotice": null,
+            "page": null,
+            "built": "2026-12-08 00:47 ET"
+          },
+          "marketCap": "$16M",
+          "riskBadges": [],
+          "sections": [
+            {
+              "title": "Why it ran",
+              "emoji": null,
+              "bullets": [
+                "No direct catalyst — sector/sympathy driven"
+              ],
+              "prose": null
+            }
+          ],
+          "reasons": [
+            "No direct catalyst — sector/sympathy driven"
+          ],
+          "insights": [],
+          "jmtNotes": [],
+          "tldr": [],
+          "prevClose": 0.1016,
+          "open": 0.0972,
+          "gapPct": -4.33,
+          "time": "regular session",
+          "session": "afternoon",
+          "high": 0.55,
+          "hodTimeExact": "03:36 PM ET",
+          "close": 0.3791,
+          "fade": 31,
+          "fadeExact": 31.07,
+          "vwap": 0.3215,
+          "vsVwap": "above",
+          "pmHigh": 0.1115,
+          "volRaw": "623.8M",
+          "volDollar": 200550070,
+          "relVol": 18.5,
+          "avgVolM": 33.8,
+          "ssr": false,
+          "reverseSplit": null,
+          "newsHeadlines": [],
+          "newsItems": [],
+          "newsStatus": "none",
+          "themes": [
+            {
+              "theme": "China Rig",
+              "confidence": 0.85,
+              "uncertain": false
+            }
+          ],
+          "themeStatus": "ok",
+          "exchange": "XNAS",
+          "tvSymbol": "NASDAQ:FAMI",
+          "newsSummary": null,
+          "bullFactors": [],
+          "bearFactors": [],
+          "setupGrade": null
+        },
+        {
+          "sym": "MYND",
+          "hod": 232,
+          "hodExact": 232.0,
+          "news": [
+            "Form 6-K",
+            "Mynd.ai Announces Effectiveness of American Depositary Share Ratio Change"
+          ],
+          "tag": "COMPLIANCE",
+          "name": "Mynd.ai, Inc. American Depositary Shares, each representing seventy-five (75) Class A Ordinary Shares",
+          "sector": "Technology",
+          "country": "US",
+          "floatM": 102.31,
+          "floatTier": "Mega Thick",
+          "floatSrc": "FP",
+          "fp": {
+            "hqCountry": "United States",
+            "hqCode": "US",
+            "incCountry": "Cayman Islands",
+            "incCode": "KY",
+            "shares": 471446050,
+            "sharesAsOf": "2026-06-30",
+            "float": 102308980,
+            "floatReliable": true,
+            "canSellNow": true,
+            "canSellHow": [
+              "shelf"
+            ],
+            "canSellLine": null,
+            "otherDilution": null,
+            "pendingRegs": 0,
+            "dilutionRisk": "Medium",
+            "ratings": {
+              "offering": "Medium",
+              "overhead": "Low",
+              "historical": "High",
+              "cash": "High"
+            },
+            "cashUsd": 18481000,
+            "netCashUsd": null,
+            "cashAsOf": "2025-12-31",
+            "runwayMonths": -6.5,
+            "splits": [
+              {
+                "ratio": 0.5,
+                "direction": "forward",
+                "effective": "2023-11-01"
+              }
+            ],
+            "deficiencyNotice": null,
+            "page": null,
+            "built": "2026-12-08 00:47 ET"
+          },
+          "marketCap": "$1.0B",
+          "riskBadges": [],
+          "sections": [
+            {
+              "title": "Why it ran",
+              "emoji": null,
+              "bullets": [
+                "No direct catalyst — sector/sympathy driven"
+              ],
+              "prose": null
+            }
+          ],
+          "reasons": [
+            "No direct catalyst — sector/sympathy driven"
+          ],
+          "insights": [],
+          "jmtNotes": [],
+          "tldr": [],
+          "prevClose": 1,
+          "open": 1.01,
+          "gapPct": 1.0,
+          "time": "regular session",
+          "session": "morning",
+          "high": 3.32,
+          "hodTimeExact": "11:25 AM ET",
+          "close": 2.18,
+          "fade": 34,
+          "fadeExact": 34.34,
+          "vwap": 2.4446,
+          "vsVwap": "below",
+          "pmHigh": 1.1,
+          "volRaw": "48.2M",
+          "volDollar": 117840576,
+          "relVol": 19.9,
+          "avgVolM": 2.4,
+          "ssr": false,
+          "reverseSplit": "7.5:1",
+          "newsHeadlines": [
+            "Form 6-K",
+            "Mynd.ai Announces Effectiveness of American Depositary Share Ratio Change"
+          ],
+          "newsItems": [
+            {
+              "title": "Form 6-K",
+              "url": "https://www.sec.gov/Archives/edgar/data/1708441/000170844126000126/adsratiochangeeffectivedata.htm",
+              "publisher": "SEC EDGAR",
+              "published_utc": "2026-12-07T21:00:00Z",
+              "source_type": "SEC",
+              "form": "6-K",
+              "rel": "before"
+            },
+            {
+              "title": "Mynd.ai Announces Effectiveness of American Depositary Share Ratio Change",
+              "url": "https://www.stocktitan.net/news/MYND/mynd-ai-announces-effectiveness-of-american-depositary-share-ratio-hj6qjc22y438.html",
+              "publisher": "StockTitan",
+              "published_utc": "2026-12-07T13:00:00Z",
+              "source_type": "PR",
+              "rel": "before"
+            }
+          ],
+          "newsStatus": "ok",
+          "themes": [
+            {
+              "theme": "AI",
+              "confidence": 0.6,
+              "uncertain": false
+            }
+          ],
+          "themeStatus": "ok",
+          "exchange": "XASE",
+          "tvSymbol": "AMEX:MYND",
+          "newsSummary": null,
+          "bullFactors": [],
+          "bearFactors": [],
+          "setupGrade": null
+        },
+        {
+          "sym": "AUID",
+          "hod": 186,
+          "hodExact": 186.34,
+          "news": [
+            "authID Introduces Post-Quantum PKI Powered by the Human Face"
+          ],
+          "tag": "CONTRACT",
+          "name": "authID Inc. Common Stock",
+          "sector": "Technology",
+          "country": "US",
+          "floatM": 16.55,
+          "floatTier": "Mid",
+          "floatSrc": "FP",
+          "fp": {
+            "hqCountry": "United States",
+            "hqCode": "US",
+            "incCountry": "United States",
+            "incCode": "US",
+            "shares": 16720339,
+            "sharesAsOf": "2026-11-12",
+            "float": 16549825,
+            "floatReliable": true,
+            "canSellNow": true,
+            "canSellHow": [
+              "shelf",
+              "resale"
+            ],
+            "canSellLine": null,
+            "otherDilution": "1.51M warrant shares can be exercised now (pre-funded)",
+            "pendingRegs": 0,
+            "dilutionRisk": "Medium",
+            "ratings": {
+              "offering": "Medium",
+              "overhead": "Low",
+              "historical": "Medium",
+              "cash": "High"
+            },
+            "cashUsd": 954483,
+            "netCashUsd": -4229810,
+            "cashAsOf": "2026-09-30",
+            "runwayMonths": 1.7,
+            "splits": [
+              {
+                "ratio": 8,
+                "direction": "reverse",
+                "effective": "2023-07-07"
+              }
+            ],
+            "deficiencyNotice": "2026-08-21",
+            "page": null,
+            "built": "2026-12-08 00:47 ET"
+          },
+          "marketCap": "$7M",
+          "riskBadges": [],
+          "sections": [
+            {
+              "title": "Why it ran",
+              "emoji": null,
+              "bullets": [
+                "No direct catalyst — sector/sympathy driven"
+              ],
+              "prose": null
+            }
+          ],
+          "reasons": [
+            "No direct catalyst — sector/sympathy driven"
+          ],
+          "insights": [],
+          "jmtNotes": [],
+          "tldr": [],
+          "prevClose": 0.227,
+          "open": 0.4108,
+          "gapPct": 80.97,
+          "time": "regular session",
+          "session": "afternoon",
+          "high": 0.65,
+          "hodTimeExact": "12:09 PM ET",
+          "close": 0.3987,
+          "fade": 38,
+          "fadeExact": 38.66,
+          "vwap": 0.5274,
+          "vsVwap": "below",
+          "pmHigh": 0.3821,
+          "volRaw": "620.8M",
+          "volDollar": 327388142,
+          "relVol": 11.6,
+          "avgVolM": 53.7,
+          "ssr": false,
+          "reverseSplit": null,
+          "newsHeadlines": [
+            "authID Introduces Post-Quantum PKI Powered by the Human Face"
+          ],
+          "newsItems": [
+            {
+              "title": "authID Introduces Post-Quantum PKI Powered by the Human Face",
+              "url": "https://www.stocktitan.net/news/AUID/auth-id-introduces-post-quantum-pki-powered-by-the-human-u1lx5scusy44.html",
+              "publisher": "StockTitan",
+              "published_utc": "2026-12-08T12:00:00Z",
+              "source_type": "PR",
+              "rel": "before"
+            }
+          ],
+          "newsStatus": "ok",
+          "themes": [
+            {
+              "theme": "Quantum",
+              "confidence": 0.85,
+              "uncertain": false
+            },
+            {
+              "theme": "Cybersecurity",
+              "confidence": 0.75,
+              "uncertain": false
+            }
+          ],
+          "themeStatus": "ok",
+          "exchange": "XNAS",
+          "tvSymbol": "NASDAQ:AUID",
+          "newsSummary": null,
+          "bullFactors": [],
+          "bearFactors": [],
+          "setupGrade": null
+        },
+        {
+          "sym": "MYSE",
+          "hod": 134,
+          "hodExact": 134.88,
+          "news": [
+            "Myseum.ai Initiates Development of Quantum and AI-Resistant Peer-to-Peer Messaging Platform Built on Its Patented Technology"
+          ],
+          "tag": "SYMPATHY",
+          "name": "Myseum.AI, Inc. Common Stock",
+          "sector": "Communication Services",
+          "country": "US",
+          "floatM": 4.9,
+          "floatTier": "Micro",
+          "floatSrc": "FP",
+          "fp": {
+            "hqCountry": "United States",
+            "hqCode": "US",
+            "incCountry": "United States",
+            "incCode": "US",
+            "shares": 5196430,
+            "sharesAsOf": "2026-11-16",
+            "float": 4901914,
+            "floatReliable": true,
+            "canSellNow": false,
+            "canSellHow": [
+              "atm"
+            ],
+            "canSellLine": null,
+            "otherDilution": "A private placement needs no registration",
+            "pendingRegs": 0,
+            "dilutionRisk": "High",
+            "ratings": {
+              "offering": "Low",
+              "overhead": "High",
+              "historical": "High",
+              "cash": "High"
+            },
+            "cashUsd": 2763127,
+            "netCashUsd": 1640338,
+            "cashAsOf": "2026-09-30",
+            "runwayMonths": 4.1,
+            "splits": [
+              {
+                "ratio": 10,
+                "direction": "reverse",
+                "effective": "2023-09-20"
+              }
+            ],
+            "deficiencyNotice": null,
+            "page": null,
+            "built": "2026-12-08 00:47 ET"
+          },
+          "marketCap": "$7M",
+          "riskBadges": [
+            "Float 4.9M"
+          ],
+          "sections": [
+            {
+              "title": "Why it ran",
+              "emoji": null,
+              "bullets": [
+                "No filings or news catalyst — social-driven",
+                "Float 4.9M + RelVol 19.6x"
+              ],
+              "prose": null
+            }
+          ],
+          "reasons": [
+            "No filings or news catalyst — social-driven",
+            "Float 4.9M + RelVol 19.6x"
+          ],
+          "insights": [],
+          "jmtNotes": [],
+          "tldr": [],
+          "prevClose": 0.677,
+          "open": 0.735,
+          "gapPct": 8.58,
+          "time": "regular session",
+          "session": "after-hours",
+          "high": 1.59,
+          "hodTimeExact": "04:06 PM ET",
+          "close": 1.34,
+          "fade": 15,
+          "fadeExact": 15.72,
+          "vwap": 1.1292,
+          "vsVwap": "above",
+          "pmHigh": 0.6637,
+          "volRaw": "68.0M",
+          "volDollar": 76777157,
+          "relVol": 19.6,
+          "avgVolM": 3.5,
+          "ssr": false,
+          "reverseSplit": null,
+          "newsHeadlines": [
+            "Myseum.ai Initiates Development of Quantum and AI-Resistant Peer-to-Peer Messaging Platform Built on Its Patented Technology"
+          ],
+          "newsItems": [
+            {
+              "title": "Myseum.ai Initiates Development of Quantum and AI-Resistant Peer-to-Peer Messaging Platform Built on Its Patented Technology",
+              "url": "https://www.stocktitan.net/news/MYSE/myseum-ai-initiates-development-of-quantum-and-ai-resistant-peer-to-x8213smjzcu7.html",
+              "publisher": "StockTitan",
+              "published_utc": "2026-12-08T14:15:00Z",
+              "source_type": "PR",
+              "rel": "after"
+            }
+          ],
+          "newsStatus": "ok",
+          "themes": [
+            {
+              "theme": "Quantum",
+              "confidence": 0.75,
+              "uncertain": false
+            },
+            {
+              "theme": "AI",
+              "confidence": 0.7,
+              "uncertain": false
+            }
+          ],
+          "themeStatus": "ok",
+          "exchange": "XNAS",
+          "tvSymbol": "NASDAQ:MYSE",
+          "newsSummary": null,
+          "bullFactors": [],
+          "bearFactors": [],
+          "setupGrade": null
+        },
+        {
+          "sym": "RPGL",
+          "hod": 98,
+          "hodExact": 98.38,
+          "news": [
+            "Form 6-K"
+          ],
+          "tag": "NO-NEWS",
+          "name": "Republic Power Group Limited Class A Ordinary Shares",
+          "sector": "Technology",
+          "country": "SG",
+          "floatM": 3.77,
+          "floatTier": "Micro",
+          "floatSrc": "FP",
+          "fp": {
+            "hqCountry": "Singapore",
+            "hqCode": "SG",
+            "incCountry": "British Virgin Islands",
+            "incCode": "VG",
+            "shares": 7044129,
+            "sharesAsOf": "2026-11-30",
+            "float": 3769129,
+            "floatReliable": true,
+            "canSellNow": false,
+            "canSellHow": [],
+            "canSellLine": null,
+            "otherDilution": "A private placement needs no registration",
+            "pendingRegs": 0,
+            "dilutionRisk": "Low",
+            "ratings": {
+              "offering": "Low",
+              "overhead": "Low",
+              "historical": "High",
+              "cash": "Low"
+            },
+            "cashUsd": 862734,
+            "netCashUsd": 35436688,
+            "cashAsOf": "2025-12-31",
+            "runwayMonths": 1043.5,
+            "splits": [
+              {
+                "ratio": 20,
+                "direction": "reverse",
+                "effective": "2026-02-24"
+              },
+              {
+                "ratio": 16,
+                "direction": "reverse",
+                "effective": "2026-09-25"
+              }
+            ],
+            "deficiencyNotice": null,
+            "page": null,
+            "built": "2026-12-08 00:47 ET"
+          },
+          "marketCap": "$113M",
+          "riskBadges": [
+            "Float 3.77M"
+          ],
+          "sections": [
+            {
+              "title": "Why it ran",
+              "emoji": null,
+              "bullets": [
+                "No direct catalyst — sector/sympathy driven"
+              ],
+              "prose": null
+            }
+          ],
+          "reasons": [
+            "No direct catalyst — sector/sympathy driven"
+          ],
+          "insights": [],
+          "jmtNotes": [],
+          "tldr": [],
+          "prevClose": 10.51,
+          "open": 11.25,
+          "gapPct": 7.04,
+          "time": "regular session",
+          "session": "afternoon",
+          "high": 20.85,
+          "hodTimeExact": "12:47 PM ET",
+          "close": 15.99,
+          "fade": 23,
+          "fadeExact": 23.31,
+          "vwap": 16.4113,
+          "vsVwap": "below",
+          "pmHigh": null,
+          "volRaw": "606K",
+          "volDollar": 9944247,
+          "relVol": 13.1,
+          "avgVolM": 0.0,
+          "ssr": false,
+          "reverseSplit": null,
+          "newsHeadlines": [
+            "Form 6-K"
+          ],
+          "newsItems": [
+            {
+              "title": "Form 6-K",
+              "url": "https://www.sec.gov/Archives/edgar/data/1912884/000121390026126466/ea0314374-6k_republic.htm",
+              "publisher": "SEC EDGAR",
+              "published_utc": "2026-12-03T21:00:00Z",
+              "source_type": "SEC",
+              "form": "6-K",
+              "rel": "before"
+            }
+          ],
+          "newsStatus": "ok",
+          "themes": [
+            {
+              "theme": "China Rig",
+              "confidence": 0.85,
+              "uncertain": false
+            }
+          ],
+          "themeStatus": "ok",
+          "exchange": "XNAS",
+          "tvSymbol": "NASDAQ:RPGL",
+          "newsSummary": null,
+          "bullFactors": [],
+          "bearFactors": [],
+          "setupGrade": null
+        },
+        {
+          "sym": "ZBAO",
+          "hod": 90,
+          "hodExact": 90.82,
+          "news": [],
+          "tag": "NO-NEWS",
+          "name": "Zhibao Technology Inc. Class A Ordinary Shares",
+          "sector": "Financial Services",
+          "country": "CN",
+          "floatM": 8.69,
+          "floatTier": "Low",
+          "floatSrc": "AE",
+          "fp": {
+            "hqCountry": "China",
+            "hqCode": "CN",
+            "incCountry": "Cayman Islands",
+            "incCode": "KY",
+            "shares": 10257461,
+            "sharesAsOf": "2026-10-30",
+            "float": null,
+            "floatReliable": false,
+            "canSellNow": true,
+            "canSellHow": [
+              "shelf",
+              "resale"
+            ],
+            "canSellLine": null,
+            "otherDilution": null,
+            "pendingRegs": 0,
+            "dilutionRisk": "Low",
+            "ratings": {
+              "offering": "Low",
+              "overhead": "Medium",
+              "historical": "Low",
+              "cash": "Low"
+            },
+            "cashUsd": 1991966,
+            "netCashUsd": null,
+            "cashAsOf": "2026-06-30",
+            "runwayMonths": 559.5,
+            "splits": [
+              {
+                "ratio": 50,
+                "direction": "reverse",
+                "effective": "2026-10-12"
+              }
+            ],
+            "deficiencyNotice": null,
+            "page": null,
+            "built": "2026-12-08 00:47 ET"
+          },
+          "marketCap": "$1M",
+          "riskBadges": [
+            "Float 8.69M"
+          ],
+          "sections": [
+            {
+              "title": "Why it ran",
+              "emoji": null,
+              "bullets": [
+                "No direct catalyst — sector/sympathy driven"
+              ],
+              "prose": null
+            }
+          ],
+          "reasons": [
+            "No direct catalyst — sector/sympathy driven"
+          ],
+          "insights": [],
+          "jmtNotes": [],
+          "tldr": [],
+          "prevClose": 0.1275,
+          "open": 0.1232,
+          "gapPct": -3.37,
+          "time": "premarket",
+          "session": "premarket",
+          "high": 0.2433,
+          "hodTimeExact": "06:20 AM ET",
+          "close": 0.135,
+          "fade": 44,
+          "fadeExact": 44.51,
+          "vwap": 0.1753,
+          "vsVwap": "below",
+          "pmHigh": 0.18,
+          "volRaw": "73.7M",
+          "volDollar": 12923332,
+          "relVol": 3.1,
+          "avgVolM": 23.7,
+          "ssr": false,
+          "reverseSplit": null,
+          "newsHeadlines": [],
+          "newsItems": [],
+          "newsStatus": "none",
+          "themes": [
+            {
+              "theme": "China Rig",
+              "confidence": 0.95,
+              "uncertain": false
+            }
+          ],
+          "themeStatus": "ok",
+          "exchange": "XNAS",
+          "tvSymbol": "NASDAQ:ZBAO",
+          "newsSummary": null,
+          "bullFactors": [],
+          "bearFactors": [],
+          "setupGrade": null
+        },
+        {
+          "sym": "JZ",
+          "hod": 86,
+          "hodExact": 86.96,
+          "news": [],
+          "tag": "NO-NEWS",
+          "name": "Jianzhi Education Technology Group Company Limited American Depositary Shares",
+          "sector": "Consumer Defensive",
+          "country": "CN",
+          "floatM": 25875.07,
+          "floatTier": "Mega Thick",
+          "floatSrc": "FP",
+          "fp": {
+            "hqCountry": "China",
+            "hqCode": "CN",
+            "incCountry": "Cayman Islands",
+            "incCode": "KY",
+            "shares": 25880172800,
+            "sharesAsOf": "2026-08-14",
+            "float": 25875072800,
+            "floatReliable": true,
+            "canSellNow": true,
+            "canSellHow": [
+              "shelf"
+            ],
+            "canSellLine": null,
+            "otherDilution": null,
+            "pendingRegs": 0,
+            "dilutionRisk": "Medium",
+            "ratings": {
+              "offering": "Low",
+              "overhead": "Low",
+              "historical": "High",
+              "cash": "High"
+            },
+            "cashUsd": 3289598,
+            "netCashUsd": 5985787,
+            "cashAsOf": "2026-06-30",
+            "runwayMonths": 1,
+            "splits": [],
+            "deficiencyNotice": null,
+            "page": null,
+            "built": "2026-12-08 00:47 ET"
+          },
+          "marketCap": "$34.7B",
+          "riskBadges": [],
+          "sections": [
+            {
+              "title": "Why it ran",
+              "emoji": null,
+              "bullets": [
+                "No direct catalyst — sector/sympathy driven"
+              ],
+              "prose": null
+            }
+          ],
+          "reasons": [
+            "No direct catalyst — sector/sympathy driven"
+          ],
+          "insights": [],
+          "jmtNotes": [],
+          "tldr": [],
+          "prevClose": 0.8023,
+          "open": 0.848,
+          "gapPct": 5.7,
+          "time": "regular session",
+          "session": "afternoon",
+          "high": 1.5,
+          "hodTimeExact": "03:41 PM ET",
+          "close": 1.34,
+          "fade": 10,
+          "fadeExact": 10.67,
+          "vwap": 1.156,
+          "vsVwap": "above",
+          "pmHigh": 0.8264,
+          "volRaw": "11.6M",
+          "volDollar": 13449600,
+          "relVol": 9.3,
+          "avgVolM": 1.2,
+          "ssr": false,
+          "reverseSplit": null,
+          "newsHeadlines": [],
+          "newsItems": [],
+          "newsStatus": "none",
+          "themes": [
+            {
+              "theme": "China Rig",
+              "confidence": 0.85,
+              "uncertain": false
+            }
+          ],
+          "themeStatus": "ok",
+          "exchange": "XNAS",
+          "tvSymbol": "NASDAQ:JZ",
+          "newsSummary": null,
+          "bullFactors": [],
+          "bearFactors": [],
+          "setupGrade": null
+        },
+        {
+          "sym": "RAYA",
+          "hod": 83,
+          "hodExact": 83.89,
+          "news": [
+            "Form 6-K"
+          ],
+          "tag": "SYMPATHY",
+          "name": "Erayak Power Solution Group Inc. Class A Ordinary Shares",
+          "sector": "Industrials",
+          "country": "CN",
+          "floatM": 2.12,
+          "floatTier": "Micro",
+          "floatSrc": "AE",
+          "fp": {
+            "hqCountry": "China",
+            "hqCode": "CN",
+            "incCountry": "Cayman Islands",
+            "incCode": "KY",
+            "shares": 17170449,
+            "sharesAsOf": "2026-11-30",
+            "float": null,
+            "floatReliable": false,
+            "canSellNow": true,
+            "canSellHow": [
+              "atm",
+              "resale"
+            ],
+            "canSellLine": null,
+            "otherDilution": "A private placement needs no registration",
+            "pendingRegs": 0,
+            "dilutionRisk": "Medium",
+            "ratings": {
+              "offering": "Low",
+              "overhead": "High",
+              "historical": "High",
+              "cash": "Medium"
+            },
+            "cashUsd": 8392104,
+            "netCashUsd": -12312828,
+            "cashAsOf": "2026-06-30",
+            "runwayMonths": 8.1,
+            "splits": [
+              {
+                "ratio": 10,
+                "direction": "reverse",
+                "effective": "2026-04-20"
+              },
+              {
+                "ratio": 220,
+                "direction": "reverse",
+                "effective": "2025-09-30"
+              }
+            ],
+            "deficiencyNotice": null,
+            "page": null,
+            "built": "2026-12-08 00:47 ET"
+          },
+          "marketCap": "$17M",
+          "riskBadges": [
+            "Float 2.12M"
+          ],
+          "sections": [
+            {
+              "title": "Why it ran",
+              "emoji": null,
+              "bullets": [
+                "No direct catalyst — sector/sympathy driven"
+              ],
+              "prose": null
+            }
+          ],
+          "reasons": [
+            "No direct catalyst — sector/sympathy driven"
+          ],
+          "insights": [],
+          "jmtNotes": [],
+          "tldr": [],
+          "prevClose": 0.571,
+          "open": 0.5001,
+          "gapPct": -12.42,
+          "time": "regular session",
+          "session": "after-hours",
+          "high": 1.05,
+          "hodTimeExact": "04:37 PM ET",
+          "close": 1.005,
+          "fade": 4,
+          "fadeExact": 4.29,
+          "vwap": 0.8212,
+          "vsVwap": "above",
+          "pmHigh": 0.64,
+          "volRaw": "12.6M",
+          "volDollar": 10385882,
+          "relVol": 1.1,
+          "avgVolM": 11.6,
+          "ssr": false,
+          "reverseSplit": null,
+          "newsHeadlines": [
+            "Form 6-K"
+          ],
+          "newsItems": [
+            {
+              "title": "Form 6-K",
+              "url": "https://www.sec.gov/Archives/edgar/data/1825875/000118518526005711/erayak6k120126.htm",
+              "publisher": "SEC EDGAR",
+              "published_utc": "2026-12-01T21:00:00Z",
+              "source_type": "SEC",
+              "form": "6-K",
+              "rel": "before"
+            }
+          ],
+          "newsStatus": "ok",
+          "themes": [],
+          "themeStatus": "none",
+          "exchange": "XNAS",
+          "tvSymbol": "NASDAQ:RAYA",
+          "newsSummary": null,
+          "bullFactors": [],
+          "bearFactors": [],
+          "setupGrade": null
+        },
+        {
+          "sym": "LANV",
+          "hod": 78,
+          "hodExact": 78.28,
+          "news": [],
+          "tag": "NO-NEWS",
+          "name": "Lanvin Group Holdings Limited",
+          "sector": "Unknown",
+          "country": "CN",
+          "floatM": 125.06,
+          "floatTier": "Mega Thick",
+          "floatSrc": "FP",
+          "fp": {
+            "hqCountry": "China",
+            "hqCode": "CN",
+            "incCountry": "Cayman Islands",
+            "incCode": "KY",
+            "shares": 125595914,
+            "sharesAsOf": "2025-12-31",
+            "float": 125059575,
+            "floatReliable": true,
+            "canSellNow": true,
+            "canSellHow": [
+              "shelf",
+              "resale"
+            ],
+            "canSellLine": null,
+            "otherDilution": null,
+            "pendingRegs": 0,
+            "dilutionRisk": "Medium",
+            "ratings": {
+              "offering": "Medium",
+              "overhead": "Low",
+              "historical": "Low",
+              "cash": "High"
+            },
+            "cashUsd": 30116621,
+            "netCashUsd": -17404392,
+            "cashAsOf": "2026-06-30",
+            "runwayMonths": -2.1,
+            "splits": [],
+            "deficiencyNotice": null,
+            "page": null,
+            "built": "2026-12-08 00:47 ET"
+          },
+          "marketCap": "$100M",
+          "riskBadges": [],
+          "sections": [
+            {
+              "title": "Why it ran",
+              "emoji": null,
+              "bullets": [
+                "No direct catalyst — sector/sympathy driven"
+              ],
+              "prose": null
+            }
+          ],
+          "reasons": [
+            "No direct catalyst — sector/sympathy driven"
+          ],
+          "insights": [],
+          "jmtNotes": [],
+          "tldr": [],
+          "prevClose": 0.6058,
+          "open": 0.6995,
+          "gapPct": 15.47,
+          "time": "regular session",
+          "session": "morning",
+          "high": 1.08,
+          "hodTimeExact": "11:40 AM ET",
+          "close": 0.7995,
+          "fade": 25,
+          "fadeExact": 25.97,
+          "vwap": 0.8683,
+          "vsVwap": "below",
+          "pmHigh": null,
+          "volRaw": "4.9M",
+          "volDollar": 4230750,
+          "relVol": 19.5,
+          "avgVolM": 0.2,
+          "ssr": false,
+          "reverseSplit": null,
+          "newsHeadlines": [],
+          "newsItems": [],
+          "newsStatus": "none",
+          "themes": [
+            {
+              "theme": "China Rig",
+              "confidence": 0.85,
+              "uncertain": false
+            }
+          ],
+          "themeStatus": "ok",
+          "exchange": "XNYS",
+          "tvSymbol": "NYSE:LANV",
+          "newsSummary": null,
+          "bullFactors": [],
+          "bearFactors": [],
+          "setupGrade": null
+        },
+        {
+          "sym": "DAIC",
+          "hod": 69,
+          "hodExact": 69.58,
+          "news": [
+            "Proxy"
+          ],
+          "tag": "COMPLIANCE",
+          "name": "CID HoldCo, Inc. Common Stock",
+          "sector": "Technology",
+          "country": "US",
+          "floatM": 3.24,
+          "floatTier": "Micro",
+          "floatSrc": "FP",
+          "fp": {
+            "hqCountry": "United States",
+            "hqCode": "US",
+            "incCountry": "United States",
+            "incCode": "US",
+            "shares": 5386816,
+            "sharesAsOf": "2026-11-20",
+            "float": 3239162,
+            "floatReliable": true,
+            "canSellNow": true,
+            "canSellHow": [
+              "resale"
+            ],
+            "canSellLine": "White Lion ELOC ($10.00M left). Up to about $10.95M over the next 12 months.",
+            "otherDilution": "11.70M shares from convertibles can convert now A private placement needs no registration",
+            "pendingRegs": 0,
+            "dilutionRisk": "Medium",
+            "ratings": {
+              "offering": "Low",
+              "overhead": "High",
+              "historical": "High",
+              "cash": "High"
+            },
+            "cashUsd": 75014,
+            "netCashUsd": -1597155,
+            "cashAsOf": "2026-09-30",
+            "runwayMonths": -2,
+            "splits": [
+              {
+                "ratio": 25,
+                "direction": "reverse",
+                "effective": "2026-06-01"
+              }
+            ],
+            "deficiencyNotice": "2026-02-11",
+            "page": null,
+            "built": "2026-12-08 00:47 ET"
+          },
+          "marketCap": "$3M",
+          "riskBadges": [
+            "Float 3.24M"
+          ],
+          "sections": [
+            {
+              "title": "Why it ran",
+              "emoji": null,
+              "bullets": [
+                "No filings or news catalyst — social-driven",
+                "Float 3.24M + RelVol 18.7x"
+              ],
+              "prose": null
+            }
+          ],
+          "reasons": [
+            "No filings or news catalyst — social-driven",
+            "Float 3.24M + RelVol 18.7x"
+          ],
+          "insights": [],
+          "jmtNotes": [],
+          "tldr": [],
+          "prevClose": 0.4717,
+          "open": 0.538,
+          "gapPct": 14.06,
+          "time": "regular session",
+          "session": "after-hours",
+          "high": 0.7999,
+          "hodTimeExact": "10:45 PM ET",
+          "close": 0.5372,
+          "fade": 32,
+          "fadeExact": 32.84,
+          "vwap": 0.64,
+          "vsVwap": "below",
+          "pmHigh": null,
+          "volRaw": "29.1M",
+          "volDollar": 18594878,
+          "relVol": 18.7,
+          "avgVolM": 1.6,
+          "ssr": false,
+          "reverseSplit": null,
+          "newsHeadlines": [
+            "Proxy"
+          ],
+          "newsItems": [
+            {
+              "title": "Proxy",
+              "url": "https://www.sec.gov/Archives/edgar/data/2033770/000121390026126470/ea0313247-02.htm",
+              "publisher": "SEC EDGAR",
+              "published_utc": "2026-12-03T21:00:00Z",
+              "source_type": "SEC",
+              "form": "DEF 14A",
+              "rel": "before"
+            }
+          ],
+          "newsStatus": "ok",
+          "themes": [],
+          "themeStatus": "none",
+          "exchange": "XNAS",
+          "tvSymbol": "NASDAQ:DAIC",
+          "newsSummary": null,
+          "bullFactors": [],
+          "bearFactors": [],
+          "setupGrade": null
+        }
+      ],
+      "hod": 441,
+      "fade": 26,
+      "hodTime": "regular session",
+      "theme": "Hot Tape",
+      "note": "FAMI led +441.34% (31% fade). 3/10 held <20% fade. news: MYND — \"Form 6-K\".",
+      "aiSummary": null
+    },
     {
       "date": "2026-12-07",
       "runners": [
