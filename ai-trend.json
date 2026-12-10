@@ -11,6 +11,18 @@
    ],
    "source": "FirstPrint",
    "asOf": "2026-11-23"
+  },
+  "2026-12-09": {
+   "supply": "XHG can sell up to about $300M on its F-3 shelf and FAMI about $86M on its shelf. CODX has no shelf room now and FFAI is barred from issuing until Oct 2027; XHG and CODX are estimated out of cash, FFAI has about 3 months.",
+   "watch": "FFAI faced Nasdaq suspension Dec 9 unless a hearing was requested, with 2 registrations pending. CODX did a 1-for-25 reverse split Nov 24 and regains shelf room Dec 19; XHG has the least overhead supply: no warrants or convertibles.",
+   "tickers": [
+    "XHG",
+    "FAMI",
+    "CODX",
+    "FFAI"
+   ],
+   "source": "FirstPrint",
+   "asOf": "2026-12-09"
   }
  }
 }

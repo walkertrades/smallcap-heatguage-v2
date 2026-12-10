@@ -1,7 +1,7 @@
 {
   "schema": "heat-gauge.v1",
-  "exportedAt": "2026-12-08T21:23:42.615574Z",
-  "count": 10428,
+  "exportedAt": "2026-12-10T12:23:10.349783Z",
+  "count": 10438,
   "thresholds": {
     "hodHot": 150,
     "hodNeutralLo": 100,
@@ -9,6 +9,1535 @@
     "fadeCold": 40
   },
   "entries": [
+    {
+      "date": "2026-12-09",
+      "runners": [
+        {
+          "sym": "FAMI",
+          "hod": 493,
+          "hodExact": 493.51,
+          "news": [
+            "FARMMI Subsidiary Signs Construction Materials Delivery Cooperation Agreement, Expanding Its Logistics Services into the Construction Materials Sector"
+          ],
+          "tag": "CONTRACT",
+          "name": "Farmmi, Inc. Class A Ordinary Shares",
+          "sector": "Consumer Defensive",
+          "country": "CN",
+          "floatM": 42.42,
+          "floatTier": "Thick",
+          "floatSrc": "FP",
+          "fp": {
+            "hqCountry": "China",
+            "hqCode": "CN",
+            "incCountry": "Cayman Islands",
+            "incCode": "KY",
+            "shares": 42422303,
+            "sharesAsOf": "2026-08-17",
+            "float": 42418430,
+            "floatReliable": true,
+            "canSellNow": true,
+            "canSellHow": [
+              "shelf",
+              "resale"
+            ],
+            "canSellLine": "F-3 shelf (primary) ($85.97M left). Up to about $85.97M over the next 12 months.",
+            "otherDilution": "5.00M warrant shares can be exercised now (pre-funded) 1.05M shares from convertibles can convert now",
+            "pendingRegs": 0,
+            "dilutionRisk": "Medium",
+            "ratings": {
+              "offering": "High",
+              "overhead": "Low",
+              "historical": "High",
+              "cash": "Low"
+            },
+            "cashUsd": 249252,
+            "netCashUsd": null,
+            "cashAsOf": "2026-03-31",
+            "runwayMonths": 33.9,
+            "splits": [
+              {
+                "ratio": 12,
+                "direction": "reverse",
+                "effective": "2025-03-17"
+              },
+              {
+                "ratio": 8,
+                "direction": "reverse",
+                "effective": "2023-09-21"
+              }
+            ],
+            "deficiencyNotice": null,
+            "page": null,
+            "built": "2026-12-09 22:39 ET"
+          },
+          "marketCap": "$95M",
+          "riskBadges": [],
+          "sections": [
+            {
+              "title": "Why it ran",
+              "emoji": null,
+              "bullets": [
+                "No direct catalyst — sector/sympathy driven"
+              ],
+              "prose": null
+            }
+          ],
+          "reasons": [
+            "No direct catalyst — sector/sympathy driven"
+          ],
+          "insights": [],
+          "jmtNotes": [],
+          "tldr": [],
+          "prevClose": 0.3791,
+          "open": 0.3775,
+          "gapPct": -0.42,
+          "time": "premarket",
+          "session": "premarket",
+          "high": 2.25,
+          "hodTimeExact": "05:50 AM ET",
+          "close": 2.25,
+          "fade": 0,
+          "fadeExact": 0.0,
+          "vwap": 0.7599,
+          "vsVwap": "above",
+          "pmHigh": 0.4,
+          "volRaw": "301.0M",
+          "volDollar": 228698877,
+          "relVol": 6.0,
+          "avgVolM": 50.1,
+          "ssr": false,
+          "reverseSplit": null,
+          "newsHeadlines": [
+            "FARMMI Subsidiary Signs Construction Materials Delivery Cooperation Agreement, Expanding Its Logistics Services into the Construction Materials Sector"
+          ],
+          "newsItems": [
+            {
+              "title": "FARMMI Subsidiary Signs Construction Materials Delivery Cooperation Agreement, Expanding Its Logistics Services into the Construction Materials Sector",
+              "url": "https://www.stocktitan.net/news/FAMI/farmmi-subsidiary-signs-construction-materials-delivery-cooperation-8ec6xcyck4yv.html",
+              "publisher": "StockTitan",
+              "published_utc": "2026-12-09T09:00:00Z",
+              "source_type": "PR",
+              "rel": "before"
+            }
+          ],
+          "newsStatus": "ok",
+          "themes": [
+            {
+              "theme": "Logistics",
+              "confidence": 0.85,
+              "uncertain": false
+            },
+            {
+              "theme": "China Rig",
+              "confidence": 0.72,
+              "uncertain": false
+            }
+          ],
+          "themeStatus": "ok",
+          "exchange": "XNAS",
+          "tvSymbol": "NASDAQ:FAMI",
+          "newsSummary": null,
+          "bullFactors": [],
+          "bearFactors": [],
+          "setupGrade": null
+        },
+        {
+          "sym": "XHG",
+          "hod": 229,
+          "hodExact": 229.91,
+          "news": [
+            "XChange TEC.INC Announces Proposed US$30 Million Strategic Investment to Launch the Longevity Technology Platform"
+          ],
+          "tag": "SYMPATHY",
+          "name": "XChange TEC.INC American Depositary Shares",
+          "sector": "Financial Services",
+          "country": "CN",
+          "floatM": 123715.03,
+          "floatTier": "Mega Thick",
+          "floatSrc": "FP",
+          "fp": {
+            "hqCountry": "China",
+            "hqCode": "CN",
+            "incCountry": null,
+            "incCode": null,
+            "shares": 123715025075,
+            "sharesAsOf": "2026-04-16",
+            "float": 123715025075,
+            "floatReliable": true,
+            "canSellNow": true,
+            "canSellHow": [
+              "shelf"
+            ],
+            "canSellLine": "VG Master Fund SPC committed equity facility ($100.00M left); F-3 universal shelf ($300.00M left). Up to about $300.00M over the next 12 months.",
+            "otherDilution": null,
+            "pendingRegs": 0,
+            "dilutionRisk": "High",
+            "ratings": {
+              "offering": "High",
+              "overhead": "Low",
+              "historical": "High",
+              "cash": "High"
+            },
+            "cashUsd": 1704000,
+            "netCashUsd": -98830644,
+            "cashAsOf": "2026-03-31",
+            "runwayMonths": -0.1,
+            "splits": [],
+            "deficiencyNotice": null,
+            "page": null,
+            "built": "2026-12-09 22:39 ET"
+          },
+          "marketCap": "$979.8B",
+          "riskBadges": [],
+          "sections": [
+            {
+              "title": "Why it ran",
+              "emoji": null,
+              "bullets": [
+                "No direct catalyst — sector/sympathy driven"
+              ],
+              "prose": null
+            }
+          ],
+          "reasons": [
+            "No direct catalyst — sector/sympathy driven"
+          ],
+          "insights": [],
+          "jmtNotes": [],
+          "tldr": [],
+          "prevClose": 3.21,
+          "open": 4.05,
+          "gapPct": 26.17,
+          "time": "regular session",
+          "session": "after-hours",
+          "high": 10.59,
+          "hodTimeExact": "04:35 PM ET",
+          "close": 7.92,
+          "fade": 25,
+          "fadeExact": 25.21,
+          "vwap": 6.8541,
+          "vsVwap": "above",
+          "pmHigh": 5.47,
+          "volRaw": "43.5M",
+          "volDollar": 298263516,
+          "relVol": 19.9,
+          "avgVolM": 2.2,
+          "ssr": false,
+          "reverseSplit": null,
+          "newsHeadlines": [
+            "XChange TEC.INC Announces Proposed US$30 Million Strategic Investment to Launch the Longevity Technology Platform"
+          ],
+          "newsItems": [
+            {
+              "title": "XChange TEC.INC Announces Proposed US$30 Million Strategic Investment to Launch the Longevity Technology Platform",
+              "url": "https://www.stocktitan.net/news/XHG/x-change-tec-inc-announces-proposed-us-30-million-strategic-ocbi60qtbbk9.html",
+              "publisher": "StockTitan",
+              "published_utc": "2026-12-09T13:00:00Z",
+              "source_type": "PR",
+              "rel": "after"
+            }
+          ],
+          "newsStatus": "ok",
+          "themes": [
+            {
+              "theme": "China Rig",
+              "confidence": 0.85,
+              "uncertain": false
+            },
+            {
+              "theme": "Fintech/Payments",
+              "confidence": 0.6,
+              "uncertain": false
+            }
+          ],
+          "themeStatus": "ok",
+          "exchange": "XNAS",
+          "tvSymbol": "NASDAQ:XHG",
+          "newsSummary": null,
+          "bullFactors": [],
+          "bearFactors": [],
+          "setupGrade": null
+        },
+        {
+          "sym": "HUBC",
+          "hod": 166,
+          "hodExact": 166.74,
+          "news": [
+            "Form 6-K",
+            "HUB Cyber Security Announces Non-Binding Letter of Intent for Proposed $350 Million Business Combination with Brazilian Transition Metals, Owner of the Falcon Rare Earth Elements and Titanium Project in Brazil",
+            "HUB Cyber Security Advances Corporate Transformation Strategy; Anticipates Near-Term Announcements Regarding Strategic Transactions",
+            "HUB Cyber Security Announces It Will No Longer Pursue Transaction With Evofem; Retains Evofem Notes as It Evaluates Paths to Return Value to Shareholders"
+          ],
+          "tag": "MERGER",
+          "name": "Hub Cyber Security Ltd. Ordinary Shares",
+          "sector": "Technology",
+          "country": "IL",
+          "floatM": 0.96,
+          "floatTier": "Nano",
+          "floatSrc": "FP",
+          "fp": {
+            "hqCountry": "Israel",
+            "hqCode": "IL",
+            "incCountry": "Israel",
+            "incCode": "IL",
+            "shares": 964994,
+            "sharesAsOf": "2026-11-16",
+            "float": 964994,
+            "floatReliable": true,
+            "canSellNow": false,
+            "canSellHow": [],
+            "canSellLine": "Not today. Next: Equity line's resale F-1 333-289996 filed 2025-09-02, not effective yet.",
+            "otherDilution": "80.5K resellable from Dec 26, 2026 (Rule 144)",
+            "pendingRegs": 0,
+            "dilutionRisk": "Medium",
+            "ratings": {
+              "offering": "Low",
+              "overhead": "Low",
+              "historical": "High",
+              "cash": "High"
+            },
+            "cashUsd": 1763000,
+            "netCashUsd": -129159013,
+            "cashAsOf": "2025-12-31",
+            "runwayMonths": -9,
+            "splits": [
+              {
+                "ratio": 20,
+                "direction": "reverse",
+                "effective": "2026-11-13"
+              },
+              {
+                "ratio": 25,
+                "direction": "reverse",
+                "effective": "2026-09-14"
+              },
+              {
+                "ratio": 20,
+                "direction": "reverse",
+                "effective": "2026-06-08"
+              },
+              {
+                "ratio": 50,
+                "direction": "reverse",
+                "effective": "2026-04-20"
+              },
+              {
+                "ratio": 15,
+                "direction": "reverse",
+                "effective": "2026-01-16"
+              },
+              {
+                "ratio": 10,
+                "direction": "reverse",
+                "effective": "2025-03-31"
+              }
+            ],
+            "deficiencyNotice": null,
+            "page": null,
+            "built": "2026-12-09 22:39 ET"
+          },
+          "marketCap": "$1M",
+          "riskBadges": [
+            "Float 0.96M"
+          ],
+          "sections": [
+            {
+              "title": "Why it ran",
+              "emoji": null,
+              "bullets": [
+                "No filings or news catalyst — social-driven",
+                "Float 0.96M + RelVol 15.2x"
+              ],
+              "prose": null
+            }
+          ],
+          "reasons": [
+            "No filings or news catalyst — social-driven",
+            "Float 0.96M + RelVol 15.2x"
+          ],
+          "insights": [],
+          "jmtNotes": [],
+          "tldr": [],
+          "prevClose": 0.5511,
+          "open": 0.8256,
+          "gapPct": 49.81,
+          "time": "regular session",
+          "session": "morning",
+          "high": 1.47,
+          "hodTimeExact": "10:17 AM ET",
+          "close": 0.6725,
+          "fade": 54,
+          "fadeExact": 54.25,
+          "vwap": 0.986,
+          "vsVwap": "below",
+          "pmHigh": 0.6073,
+          "volRaw": "64.6M",
+          "volDollar": 63725635,
+          "relVol": 15.2,
+          "avgVolM": 4.3,
+          "ssr": false,
+          "reverseSplit": "20:1",
+          "newsHeadlines": [
+            "Form 6-K",
+            "HUB Cyber Security Announces Non-Binding Letter of Intent for Proposed $350 Million Business Combination with Brazilian Transition Metals, Owner of the Falcon Rare Earth Elements and Titanium Project in Brazil",
+            "HUB Cyber Security Advances Corporate Transformation Strategy; Anticipates Near-Term Announcements Regarding Strategic Transactions",
+            "HUB Cyber Security Announces It Will No Longer Pursue Transaction With Evofem; Retains Evofem Notes as It Evaluates Paths to Return Value to Shareholders"
+          ],
+          "newsItems": [
+            {
+              "title": "Form 6-K",
+              "url": "https://www.sec.gov/Archives/edgar/data/1905660/000121390026128019/ea0314957-6k_hubcyber.htm",
+              "publisher": "SEC EDGAR",
+              "published_utc": "2026-12-09T21:00:00Z",
+              "source_type": "SEC",
+              "form": "6-K",
+              "rel": "after"
+            },
+            {
+              "title": "HUB Cyber Security Announces Non-Binding Letter of Intent for Proposed $350 Million Business Combination with Brazilian Transition Metals, Owner of the Falcon Rare Earth Elements and Titanium Project in Brazil",
+              "url": "https://www.stocktitan.net/news/HUBC/hub-cyber-security-announces-non-binding-letter-of-intent-for-naevzvlyjsfg.html",
+              "publisher": "StockTitan",
+              "published_utc": "2026-12-09T14:15:00Z",
+              "source_type": "PR",
+              "rel": "before"
+            },
+            {
+              "title": "HUB Cyber Security Advances Corporate Transformation Strategy; Anticipates Near-Term Announcements Regarding Strategic Transactions",
+              "url": "https://www.stocktitan.net/news/HUBC/hub-cyber-security-advances-corporate-transformation-strategy-joutvmvx6zp0.html",
+              "publisher": "StockTitan",
+              "published_utc": "2026-12-08T19:23:00Z",
+              "source_type": "PR",
+              "rel": "before"
+            },
+            {
+              "title": "HUB Cyber Security Announces It Will No Longer Pursue Transaction With Evofem; Retains Evofem Notes as It Evaluates Paths to Return Value to Shareholders",
+              "url": "https://www.stocktitan.net/news/HUBC/hub-cyber-security-announces-it-will-no-longer-pursue-transaction-eeexivi7gbw9.html",
+              "publisher": "StockTitan",
+              "published_utc": "2026-12-07T21:15:00Z",
+              "source_type": "PR",
+              "rel": "before"
+            }
+          ],
+          "newsStatus": "ok",
+          "themes": [
+            {
+              "theme": "Rare Earth",
+              "confidence": 0.9,
+              "uncertain": false
+            },
+            {
+              "theme": "Reverse Merger/SPAC",
+              "confidence": 0.8,
+              "uncertain": false
+            }
+          ],
+          "themeStatus": "ok",
+          "exchange": "XNAS",
+          "tvSymbol": "NASDAQ:HUBC",
+          "newsSummary": null,
+          "bullFactors": [],
+          "bearFactors": [],
+          "setupGrade": null
+        },
+        {
+          "sym": "CODX",
+          "hod": 148,
+          "hodExact": 148.69,
+          "news": [
+            "Co-Diagnostics' Joint Venture CoSara Diagnostics Receives CDSCO Clearance in India for Point-of-Care PCR Tuberculosis Test, Launching a New Chapter in Global Molecular Diagnostics",
+            "424B3 offering",
+            "Co-Diagnostics' Joint Venture CoSara Diagnostics Receives CDSCO Clearance to Manufacture and Sell SARAGENE® Nucleic Acid Extraction Kit in India"
+          ],
+          "tag": "OFFERING",
+          "name": "Co-Diagnostics, Inc. Common Stock",
+          "sector": "Healthcare",
+          "country": "US",
+          "floatM": 0.52,
+          "floatTier": "Nano",
+          "floatSrc": "FP",
+          "fp": {
+            "hqCountry": "United States",
+            "hqCode": "US",
+            "incCountry": "United States",
+            "incCode": "US",
+            "shares": 521779,
+            "sharesAsOf": "2026-11-24",
+            "float": 516048,
+            "floatReliable": true,
+            "canSellNow": false,
+            "canSellHow": [
+              "resale"
+            ],
+            "canSellLine": "Room opens again Dec 19, when the Dec 19, 2025 sale leaves the 12-month window.",
+            "otherDilution": "104.0K shares from convertibles can convert now",
+            "pendingRegs": 0,
+            "dilutionRisk": "High",
+            "ratings": {
+              "offering": "Low",
+              "overhead": "High",
+              "historical": "High",
+              "cash": "High"
+            },
+            "cashUsd": 714803,
+            "netCashUsd": -4259139,
+            "cashAsOf": "2026-09-30",
+            "runwayMonths": -0.6,
+            "splits": [
+              {
+                "ratio": 25,
+                "direction": "reverse",
+                "effective": "2026-11-24"
+              },
+              {
+                "ratio": 30,
+                "direction": "reverse",
+                "effective": "2026-01-02"
+              }
+            ],
+            "deficiencyNotice": "2026-01-13",
+            "page": null,
+            "built": "2026-12-09 22:39 ET"
+          },
+          "marketCap": "$1M",
+          "riskBadges": [
+            "Float 0.52M"
+          ],
+          "sections": [
+            {
+              "title": "Why it ran",
+              "emoji": null,
+              "bullets": [
+                "Material news catalyst from credible publisher",
+                "Clean capital structure — no active ATM/shelf/ITM warrants"
+              ],
+              "prose": null
+            }
+          ],
+          "reasons": [
+            "Material news catalyst from credible publisher",
+            "Clean capital structure — no active ATM/shelf/ITM warrants"
+          ],
+          "insights": [],
+          "jmtNotes": [],
+          "tldr": [],
+          "prevClose": 1.15,
+          "open": 2.68,
+          "gapPct": 133.04,
+          "time": "regular session",
+          "session": "morning",
+          "high": 2.8599,
+          "hodTimeExact": "10:14 AM ET",
+          "close": 1.36,
+          "fade": 52,
+          "fadeExact": 52.45,
+          "vwap": 1.9539,
+          "vsVwap": "below",
+          "pmHigh": 1.16,
+          "volRaw": "69.9M",
+          "volDollar": 136630254,
+          "relVol": 18.4,
+          "avgVolM": 3.8,
+          "ssr": false,
+          "reverseSplit": "25:1",
+          "newsHeadlines": [
+            "Co-Diagnostics' Joint Venture CoSara Diagnostics Receives CDSCO Clearance in India for Point-of-Care PCR Tuberculosis Test, Launching a New Chapter in Global Molecular Diagnostics",
+            "424B3 offering",
+            "Co-Diagnostics' Joint Venture CoSara Diagnostics Receives CDSCO Clearance to Manufacture and Sell SARAGENE® Nucleic Acid Extraction Kit in India"
+          ],
+          "newsItems": [
+            {
+              "title": "Co-Diagnostics' Joint Venture CoSara Diagnostics Receives CDSCO Clearance in India for Point-of-Care PCR Tuberculosis Test, Launching a New Chapter in Global Molecular Diagnostics",
+              "url": "https://www.stocktitan.net/news/CODX/co-diagnostics-joint-venture-co-sara-diagnostics-receives-cdsco-btf8tlw825um.html",
+              "publisher": "StockTitan",
+              "published_utc": "2026-12-09T14:15:00Z",
+              "source_type": "PR",
+              "rel": "before"
+            },
+            {
+              "title": "424B3 offering",
+              "url": "https://www.sec.gov/Archives/edgar/data/1692415/000149315226055164/form424b3.htm",
+              "publisher": "SEC EDGAR",
+              "published_utc": "2026-12-03T21:00:00Z",
+              "source_type": "SEC",
+              "form": "424B3",
+              "rel": "before"
+            },
+            {
+              "title": "Co-Diagnostics' Joint Venture CoSara Diagnostics Receives CDSCO Clearance to Manufacture and Sell SARAGENE® Nucleic Acid Extraction Kit in India",
+              "url": "https://www.stocktitan.net/news/CODX/co-diagnostics-joint-venture-co-sara-diagnostics-receives-cdsco-dp5t78c5keed.html",
+              "publisher": "StockTitan",
+              "published_utc": "2026-12-03T14:00:00Z",
+              "source_type": "PR",
+              "rel": "before"
+            }
+          ],
+          "newsStatus": "ok",
+          "themes": [
+            {
+              "theme": "Medical Device",
+              "confidence": 0.85,
+              "uncertain": false
+            },
+            {
+              "theme": "Biotech-Clinical",
+              "confidence": 0.6,
+              "uncertain": false
+            }
+          ],
+          "themeStatus": "ok",
+          "exchange": "XNAS",
+          "tvSymbol": "NASDAQ:CODX",
+          "newsSummary": null,
+          "bullFactors": [],
+          "bearFactors": [],
+          "setupGrade": null
+        },
+        {
+          "sym": "FFAI",
+          "hod": 139,
+          "hodExact": 139.56,
+          "news": [
+            "Form 8-K",
+            "Faraday Future Requests Nasdaq Hearing and Outlines Plan to Regain Listing Compliance",
+            "Faraday Future Announces FFR sold 429 Robots in November, Setting Another Monthly Record, and Delivers First FF Master Mini and FX Aegis Classic Edu Robots and Educational Materials to a Top California School District",
+            "Faraday Future Receives Nasdaq Delisting Determination; Intends to Request Hearing as It Stays Focused on Advancing Its Three Strategic Pillars"
+          ],
+          "tag": "COMPLIANCE",
+          "name": "Faraday Future Intelligent Electric Inc. Common Stock",
+          "sector": "Consumer Cyclical",
+          "country": "US",
+          "floatM": 13.05,
+          "floatTier": "Mid",
+          "floatSrc": "FP",
+          "fp": {
+            "hqCountry": "United States",
+            "hqCode": "US",
+            "incCountry": "United States",
+            "incCode": "US",
+            "shares": 13091511,
+            "sharesAsOf": "2026-11-06",
+            "float": 13054628,
+            "floatReliable": true,
+            "canSellNow": false,
+            "canSellHow": [],
+            "canSellLine": "Not today. Nothing registered is effective or pending.",
+            "otherDilution": "589.8K shares from convertibles can convert now",
+            "pendingRegs": 2,
+            "dilutionRisk": "Medium",
+            "ratings": {
+              "offering": "Low",
+              "overhead": "Low",
+              "historical": "High",
+              "cash": "High"
+            },
+            "cashUsd": 45069000,
+            "netCashUsd": -25427992,
+            "cashAsOf": "2026-09-30",
+            "runwayMonths": 3,
+            "splits": [
+              {
+                "ratio": 150,
+                "direction": "reverse",
+                "effective": "2026-07-24"
+              },
+              {
+                "ratio": 40,
+                "direction": "reverse",
+                "effective": "2024-08-19"
+              },
+              {
+                "ratio": 3,
+                "direction": "reverse",
+                "effective": "2024-03-01"
+              },
+              {
+                "ratio": 80,
+                "direction": "reverse",
+                "effective": "2023-08-28"
+              }
+            ],
+            "deficiencyNotice": "2026-03-20",
+            "page": null,
+            "built": "2026-12-09 22:39 ET"
+          },
+          "marketCap": "$2M",
+          "riskBadges": [],
+          "sections": [
+            {
+              "title": "Why it ran",
+              "emoji": null,
+              "bullets": [
+                "No direct catalyst — sector/sympathy driven"
+              ],
+              "prose": null
+            }
+          ],
+          "reasons": [
+            "No direct catalyst — sector/sympathy driven"
+          ],
+          "insights": [],
+          "jmtNotes": [],
+          "tldr": [],
+          "prevClose": 0.0915,
+          "open": 0.102,
+          "gapPct": 11.48,
+          "time": "regular session",
+          "session": "afternoon",
+          "high": 0.2192,
+          "hodTimeExact": "12:14 PM ET",
+          "close": 0.1452,
+          "fade": 33,
+          "fadeExact": 33.76,
+          "vwap": 0.1608,
+          "vsVwap": "below",
+          "pmHigh": 0.137,
+          "volRaw": "728.4M",
+          "volDollar": 117126916,
+          "relVol": 13.8,
+          "avgVolM": 52.7,
+          "ssr": false,
+          "reverseSplit": null,
+          "newsHeadlines": [
+            "Form 8-K",
+            "Faraday Future Requests Nasdaq Hearing and Outlines Plan to Regain Listing Compliance",
+            "Faraday Future Announces FFR sold 429 Robots in November, Setting Another Monthly Record, and Delivers First FF Master Mini and FX Aegis Classic Edu Robots and Educational Materials to a Top California School District",
+            "Faraday Future Receives Nasdaq Delisting Determination; Intends to Request Hearing as It Stays Focused on Advancing Its Three Strategic Pillars"
+          ],
+          "newsItems": [
+            {
+              "title": "Form 8-K",
+              "url": "https://www.sec.gov/Archives/edgar/data/1805521/000121390026127869/ea0314937-8k_faraday.htm",
+              "publisher": "SEC EDGAR",
+              "published_utc": "2026-12-09T21:00:00Z",
+              "source_type": "SEC",
+              "form": "8-K",
+              "rel": "after"
+            },
+            {
+              "title": "Faraday Future Requests Nasdaq Hearing and Outlines Plan to Regain Listing Compliance",
+              "url": "https://www.stocktitan.net/news/FFAI/faraday-future-requests-nasdaq-hearing-and-outlines-plan-to-regain-ekq9ivd2ymnb.html",
+              "publisher": "StockTitan",
+              "published_utc": "2026-12-09T13:30:00Z",
+              "source_type": "PR",
+              "rel": "before"
+            },
+            {
+              "title": "Faraday Future Announces FFR sold 429 Robots in November, Setting Another Monthly Record, and Delivers First FF Master Mini and FX Aegis Classic Edu Robots and Educational Materials to a Top California School District",
+              "url": "https://www.stocktitan.net/news/FFAI/faraday-future-announces-ffr-sold-429-robots-in-november-setting-9tmn1jn9gwem.html",
+              "publisher": "StockTitan",
+              "published_utc": "2026-12-07T00:30:00Z",
+              "source_type": "PR",
+              "rel": "before"
+            },
+            {
+              "title": "Faraday Future Receives Nasdaq Delisting Determination; Intends to Request Hearing as It Stays Focused on Advancing Its Three Strategic Pillars",
+              "url": "https://www.stocktitan.net/news/FFAI/faraday-future-receives-nasdaq-delisting-determination-intends-to-wgccduy9eur0.html",
+              "publisher": "StockTitan",
+              "published_utc": "2026-12-04T21:30:00Z",
+              "source_type": "PR",
+              "rel": "before"
+            }
+          ],
+          "newsStatus": "ok",
+          "themes": [
+            {
+              "theme": "Nasdaq Compliance",
+              "confidence": 0.95,
+              "uncertain": false
+            },
+            {
+              "theme": "Robotics",
+              "confidence": 0.6,
+              "uncertain": false
+            }
+          ],
+          "themeStatus": "ok",
+          "exchange": "XNAS",
+          "tvSymbol": "NASDAQ:FFAI",
+          "newsSummary": null,
+          "bullFactors": [],
+          "bearFactors": [],
+          "setupGrade": null
+        },
+        {
+          "sym": "DTSS",
+          "hod": 128,
+          "hodExact": 128.79,
+          "news": [
+            "Datasea Advances U.S. AI Microdrama Expansion Through Partnership with a U.S. Company to Build Global Creator Network"
+          ],
+          "tag": "CONTRACT",
+          "name": "Datasea Intelligent Technology Ltd. Class A Ordinary Shares",
+          "sector": "Technology",
+          "country": "CN",
+          "floatM": 10.03,
+          "floatTier": "Mid",
+          "floatSrc": "FP",
+          "fp": {
+            "hqCountry": "China",
+            "hqCode": "CN",
+            "incCountry": "British Virgin Islands",
+            "incCode": "VG",
+            "shares": 16737285,
+            "sharesAsOf": "2026-10-02",
+            "float": 10027208,
+            "floatReliable": true,
+            "canSellNow": true,
+            "canSellHow": [
+              "shelf"
+            ],
+            "canSellLine": "F-3 universal shelf (primary, company offering) ($3.81M left). Up to about $3.81M over the next 12 months.",
+            "otherDilution": "A private placement needs no registration",
+            "pendingRegs": 0,
+            "dilutionRisk": "Low",
+            "ratings": {
+              "offering": "Medium",
+              "overhead": "Low",
+              "historical": "Low",
+              "cash": "Low"
+            },
+            "cashUsd": 607922,
+            "netCashUsd": -4971370,
+            "cashAsOf": "2026-06-30",
+            "runwayMonths": null,
+            "splits": [],
+            "deficiencyNotice": null,
+            "page": null,
+            "built": "2026-12-09 22:39 ET"
+          },
+          "marketCap": "$19M",
+          "riskBadges": [],
+          "sections": [
+            {
+              "title": "Why it ran",
+              "emoji": null,
+              "bullets": [
+                "Material news catalyst from credible publisher",
+                "Clean capital structure — no active ATM/shelf/ITM warrants"
+              ],
+              "prose": null
+            }
+          ],
+          "reasons": [
+            "Material news catalyst from credible publisher",
+            "Clean capital structure — no active ATM/shelf/ITM warrants"
+          ],
+          "insights": [],
+          "jmtNotes": [],
+          "tldr": [],
+          "prevClose": 0.5551,
+          "open": 0.58,
+          "gapPct": 4.49,
+          "time": "regular session",
+          "session": "after-hours",
+          "high": 1.27,
+          "hodTimeExact": "04:52 PM ET",
+          "close": 1.14,
+          "fade": 10,
+          "fadeExact": 10.24,
+          "vwap": 0.921,
+          "vsVwap": "above",
+          "pmHigh": 0.5779,
+          "volRaw": "79.8M",
+          "volDollar": 73465083,
+          "relVol": 19.6,
+          "avgVolM": 4.1,
+          "ssr": false,
+          "reverseSplit": null,
+          "newsHeadlines": [
+            "Datasea Advances U.S. AI Microdrama Expansion Through Partnership with a U.S. Company to Build Global Creator Network"
+          ],
+          "newsItems": [
+            {
+              "title": "Datasea Advances U.S. AI Microdrama Expansion Through Partnership with a U.S. Company to Build Global Creator Network",
+              "url": "https://www.stocktitan.net/news/DTSS/datasea-advances-u-s-ai-microdrama-expansion-through-partnership-3a3q07b8lwy5.html",
+              "publisher": "StockTitan",
+              "published_utc": "2026-12-09T14:45:00Z",
+              "source_type": "PR",
+              "rel": "after"
+            }
+          ],
+          "newsStatus": "ok",
+          "themes": [
+            {
+              "theme": "AI",
+              "confidence": 0.85,
+              "uncertain": false
+            },
+            {
+              "theme": "Data Center",
+              "confidence": 0.6,
+              "uncertain": false
+            }
+          ],
+          "themeStatus": "ok",
+          "exchange": "XNAS",
+          "tvSymbol": "NASDAQ:DTSS",
+          "newsSummary": null,
+          "bullFactors": [],
+          "bearFactors": [],
+          "setupGrade": null
+        },
+        {
+          "sym": "MOBX",
+          "hod": 88,
+          "hodExact": 88.15,
+          "news": [
+            "Mobix Labs Wins Contract to Advance Chip Technology for Wireless Communication",
+            "Mobix Labs Wins Again: Significant Commercial Order Follows Yesterday's Defense Deal",
+            "Back-to-Back Wins: Mobix Labs Secures Significant Order Following Yesterday's Announced Defense Deal",
+            "Mobix Labs Scores Another Six-Figure Military Order, Fueling Defense Momentum",
+            "Mobix Labs Secures Additional Six-Figure Military Order, Accelerating Defense Momentum",
+            "Mobix Labs to Receive Analyst Coverage from Litchfield Hills Research"
+          ],
+          "tag": "CONTRACT",
+          "name": "Mobix Labs, Inc. Class A Common Stock",
+          "sector": "Technology",
+          "country": "US",
+          "floatM": 3.07,
+          "floatTier": "Micro",
+          "floatSrc": "AE",
+          "fp": {
+            "hqCountry": "United States",
+            "hqCode": "US",
+            "incCountry": "United States",
+            "incCode": "US",
+            "shares": 482583,
+            "sharesAsOf": "2026-11-16",
+            "float": 449002,
+            "floatReliable": false,
+            "canSellNow": false,
+            "canSellHow": [],
+            "canSellLine": "Room opens again Jan 5, 2027, when the Jan 5, 2026 sale leaves the 12-month window: about $5.98M opens that day.",
+            "otherDilution": "3.61M shares from convertibles can convert now A private placement needs no registration",
+            "pendingRegs": 0,
+            "dilutionRisk": "Medium",
+            "ratings": {
+              "offering": "Low",
+              "overhead": "Low",
+              "historical": "Medium",
+              "cash": "High"
+            },
+            "cashUsd": 2142000,
+            "netCashUsd": -10281400,
+            "cashAsOf": "2026-06-30",
+            "runwayMonths": -3.5,
+            "splits": [
+              {
+                "ratio": 7,
+                "direction": "reverse",
+                "effective": "2026-11-17"
+              },
+              {
+                "ratio": 10,
+                "direction": "reverse",
+                "effective": "2026-04-07"
+              }
+            ],
+            "deficiencyNotice": null,
+            "page": null,
+            "built": "2026-12-09 22:39 ET"
+          },
+          "marketCap": "$1M",
+          "riskBadges": [
+            "Float 3.07M"
+          ],
+          "sections": [
+            {
+              "title": "Why it ran",
+              "emoji": null,
+              "bullets": [
+                "Material news catalyst from credible publisher",
+                "Clean capital structure — no active ATM/shelf/ITM warrants"
+              ],
+              "prose": null
+            }
+          ],
+          "reasons": [
+            "Material news catalyst from credible publisher",
+            "Clean capital structure — no active ATM/shelf/ITM warrants"
+          ],
+          "insights": [],
+          "jmtNotes": [],
+          "tldr": [],
+          "prevClose": 0.9354,
+          "open": 1.58,
+          "gapPct": 68.91,
+          "time": "premarket",
+          "session": "premarket",
+          "high": 1.76,
+          "hodTimeExact": "09:25 AM ET",
+          "close": 1.75,
+          "fade": 0,
+          "fadeExact": 0.57,
+          "vwap": 1.5726,
+          "vsVwap": "above",
+          "pmHigh": 1.92,
+          "volRaw": "144.2M",
+          "volDollar": 226779736,
+          "relVol": 19.3,
+          "avgVolM": 7.5,
+          "ssr": false,
+          "reverseSplit": "7:1",
+          "newsHeadlines": [
+            "Mobix Labs Wins Contract to Advance Chip Technology for Wireless Communication",
+            "Mobix Labs Wins Again: Significant Commercial Order Follows Yesterday's Defense Deal",
+            "Back-to-Back Wins: Mobix Labs Secures Significant Order Following Yesterday's Announced Defense Deal",
+            "Mobix Labs Scores Another Six-Figure Military Order, Fueling Defense Momentum",
+            "Mobix Labs Secures Additional Six-Figure Military Order, Accelerating Defense Momentum",
+            "Mobix Labs to Receive Analyst Coverage from Litchfield Hills Research"
+          ],
+          "newsItems": [
+            {
+              "title": "Mobix Labs Wins Contract to Advance Chip Technology for Wireless Communication",
+              "url": "https://www.stocktitan.net/news/MOBX/mobix-labs-wins-contract-to-advance-chip-technology-for-wireless-w6jdyscdvs2f.html",
+              "publisher": "StockTitan",
+              "published_utc": "2026-12-10T12:00:00Z",
+              "source_type": "PR",
+              "rel": "after"
+            },
+            {
+              "title": "Mobix Labs Wins Again: Significant Commercial Order Follows Yesterday's Defense Deal",
+              "url": "https://www.stocktitan.net/news/MOBX/mobix-labs-wins-again-significant-commercial-order-follows-yesterday-1luy4hwqqeba.html",
+              "publisher": "StockTitan",
+              "published_utc": "2026-12-09T14:40:00Z",
+              "source_type": "PR",
+              "rel": "after"
+            },
+            {
+              "title": "Back-to-Back Wins: Mobix Labs Secures Significant Order Following Yesterday's Announced Defense Deal",
+              "url": "https://www.stocktitan.net/news/MOBX/back-to-back-wins-mobix-labs-secures-significant-order-following-ppbqgux6lyv6.html",
+              "publisher": "StockTitan",
+              "published_utc": "2026-12-09T12:00:00Z",
+              "source_type": "PR",
+              "rel": "before"
+            },
+            {
+              "title": "Mobix Labs Scores Another Six-Figure Military Order, Fueling Defense Momentum",
+              "url": "https://www.stocktitan.net/news/MOBX/mobix-labs-scores-another-six-figure-military-order-fueling-defense-dun0nx3rc402.html",
+              "publisher": "StockTitan",
+              "published_utc": "2026-12-08T14:40:00Z",
+              "source_type": "PR",
+              "rel": "before"
+            },
+            {
+              "title": "Mobix Labs Secures Additional Six-Figure Military Order, Accelerating Defense Momentum",
+              "url": "https://www.stocktitan.net/news/MOBX/mobix-labs-secures-additional-six-figure-military-order-accelerating-kvhzn4ujnrpw.html",
+              "publisher": "StockTitan",
+              "published_utc": "2026-12-08T13:05:00Z",
+              "source_type": "PR",
+              "rel": "before"
+            },
+            {
+              "title": "Mobix Labs to Receive Analyst Coverage from Litchfield Hills Research",
+              "url": "https://www.stocktitan.net/news/MOBX/mobix-labs-to-receive-analyst-coverage-from-litchfield-hills-26vwf526rr5r.html",
+              "publisher": "StockTitan",
+              "published_utc": "2026-12-02T14:40:00Z",
+              "source_type": "PR",
+              "rel": "before"
+            }
+          ],
+          "newsStatus": "ok",
+          "themes": [
+            {
+              "theme": "Defense",
+              "confidence": 0.95,
+              "uncertain": false
+            },
+            {
+              "theme": "Semiconductor",
+              "confidence": 0.75,
+              "uncertain": false
+            }
+          ],
+          "themeStatus": "ok",
+          "exchange": "XNAS",
+          "tvSymbol": "NASDAQ:MOBX",
+          "newsSummary": null,
+          "bullFactors": [],
+          "bearFactors": [],
+          "setupGrade": null
+        },
+        {
+          "sym": "MBX",
+          "hod": 66,
+          "hodExact": 66.34,
+          "news": [
+            "MBX Biosciences Announces Proposed Public Offering of $400 Million of Common Stock",
+            "424B5 offering",
+            "Form 8-K",
+            "MBX Biosciences Reports Positive Topline 12-Week Results from Ongoing Phase 1 Trial of MBX 4291 in Adults with Obesity, Supporting Potential for Once-Monthly Dosing",
+            "MBX Biosciences to Report Topline 12-Week Results from Ongoing Phase 1 Trial of MBX 4291 in Adults with Obesity on Wednesday, December 9"
+          ],
+          "tag": "OFFERING",
+          "name": "MBX Biosciences, Inc. Common Stock",
+          "sector": "Healthcare",
+          "country": "US",
+          "floatM": 46.56,
+          "floatTier": "Thick",
+          "floatSrc": "FP",
+          "fp": {
+            "hqCountry": "United States",
+            "hqCode": "US",
+            "incCountry": "United States",
+            "incCode": "US",
+            "shares": 49656265,
+            "sharesAsOf": "2026-11-05",
+            "float": 46563909,
+            "floatReliable": true,
+            "canSellNow": true,
+            "canSellHow": [
+              "atm"
+            ],
+            "canSellLine": "Jefferies Open Market Sale Agreement (March 2026 Sales Agreement) ($150.00M left) (sells under shelf 333-294237, not on top of it); Automatic shelf S-3ASR; S-3 shelf (Nov 2025) ($312.90M left). Up to about $312.90M over the next 12 months (the ATM sells under shelf 333-294237, not on top).",
+            "otherDilution": null,
+            "pendingRegs": 0,
+            "dilutionRisk": "Medium",
+            "ratings": {
+              "offering": "High",
+              "overhead": "Low",
+              "historical": "Medium",
+              "cash": "Low"
+            },
+            "cashUsd": 481600000,
+            "netCashUsd": 561453741,
+            "cashAsOf": "2026-09-30",
+            "runwayMonths": 65,
+            "splits": [],
+            "deficiencyNotice": null,
+            "page": null,
+            "built": "2026-12-09 22:39 ET"
+          },
+          "marketCap": "$4.0B",
+          "riskBadges": [],
+          "sections": [
+            {
+              "title": "Why it ran",
+              "emoji": null,
+              "bullets": [
+                "Material news catalyst from credible publisher",
+                "Clean capital structure — no active ATM/shelf/ITM warrants"
+              ],
+              "prose": null
+            }
+          ],
+          "reasons": [
+            "Material news catalyst from credible publisher",
+            "Clean capital structure — no active ATM/shelf/ITM warrants"
+          ],
+          "insights": [],
+          "jmtNotes": [],
+          "tldr": [],
+          "prevClose": 48.99,
+          "open": 68.5,
+          "gapPct": 39.82,
+          "time": "regular session",
+          "session": "after-hours",
+          "high": 81.49,
+          "hodTimeExact": "04:12 PM ET",
+          "close": 80.38,
+          "fade": 1,
+          "fadeExact": 1.36,
+          "vwap": 75.9438,
+          "vsVwap": "above",
+          "pmHigh": 73,
+          "volRaw": "7.8M",
+          "volDollar": 589442816,
+          "relVol": 8.6,
+          "avgVolM": 0.9,
+          "ssr": false,
+          "reverseSplit": null,
+          "newsHeadlines": [
+            "MBX Biosciences Announces Proposed Public Offering of $400 Million of Common Stock",
+            "424B5 offering",
+            "Form 8-K",
+            "MBX Biosciences Reports Positive Topline 12-Week Results from Ongoing Phase 1 Trial of MBX 4291 in Adults with Obesity, Supporting Potential for Once-Monthly Dosing",
+            "MBX Biosciences to Report Topline 12-Week Results from Ongoing Phase 1 Trial of MBX 4291 in Adults with Obesity on Wednesday, December 9"
+          ],
+          "newsItems": [
+            {
+              "title": "MBX Biosciences Announces Proposed Public Offering of $400 Million of Common Stock",
+              "url": "https://www.stocktitan.net/news/MBX/mbx-biosciences-announces-proposed-public-offering-of-400-million-of-hpsxtyumpyq2.html",
+              "publisher": "StockTitan",
+              "published_utc": "2026-12-09T21:09:00Z",
+              "source_type": "PR",
+              "rel": "after"
+            },
+            {
+              "title": "424B5 offering",
+              "url": "https://www.sec.gov/Archives/edgar/data/1776111/000119312526492244/mbx_december_2026_pro_su.htm",
+              "publisher": "SEC EDGAR",
+              "published_utc": "2026-12-09T21:00:00Z",
+              "source_type": "SEC",
+              "form": "424B5",
+              "rel": "after"
+            },
+            {
+              "title": "Form 8-K",
+              "url": "https://www.sec.gov/Archives/edgar/data/1776111/000119312526491549/mbx-20261209.htm",
+              "publisher": "SEC EDGAR",
+              "published_utc": "2026-12-09T21:00:00Z",
+              "source_type": "SEC",
+              "form": "8-K",
+              "rel": "after"
+            },
+            {
+              "title": "MBX Biosciences Reports Positive Topline 12-Week Results from Ongoing Phase 1 Trial of MBX 4291 in Adults with Obesity, Supporting Potential for Once-Monthly Dosing",
+              "url": "https://www.stocktitan.net/news/MBX/mbx-biosciences-reports-positive-topline-12-week-results-from-h02ob5ph19zz.html",
+              "publisher": "StockTitan",
+              "published_utc": "2026-12-09T12:00:00Z",
+              "source_type": "PR",
+              "rel": "after"
+            },
+            {
+              "title": "MBX Biosciences to Report Topline 12-Week Results from Ongoing Phase 1 Trial of MBX 4291 in Adults with Obesity on Wednesday, December 9",
+              "url": "https://www.stocktitan.net/news/MBX/mbx-biosciences-to-report-topline-12-week-results-from-ongoing-phase-wm6ahvllf2d0.html",
+              "publisher": "StockTitan",
+              "published_utc": "2026-12-08T21:01:00Z",
+              "source_type": "PR",
+              "rel": "before"
+            }
+          ],
+          "newsStatus": "ok",
+          "themes": [
+            {
+              "theme": "Weight Loss/GLP-1",
+              "confidence": 0.85,
+              "uncertain": false
+            },
+            {
+              "theme": "Biotech-Clinical",
+              "confidence": 0.8,
+              "uncertain": false
+            }
+          ],
+          "themeStatus": "ok",
+          "exchange": "XNAS",
+          "tvSymbol": "NASDAQ:MBX",
+          "newsSummary": null,
+          "bullFactors": [],
+          "bearFactors": [],
+          "setupGrade": null
+        },
+        {
+          "sym": "BOXL",
+          "hod": 65,
+          "hodExact": 65.0,
+          "news": [
+            "Yelm Community Schools Helps Teachers Protect Their Voices with Boxlight FrontRow Classroom Audio",
+            "Form 8-K",
+            "Boxlight Closes Second Tranche of Series D Financing, Completing $7.5 Million Preferred Equity Raise"
+          ],
+          "tag": "OFFERING",
+          "name": "Boxlight Corporation Class A Common Stock",
+          "sector": "Technology",
+          "country": "US",
+          "floatM": 0.67,
+          "floatTier": "Nano",
+          "floatSrc": "AE",
+          "fp": {
+            "hqCountry": "United States",
+            "hqCode": "US",
+            "incCountry": "United States",
+            "incCode": "US",
+            "shares": 844556,
+            "sharesAsOf": "2026-11-16",
+            "float": 674553,
+            "floatReliable": false,
+            "canSellNow": false,
+            "canSellHow": [
+              "resale"
+            ],
+            "canSellLine": "Not today. Unconfirmed: A.G.P. ATM status unknown in the filings.",
+            "otherDilution": "12.92M shares from convertibles can convert now A private placement needs no registration",
+            "pendingRegs": 0,
+            "dilutionRisk": "High",
+            "ratings": {
+              "offering": "Low",
+              "overhead": "High",
+              "historical": "High",
+              "cash": "High"
+            },
+            "cashUsd": 6289000,
+            "netCashUsd": -27692222,
+            "cashAsOf": "2026-09-30",
+            "runwayMonths": 4.2,
+            "splits": [
+              {
+                "ratio": 6,
+                "direction": "reverse",
+                "effective": "2026-06-22"
+              },
+              {
+                "ratio": 6,
+                "direction": "reverse",
+                "effective": "2025-12-23"
+              },
+              {
+                "ratio": 5,
+                "direction": "reverse",
+                "effective": "2025-02-18"
+              },
+              {
+                "ratio": 8,
+                "direction": "reverse",
+                "effective": "2023-06-15"
+              }
+            ],
+            "deficiencyNotice": "2025-12-15",
+            "page": null,
+            "built": "2026-12-09 22:39 ET"
+          },
+          "marketCap": "$0M",
+          "riskBadges": [
+            "Float 0.67M"
+          ],
+          "sections": [
+            {
+              "title": "Why it ran",
+              "emoji": null,
+              "bullets": [
+                "No direct catalyst — sector/sympathy driven"
+              ],
+              "prose": null
+            }
+          ],
+          "reasons": [
+            "No direct catalyst — sector/sympathy driven"
+          ],
+          "insights": [],
+          "jmtNotes": [],
+          "tldr": [],
+          "prevClose": 0.2,
+          "open": 0.2026,
+          "gapPct": 1.3,
+          "time": "regular session",
+          "session": "after-hours",
+          "high": 0.33,
+          "hodTimeExact": "10:14 PM ET",
+          "close": 0.225,
+          "fade": 31,
+          "fadeExact": 31.82,
+          "vwap": 0.2637,
+          "vsVwap": "below",
+          "pmHigh": null,
+          "volRaw": "21.9M",
+          "volDollar": 5774594,
+          "relVol": 3.6,
+          "avgVolM": 6.1,
+          "ssr": false,
+          "reverseSplit": null,
+          "newsHeadlines": [
+            "Yelm Community Schools Helps Teachers Protect Their Voices with Boxlight FrontRow Classroom Audio",
+            "Form 8-K",
+            "Boxlight Closes Second Tranche of Series D Financing, Completing $7.5 Million Preferred Equity Raise"
+          ],
+          "newsItems": [
+            {
+              "title": "Yelm Community Schools Helps Teachers Protect Their Voices with Boxlight FrontRow Classroom Audio",
+              "url": "https://www.stocktitan.net/news/BOXL/yelm-community-schools-helps-teachers-protect-their-voices-with-j1y7o8e9nlj1.html",
+              "publisher": "StockTitan",
+              "published_utc": "2026-12-07T14:11:00Z",
+              "source_type": "PR",
+              "rel": "before"
+            },
+            {
+              "title": "Form 8-K",
+              "url": "https://www.sec.gov/Archives/edgar/data/1624512/000143774926038618/boxl20261202c_8k.htm",
+              "publisher": "SEC EDGAR",
+              "published_utc": "2026-12-02T21:00:00Z",
+              "source_type": "SEC",
+              "form": "8-K",
+              "rel": "before"
+            },
+            {
+              "title": "Boxlight Closes Second Tranche of Series D Financing, Completing $7.5 Million Preferred Equity Raise",
+              "url": "https://www.stocktitan.net/news/BOXL/boxlight-closes-second-tranche-of-series-d-financing-completing-7-5-onugqns8drd2.html",
+              "publisher": "StockTitan",
+              "published_utc": "2026-12-02T14:00:00Z",
+              "source_type": "PR",
+              "rel": "before"
+            }
+          ],
+          "newsStatus": "ok",
+          "themes": [
+            {
+              "theme": "Education",
+              "confidence": 0.85,
+              "uncertain": false
+            }
+          ],
+          "themeStatus": "ok",
+          "exchange": "XNAS",
+          "tvSymbol": "NASDAQ:BOXL",
+          "newsSummary": null,
+          "bullFactors": [],
+          "bearFactors": [],
+          "setupGrade": null
+        },
+        {
+          "sym": "AUID",
+          "hod": 55,
+          "hodExact": 55.35,
+          "news": [
+            "Form 8-K",
+            "authID Announces Pricing of Approximately $1,000,000 Million Registered Direct Offering",
+            "authID Announces Closing of approximately $2.8 Million Private Placement Preferred Stock Offering and Exchange of approximately $4.8 Million of Debentures for Preferred Stock.",
+            "authID Introduces Post-Quantum PKI Powered by the Human Face"
+          ],
+          "tag": "OFFERING",
+          "name": "authID Inc. Common Stock",
+          "sector": "Technology",
+          "country": "US",
+          "floatM": 14.53,
+          "floatTier": "Mid",
+          "floatSrc": "FP",
+          "fp": {
+            "hqCountry": "United States",
+            "hqCode": "US",
+            "incCountry": "United States",
+            "incCode": "US",
+            "shares": 16720339,
+            "sharesAsOf": "2026-11-12",
+            "float": 14525301,
+            "floatReliable": true,
+            "canSellNow": true,
+            "canSellHow": [
+              "shelf",
+              "resale"
+            ],
+            "canSellLine": "Form S-3 universal shelf ($2.11M left). Up to about $2.11M over the next 12 months.",
+            "otherDilution": "1.51M warrant shares can be exercised now (pre-funded) 750.0K more resellable from Mar 9, 2027 (Rule 144)",
+            "pendingRegs": 0,
+            "dilutionRisk": "High",
+            "ratings": {
+              "offering": "Medium",
+              "overhead": "High",
+              "historical": "Medium",
+              "cash": "High"
+            },
+            "cashUsd": 954483,
+            "netCashUsd": -1592440,
+            "cashAsOf": "2026-09-30",
+            "runwayMonths": 5,
+            "splits": [
+              {
+                "ratio": 8,
+                "direction": "reverse",
+                "effective": "2023-07-07"
+              }
+            ],
+            "deficiencyNotice": "2026-08-21",
+            "page": null,
+            "built": "2026-12-09 22:39 ET"
+          },
+          "marketCap": "$7M",
+          "riskBadges": [],
+          "sections": [
+            {
+              "title": "Why it ran",
+              "emoji": null,
+              "bullets": [
+                "No direct catalyst — sector/sympathy driven"
+              ],
+              "prose": null
+            }
+          ],
+          "reasons": [
+            "No direct catalyst — sector/sympathy driven"
+          ],
+          "insights": [],
+          "jmtNotes": [],
+          "tldr": [],
+          "prevClose": 0.3987,
+          "open": 0.54,
+          "gapPct": 35.44,
+          "time": "premarket",
+          "session": "premarket",
+          "high": 0.6194,
+          "hodTimeExact": "05:18 AM ET",
+          "close": 0.4359,
+          "fade": 29,
+          "fadeExact": 29.63,
+          "vwap": 0.5047,
+          "vsVwap": "below",
+          "pmHigh": 0.6218,
+          "volRaw": "232.5M",
+          "volDollar": 117324216,
+          "relVol": 3.4,
+          "avgVolM": 68.0,
+          "ssr": false,
+          "reverseSplit": null,
+          "newsHeadlines": [
+            "Form 8-K",
+            "authID Announces Pricing of Approximately $1,000,000 Million Registered Direct Offering",
+            "authID Announces Closing of approximately $2.8 Million Private Placement Preferred Stock Offering and Exchange of approximately $4.8 Million of Debentures for Preferred Stock.",
+            "authID Introduces Post-Quantum PKI Powered by the Human Face"
+          ],
+          "newsItems": [
+            {
+              "title": "Form 8-K",
+              "url": "https://www.sec.gov/Archives/edgar/data/1534154/000121390026128084/ea0315012-8k_authid.htm",
+              "publisher": "SEC EDGAR",
+              "published_utc": "2026-12-09T21:00:00Z",
+              "source_type": "SEC",
+              "form": "8-K",
+              "rel": "after"
+            },
+            {
+              "title": "authID Announces Pricing of Approximately $1,000,000 Million Registered Direct Offering",
+              "url": "https://www.stocktitan.net/news/AUID/auth-id-announces-pricing-of-approximately-1-000-000-million-4a63ww96ambd.html",
+              "publisher": "StockTitan",
+              "published_utc": "2026-12-09T20:30:00Z",
+              "source_type": "PR",
+              "rel": "after"
+            },
+            {
+              "title": "authID Announces Closing of approximately $2.8 Million Private Placement Preferred Stock Offering and Exchange of approximately $4.8 Million of Debentures for Preferred Stock.",
+              "url": "https://www.stocktitan.net/news/AUID/auth-id-announces-closing-of-approximately-2-8-million-private-djejygg16lrd.html",
+              "publisher": "StockTitan",
+              "published_utc": "2026-12-09T12:00:00Z",
+              "source_type": "PR",
+              "rel": "after"
+            },
+            {
+              "title": "authID Introduces Post-Quantum PKI Powered by the Human Face",
+              "url": "https://www.stocktitan.net/news/AUID/auth-id-introduces-post-quantum-pki-powered-by-the-human-u1lx5scusy44.html",
+              "publisher": "StockTitan",
+              "published_utc": "2026-12-08T12:00:00Z",
+              "source_type": "PR",
+              "rel": "before"
+            }
+          ],
+          "newsStatus": "ok",
+          "themes": [
+            {
+              "theme": "Cybersecurity",
+              "confidence": 0.75,
+              "uncertain": false
+            },
+            {
+              "theme": "Quantum",
+              "confidence": 0.65,
+              "uncertain": false
+            }
+          ],
+          "themeStatus": "ok",
+          "exchange": "XNAS",
+          "tvSymbol": "NASDAQ:AUID",
+          "newsSummary": null,
+          "bullFactors": [],
+          "bearFactors": [],
+          "setupGrade": null
+        }
+      ],
+      "hod": 493,
+      "fade": 24,
+      "hodTime": "premarket",
+      "theme": "Hot Tape",
+      "note": "FAMI led +493.51% (0% fade). 4/10 held <20% fade. news: FAMI — \"FARMMI Subsidiary Signs Construction Materials Delivery Cooperation Agreement, Expanding Its Logistics Services into the Construction Materials Sector\".",
+      "aiSummary": null
+    },
     {
       "date": "2026-12-08",
       "runners": [
