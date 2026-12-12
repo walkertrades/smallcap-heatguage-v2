@@ -11,8 +11,8 @@ Place this script in the same folder as data2.json and your
 generated heat-gauge-YYYY-MM-DD.json files.
 """
 
-import json, os, glob, shutil, sys
-from datetime import datetime, timezone
+import json, os, glob, shutil, subprocess, sys
+from datetime import date, datetime, timezone
 
 # Windows hands a cp1252 stdout to any REDIRECTED process, so the emoji in the
 # banner raises UnicodeEncodeError the moment output is piped or logged to a
@@ -35,6 +35,47 @@ DATA_FILE = os.path.join(HERE, "data2.json")
 
 # An unattended invocation must never block on a prompt.
 NONINTERACTIVE = ("--force" in sys.argv) or ("--skip-existing" in sys.argv)
+
+# SUPPLY / WATCH (ai_trend_step.py) runs after every merge that changed a day.
+# It used to run only from the review system's run_review.bat, so a no-trade
+# day, or any day merged by hand, never got its lines. --no-trend switches it off.
+RUN_TREND = "--no-trend" not in sys.argv
+# FirstPrint is a picture of the company TODAY, so the step is only honest for
+# a recent session. Same limit as FIRSTPRINT_MAX_AGE_DAYS in the evening recap.
+TREND_MAX_AGE_DAYS = 5
+_touched_dates = {}            # date -> "add" | "replace", for this run
+
+
+def run_trend_step(dates):
+    """Write SUPPLY / WATCH for each recent day this merge touched. Never fatal:
+    a failed lookup leaves the card on its TAPE line, the merge is already saved."""
+    script = os.path.join(HERE, "ai_trend_step.py")
+    if not os.path.isfile(script):
+        print("\n  Supply / Watch: ai_trend_step.py is not in this folder; skipped.")
+        return
+    today = date.today()
+    for d in sorted(dates):
+        try:
+            age = (today - date.fromisoformat(d)).days
+        except ValueError:
+            continue
+        if not 0 <= age <= TREND_MAX_AGE_DAYS:
+            print(f"\n  Supply / Watch: {d} is {age} days back and FirstPrint only "
+                  f"knows today; skipped.")
+            continue
+        print(f"\n--- Supply / Watch for {d} (FirstPrint, can take a few minutes) ---", flush=True)
+        try:
+            # A replaced day has new runners, so its lines are redone. An added
+            # day is left alone if it already has them.
+            cmd = [sys.executable, "-u", script, "--date", d, "--repo", HERE]
+            if dates[d] == "replace":
+                cmd.append("--force")
+            done = subprocess.run(cmd, cwd=HERE)
+            if done.returncode != 0:
+                print(f"  WARNING: Supply / Watch failed for {d}. The merge is saved; "
+                      f"rerun with: py -3 ai_trend_step.py --date {d}")
+        except Exception as exc:                            # noqa: BLE001
+            print(f"  WARNING: Supply / Watch could not run for {d}: {exc}")
 
 
 def utc_now_iso() -> str:
@@ -144,6 +185,7 @@ def merge_entries(existing: list, incoming: list, force: bool = False,
             existing.append(entry)
             existing_dates[d] = len(existing) - 1
             print(f"  [ADD]  {d} - {len(entry.get('runners', []))} runners")
+            _touched_dates[d] = "add"
             added += 1
             continue
 
@@ -169,6 +211,7 @@ def merge_entries(existing: list, incoming: list, force: bool = False,
 
         existing[idx] = entry
         print(f"  [REPLACE] {d} - {len(entry.get('runners', []))} runners")
+        _touched_dates[d] = "replace"
         replaced += 1
 
     # Sort chronologically descending (newest first, matches existing pattern)
@@ -289,6 +332,9 @@ def main():
 
     save_json(DATA_FILE, master)
 
+    if RUN_TREND:
+        run_trend_step(_touched_dates)
+
     # Ask if user wants to delete the merged source files
     if total_added > 0 or total_replaced > 0:
         print("\nDelete the merged source file(s) to keep the folder clean? (y/N):")
@@ -297,7 +343,7 @@ def main():
                 os.remove(f)
                 print(f"  Deleted {f}")
 
-    print("\n✅ Done! Push data2.json via GitHub Desktop.")
+    print("\n✅ Done! Push data2.json and ai-trend.json via GitHub Desktop.")
 
 
 if __name__ == "__main__":

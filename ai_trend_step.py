@@ -7,6 +7,11 @@ them up on FirstPrint, and writes the two lines into ai-trend.json.
     python ai_trend_step.py                      newest day in data2.json
     python ai_trend_step.py --date 2026-11-20    a specific day
     python ai_trend_step.py --dry-run            show the tickers, call nothing
+    python ai_trend_step.py --date ... --force   redo a day that is already written
+
+A day that is already in ai-trend.json is left alone unless --force is given.
+merge.py runs this step after every merge and run_review.bat runs it again as a
+backup; without the skip that would be two FirstPrint lookups for the same day.
 
 Why Claude Code: FirstPrint has no API key. It is only reachable through the
 claude.ai connector, and the Claude Code command line carries that connector
@@ -204,6 +209,16 @@ def get_day(date_str, names, tickers):
         return parse_answer(ask_claude(fix_prompt(answer, str(exc))), tickers)
 
 
+def already_written(path, date_str):
+    """True when this day already has both lines. Unreadable file = not written."""
+    try:
+        with open(path, "r", encoding="utf-8") as f:
+            day = (json.load(f).get("days") or {}).get(date_str) or {}
+    except (OSError, ValueError, AttributeError):
+        return False
+    return bool(day.get("supply") and day.get("watch"))
+
+
 def write_day(path, date_str, day):
     doc = {"v": 1, "days": {}}
     if os.path.isfile(path):
@@ -225,6 +240,7 @@ def main():
     ap.add_argument("--repo", default=HERE, help="Heat Gauge folder (default: this script's folder)")
     ap.add_argument("--out", help="write here instead of ai-trend.json (for testing)")
     ap.add_argument("--dry-run", action="store_true", help="show the tickers and stop")
+    ap.add_argument("--force", action="store_true", help="redo a day that is already written")
     args = ap.parse_args()
 
     try:
@@ -248,6 +264,10 @@ def main():
         return 0
 
     out_path = args.out or os.path.join(args.repo, "ai-trend.json")
+    if not args.force and already_written(out_path, date_str):
+        print(f"ai trend {date_str}: already in {os.path.basename(out_path)}; "
+              f"left alone (use --force to redo it)")
+        return 0
     try:
         day = get_day(date_str, names, tickers)
         write_day(out_path, date_str, day)

@@ -16,7 +16,7 @@ Usage:
     python evening_recap.py
 """
 
-import sys, os, time, json, html, webbrowser, requests
+import sys, os, re, time, json, html, webbrowser, requests
 from datetime import date, timedelta, datetime, timezone
 
 # Windows gives a REDIRECTED process a cp1252 stdout, so the emoji in the banner
@@ -133,7 +133,29 @@ OUTPUT_DIR = (os.environ.get("HEATGAUGE_OUTPUT_DIR")
 # on an EXPLICIT non-runner type; unknown always means keep.
 #
 # Same lesson as the warrant/rights rule that would have blocked WNW and ATER.
-NON_RUNNER_TYPES = {"ETF", "ETN", "ETV", "ETS", "FUND"}
+NON_RUNNER_TYPES = {"ETF", "ETN", "ETV", "ETS", "FUND",
+                    # Not common stock: rights, warrants, units, preferreds and
+                    # structured products. Added 2026-12-12 after 13 rights and
+                    # warrants (NMZr, MUAr, BKHAR, OPENL ...) got in as runners.
+                    "RIGHT", "WARRANT", "UNIT", "PFD", "SP",
+                    "ADRR", "ADRW", "ADRP"}
+
+# Second net for the same instruments, for when Polygon's type is missing or
+# wrong: the security NAME says what it is ("... Fund Rights (expiring ...)",
+# "... Series A Warrants", "... Preferred Stock"). Whole words only. Checked
+# against all 10,438 stored runner rows on 2026-12-12: it matches 22 names,
+# every one a right, warrant or preferred, and no common stock.
+#
+# This is a NAME rule, not a ticker-suffix rule. The suffix rule ("ends in R or
+# W") is the one that would have blocked WNW and ATER; a company is not called
+# "Rights" or "Warrants".
+_NON_COMMON_NAME = re.compile(r"\b(rights?|warrants?|units?|preferred)\b", re.I)
+
+# Third net: a floor on dollars traded (volume x VWAP). Rights trade for
+# pennies, so they clear the 500k SHARE floor on a few thousand dollars
+# (NMZr: $1,979). The smallest real runner in history traded $674k (LSH).
+MIN_DOLLAR_VOLUME = 250_000
+
 _skipped_instruments = []      # (ticker, type, name) — reported in the run summary
 
 TOP_N            = 10
@@ -172,6 +194,10 @@ HOLIDAYS = set([
 
 def is_valid_ticker(t):
     if not t: return False
+    # Polygon writes share classes that are not common stock with a lowercase
+    # letter: NMZr (rights), WALpA (preferred), and w / u for warrants / units.
+    # Must be checked BEFORE upper-casing, which is what let NMZr through.
+    if any(ch.islower() for ch in str(t).strip()): return False
     t = t.upper().strip()
 
     # Must be letters only, 1-5 chars
@@ -1367,6 +1393,9 @@ def get_day_movers(target_date):
         pc = prev_map.get(ticker)
         if not pc or pc <= 0: continue
         if r.get("v", 0) < MIN_VOLUME: continue
+        # Dollar floor. Only applied when Polygon gave a VWAP: a missing VWAP
+        # is unknown, and unknown means keep.
+        if r.get("vw") and r.get("v", 0) * r["vw"] < MIN_DOLLAR_VOLUME: continue
         hod = r.get("h", 0)
         if hod <= 0: continue
         hod_pct = round((hod - pc) / pc * 100, 2)
@@ -1421,6 +1450,13 @@ def get_day_movers(target_date):
         if sec_type in NON_RUNNER_TYPES:
             _skipped_instruments.append((ticker, sec_type, details.get("name") or ""))
             print(f"    [SKIP] {ticker} - {sec_type}: {str(details.get('name'))[:46]}")
+            continue
+        name_hit = _NON_COMMON_NAME.search(str(details.get("name") or ""))
+        if name_hit:
+            _skipped_instruments.append((ticker, f"name: {name_hit.group(0)}",
+                                         details.get("name") or ""))
+            print(f"    [SKIP] {ticker} - name says '{name_hit.group(0)}': "
+                  f"{str(details.get('name'))[:46]}")
             continue
 
         float_shares = details.get("share_class_shares_outstanding")

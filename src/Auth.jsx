@@ -184,7 +184,8 @@ function AuthLanding() {
   const [sound, setSound] = useState_Au(auSoundOn);
 
   const isSignup = mode === "signup";
-  const swap = (next) => { setMode(next); setErr(""); setPassword(""); setConfirm(""); };
+  const [note, setNote] = useState_Au(""); // success notice (password reset sent)
+  const swap = (next) => { setMode(next); setErr(""); setNote(""); setPassword(""); setConfirm(""); };
   const nameCheck = window.pfUseUsernameCheck(isSignup ? username : "", null);
 
   const fail = (msg) => {
@@ -194,10 +195,28 @@ function AuthLanding() {
     window.setTimeout(() => setShake(false), 520);
   };
 
+  // Forgot password: Firebase emails a reset link to the address in the Email
+  // field. The wording is deliberately "if an account exists" — with email
+  // enumeration protection on, Firebase reports success for unknown addresses.
+  const resetPassword = async () => {
+    if (busy) return;
+    setErr(""); setNote("");
+    const mail = email.trim();
+    if (!mail) return fail("Enter your email above, then click Forgot password.");
+    setBusy(true);
+    try {
+      await window.auth.sendPasswordResetEmail(mail);
+      setNote(`If an account exists for ${mail}, a reset link is on its way. Check your inbox and spam folder.`);
+      setBusy(false);
+    } catch (e2) {
+      fail(auErrorText(e2));
+    }
+  };
+
   const submit = async (e) => {
     if (e) e.preventDefault();
     if (busy) return;
-    setErr("");
+    setErr(""); setNote("");
 
     const mail = email.trim();
     if (!mail || !password) return fail("Enter your email and password.");
@@ -337,6 +356,12 @@ function AuthLanding() {
             onChange={(e) => setPassword(e.target.value)} disabled={busy} />
         </label>
 
+        {!isSignup && (
+          <button type="button" className="vault-forgot" onClick={resetPassword} disabled={busy}>
+            Forgot password?
+          </button>
+        )}
+
         {isSignup && (
           <label className="vault-field">
             <span>Confirm password</span>
@@ -353,6 +378,7 @@ function AuthLanding() {
         </button>
 
         {err && <p className="vault-error" role="alert">{err}</p>}
+        {note && !err && <p className="vault-note" role="status">{note}</p>}
 
         <p className="vault-toggle">
           {isSignup ? "Already have access?" : "No account?"}
