@@ -1,7 +1,7 @@
 {
   "schema": "heat-gauge.v1",
-  "exportedAt": "2026-12-10T12:23:10.349783Z",
-  "count": 10438,
+  "exportedAt": "2026-12-12T19:26:08.983100Z",
+  "count": 10448,
   "thresholds": {
     "hodHot": 150,
     "hodNeutralLo": 100,
@@ -9,6 +9,1358 @@
     "fadeCold": 40
   },
   "entries": [
+    {
+      "date": "2026-12-10",
+      "runners": [
+        {
+          "sym": "YSXT",
+          "hod": 768,
+          "hodExact": 768.09,
+          "news": [],
+          "tag": "NO-NEWS",
+          "name": "YSX Tech. Co., Ltd Class A Ordinary Shares",
+          "sector": "Unknown",
+          "country": "CN",
+          "floatM": 17.41,
+          "floatTier": "Mid",
+          "floatSrc": "FP",
+          "fp": {
+            "hqCountry": "China",
+            "hqCode": "CN",
+            "incCountry": "Cayman Islands",
+            "incCode": "KY",
+            "shares": 31882500,
+            "sharesAsOf": "2026-09-30",
+            "float": 17412682,
+            "floatReliable": true,
+            "canSellNow": true,
+            "canSellHow": [
+              "shelf"
+            ],
+            "canSellLine": "Form F-3 universal shelf (primary, company offering) ($14.93M left). Up to about $14.93M over the next 12 months.",
+            "otherDilution": null,
+            "pendingRegs": 0,
+            "dilutionRisk": "Low",
+            "ratings": {
+              "offering": "Medium",
+              "overhead": "Low",
+              "historical": "Low",
+              "cash": "Low"
+            },
+            "cashUsd": 5889033,
+            "netCashUsd": -242630,
+            "cashAsOf": "2026-03-31",
+            "runwayMonths": 26.7,
+            "splits": [],
+            "deficiencyNotice": null,
+            "page": null,
+            "built": "2026-12-12 06:06 ET"
+          },
+          "marketCap": "$106M",
+          "riskBadges": [],
+          "sections": [
+            {
+              "title": "Why it ran",
+              "emoji": null,
+              "bullets": [
+                "No filings or news catalyst — social-driven",
+                "Float 17.41M + RelVol 19.8x"
+              ],
+              "prose": null
+            }
+          ],
+          "reasons": [
+            "No filings or news catalyst — social-driven",
+            "Float 17.41M + RelVol 19.8x"
+          ],
+          "insights": [],
+          "jmtNotes": [],
+          "tldr": [],
+          "prevClose": 0.5299,
+          "open": 0.59,
+          "gapPct": 11.34,
+          "time": "regular session",
+          "session": "after-hours",
+          "high": 4.6,
+          "hodTimeExact": "05:55 PM ET",
+          "close": 3.34,
+          "fade": 27,
+          "fadeExact": 27.39,
+          "vwap": 2.5624,
+          "vsVwap": "above",
+          "pmHigh": 0.542,
+          "volRaw": "47.1M",
+          "volDollar": 120768913,
+          "relVol": 19.8,
+          "avgVolM": 2.4,
+          "ssr": false,
+          "reverseSplit": null,
+          "newsHeadlines": [],
+          "newsItems": [],
+          "newsStatus": "none",
+          "themes": [
+            {
+              "theme": "China Rig",
+              "confidence": 0.85,
+              "uncertain": false
+            }
+          ],
+          "themeStatus": "ok",
+          "exchange": "XNAS",
+          "tvSymbol": "NASDAQ:YSXT",
+          "newsSummary": null,
+          "bullFactors": [],
+          "bearFactors": [],
+          "setupGrade": null
+        },
+        {
+          "sym": "CNEY",
+          "hod": 700,
+          "hodExact": 700.26,
+          "news": [
+            "CN Energy Group Announces Subsidiary's Signing of Activated Carbon Supply Contract",
+            "Form 6-K",
+            "424B5 offering"
+          ],
+          "tag": "OFFERING",
+          "name": "CN Energy Group Inc. Class A Ordinary Shares",
+          "sector": "Basic Materials",
+          "country": "CN",
+          "floatM": 28.31,
+          "floatTier": "Thick",
+          "floatSrc": "FP",
+          "fp": {
+            "hqCountry": "China",
+            "hqCode": "CN",
+            "incCountry": "British Virgin Islands",
+            "incCode": "VG",
+            "shares": 28945822,
+            "sharesAsOf": "2026-12-04",
+            "float": 28310363,
+            "floatReliable": true,
+            "canSellNow": true,
+            "canSellHow": [
+              "shelf"
+            ],
+            "canSellLine": "F-3 universal shelf $100M ($7.20M left). Up to about $7.20M over the next 12 months.",
+            "otherDilution": null,
+            "pendingRegs": 0,
+            "dilutionRisk": "Medium",
+            "ratings": {
+              "offering": "Medium",
+              "overhead": "Low",
+              "historical": "High",
+              "cash": "High"
+            },
+            "cashUsd": 130474,
+            "netCashUsd": 578352,
+            "cashAsOf": "2026-03-31",
+            "runwayMonths": 2.8,
+            "splits": [
+              {
+                "ratio": 30,
+                "direction": "reverse",
+                "effective": "2026-01-19"
+              },
+              {
+                "ratio": 25,
+                "direction": "reverse",
+                "effective": "2025-05-19"
+              },
+              {
+                "ratio": 30,
+                "direction": "reverse",
+                "effective": "2024-01-19"
+              }
+            ],
+            "deficiencyNotice": "2026-07-21",
+            "page": null,
+            "built": "2026-12-12 06:06 ET"
+          },
+          "marketCap": "$63M",
+          "riskBadges": [],
+          "sections": [
+            {
+              "title": "Why it ran",
+              "emoji": null,
+              "bullets": [
+                "Material news catalyst from credible publisher",
+                "Clean capital structure — no active ATM/shelf/ITM warrants"
+              ],
+              "prose": null
+            }
+          ],
+          "reasons": [
+            "Material news catalyst from credible publisher",
+            "Clean capital structure — no active ATM/shelf/ITM warrants"
+          ],
+          "insights": [],
+          "jmtNotes": [],
+          "tldr": [],
+          "prevClose": 0.3124,
+          "open": 0.8178,
+          "gapPct": 161.78,
+          "time": "regular session",
+          "session": "after-hours",
+          "high": 2.5,
+          "hodTimeExact": "05:13 PM ET",
+          "close": 2.17,
+          "fade": 13,
+          "fadeExact": 13.2,
+          "vwap": 1.5184,
+          "vsVwap": "above",
+          "pmHigh": 1.05,
+          "volRaw": "357.8M",
+          "volDollar": 543273120,
+          "relVol": 19.9,
+          "avgVolM": 18.0,
+          "ssr": false,
+          "reverseSplit": null,
+          "newsHeadlines": [
+            "CN Energy Group Announces Subsidiary's Signing of Activated Carbon Supply Contract",
+            "Form 6-K",
+            "424B5 offering"
+          ],
+          "newsItems": [
+            {
+              "title": "CN Energy Group Announces Subsidiary's Signing of Activated Carbon Supply Contract",
+              "url": "https://www.stocktitan.net/news/CNEY/cn-energy-group-announces-subsidiary-s-signing-of-activated-carbon-ypf5gbyng8yg.html",
+              "publisher": "StockTitan",
+              "published_utc": "2026-12-11T00:43:00Z",
+              "source_type": "PR",
+              "rel": "after"
+            },
+            {
+              "title": "Form 6-K",
+              "url": "https://www.sec.gov/Archives/edgar/data/1780785/000147793226007422/cney_6k.htm",
+              "publisher": "SEC EDGAR",
+              "published_utc": "2026-12-04T21:00:00Z",
+              "source_type": "SEC",
+              "form": "6-K",
+              "rel": "before"
+            },
+            {
+              "title": "424B5 offering",
+              "url": "https://www.sec.gov/Archives/edgar/data/1780785/000147793226007421/cney_424b5.htm",
+              "publisher": "SEC EDGAR",
+              "published_utc": "2026-12-04T21:00:00Z",
+              "source_type": "SEC",
+              "form": "424B5",
+              "rel": "before"
+            }
+          ],
+          "newsStatus": "ok",
+          "themes": [
+            {
+              "theme": "China Rig",
+              "confidence": 0.75,
+              "uncertain": false
+            }
+          ],
+          "themeStatus": "ok",
+          "exchange": "XNAS",
+          "tvSymbol": "NASDAQ:CNEY",
+          "newsSummary": null,
+          "bullFactors": [],
+          "bearFactors": [],
+          "setupGrade": null
+        },
+        {
+          "sym": "OLOX",
+          "hod": 207,
+          "hodExact": 207.83,
+          "news": [
+            "Olenox Satisfies Series C Financing Obligations; No Additional Conversions Nor Shares to Be Issued",
+            "Olenox Accelerates Growth with Proposed Transformational Acquisition of Natural Resources Worldwide",
+            "Olenox Surpasses 110 BTC in Cumulative Reported Production as Mining Operations Sustain Improved Performance",
+            "CORRECTION - Olenox Sets Record Date for January 21, 2027 Special Meeting of Stockholders",
+            "Form 8-K",
+            "Olenox Sets Record Date for Shareholder Meeting"
+          ],
+          "tag": "ACQUISITION",
+          "name": "Olenox Industries Inc. Common Stock",
+          "sector": "Industrials",
+          "country": "US",
+          "floatM": 10.81,
+          "floatTier": "Mid",
+          "floatSrc": "FP",
+          "fp": {
+            "hqCountry": "United States",
+            "hqCode": "US",
+            "incCountry": "United States",
+            "incCode": "US",
+            "shares": 11148098,
+            "sharesAsOf": "2026-11-30",
+            "float": 10813873,
+            "floatReliable": true,
+            "canSellNow": false,
+            "canSellHow": [],
+            "canSellLine": "Not today. Nothing registered is effective or pending.",
+            "otherDilution": "A private placement needs no registration",
+            "pendingRegs": 0,
+            "dilutionRisk": "Medium",
+            "ratings": {
+              "offering": "Low",
+              "overhead": "High",
+              "historical": "High",
+              "cash": "Medium"
+            },
+            "cashUsd": 1527694,
+            "netCashUsd": -21820143,
+            "cashAsOf": "2026-09-30",
+            "runwayMonths": 11.4,
+            "splits": [
+              {
+                "ratio": 10,
+                "direction": "reverse",
+                "effective": "2026-05-08"
+              },
+              {
+                "ratio": 64,
+                "direction": "reverse",
+                "effective": "2025-09-08"
+              },
+              {
+                "ratio": 20,
+                "direction": "reverse",
+                "effective": "2023-12-06"
+              },
+              {
+                "ratio": 20,
+                "direction": "reverse",
+                "effective": "2020-02-05"
+              },
+              {
+                "ratio": 3,
+                "direction": "reverse",
+                "effective": "2017-02-28"
+              }
+            ],
+            "deficiencyNotice": "2026-08-06",
+            "page": null,
+            "built": "2026-12-12 06:06 ET"
+          },
+          "marketCap": "$3M",
+          "riskBadges": [],
+          "sections": [
+            {
+              "title": "Why it ran",
+              "emoji": null,
+              "bullets": [
+                "Material news catalyst from credible publisher",
+                "Clean capital structure — no active ATM/shelf/ITM warrants"
+              ],
+              "prose": null
+            }
+          ],
+          "reasons": [
+            "Material news catalyst from credible publisher",
+            "Clean capital structure — no active ATM/shelf/ITM warrants"
+          ],
+          "insights": [],
+          "jmtNotes": [],
+          "tldr": [],
+          "prevClose": 0.1022,
+          "open": 0.17,
+          "gapPct": 66.34,
+          "time": "regular session",
+          "session": "morning",
+          "high": 0.3146,
+          "hodTimeExact": "10:57 AM ET",
+          "close": 0.2304,
+          "fade": 26,
+          "fadeExact": 26.76,
+          "vwap": 0.2525,
+          "vsVwap": "below",
+          "pmHigh": 0.2579,
+          "volRaw": "661.8M",
+          "volDollar": 167100463,
+          "relVol": 17.8,
+          "avgVolM": 37.2,
+          "ssr": false,
+          "reverseSplit": null,
+          "newsHeadlines": [
+            "Olenox Satisfies Series C Financing Obligations; No Additional Conversions Nor Shares to Be Issued",
+            "Olenox Accelerates Growth with Proposed Transformational Acquisition of Natural Resources Worldwide",
+            "Olenox Surpasses 110 BTC in Cumulative Reported Production as Mining Operations Sustain Improved Performance",
+            "CORRECTION - Olenox Sets Record Date for January 21, 2027 Special Meeting of Stockholders",
+            "Form 8-K",
+            "Olenox Sets Record Date for Shareholder Meeting"
+          ],
+          "newsItems": [
+            {
+              "title": "Olenox Satisfies Series C Financing Obligations; No Additional Conversions Nor Shares to Be Issued",
+              "url": "https://www.stocktitan.net/news/OLOX/olenox-satisfies-series-c-financing-obligations-no-additional-lga1ld4e1fmp.html",
+              "publisher": "StockTitan",
+              "published_utc": "2026-12-11T13:00:00Z",
+              "source_type": "PR",
+              "rel": "after"
+            },
+            {
+              "title": "Olenox Accelerates Growth with Proposed Transformational Acquisition of Natural Resources Worldwide",
+              "url": "https://www.stocktitan.net/news/OLOX/olenox-accelerates-growth-with-proposed-transformational-acquisition-0bkc96svmufr.html",
+              "publisher": "StockTitan",
+              "published_utc": "2026-12-10T13:00:00Z",
+              "source_type": "PR",
+              "rel": "before"
+            },
+            {
+              "title": "Olenox Surpasses 110 BTC in Cumulative Reported Production as Mining Operations Sustain Improved Performance",
+              "url": "https://www.stocktitan.net/news/OLOX/olenox-surpasses-110-btc-in-cumulative-reported-production-as-mining-nz19j8z2tvvf.html",
+              "publisher": "StockTitan",
+              "published_utc": "2026-12-09T13:00:00Z",
+              "source_type": "PR",
+              "rel": "before"
+            },
+            {
+              "title": "CORRECTION - Olenox Sets Record Date for January 21, 2027 Special Meeting of Stockholders",
+              "url": "https://www.stocktitan.net/news/OLOX/correction-olenox-sets-record-date-for-january-21-2027-special-119ammirmivt.html",
+              "publisher": "StockTitan",
+              "published_utc": "2026-12-04T21:20:00Z",
+              "source_type": "PR",
+              "rel": "before"
+            },
+            {
+              "title": "Form 8-K",
+              "url": "https://www.sec.gov/Archives/edgar/data/1023994/000121390026126972/ea0314614-8k_olenox.htm",
+              "publisher": "SEC EDGAR",
+              "published_utc": "2026-12-04T21:00:00Z",
+              "source_type": "SEC",
+              "form": "8-K",
+              "rel": "before"
+            },
+            {
+              "title": "Olenox Sets Record Date for Shareholder Meeting",
+              "url": "https://www.stocktitan.net/news/OLOX/olenox-sets-record-date-for-shareholder-otg471mojxwl.html",
+              "publisher": "StockTitan",
+              "published_utc": "2026-12-04T17:53:00Z",
+              "source_type": "PR",
+              "rel": "before"
+            }
+          ],
+          "newsStatus": "ok",
+          "themes": [
+            {
+              "theme": "Crypto/Bitcoin",
+              "confidence": 0.95,
+              "uncertain": false
+            }
+          ],
+          "themeStatus": "ok",
+          "exchange": "XNAS",
+          "tvSymbol": "NASDAQ:OLOX",
+          "newsSummary": null,
+          "bullFactors": [],
+          "bearFactors": [],
+          "setupGrade": null
+        },
+        {
+          "sym": "TOPP",
+          "hod": 144,
+          "hodExact": 144.87,
+          "news": [
+            "Form 8-K"
+          ],
+          "tag": "SYMPATHY",
+          "name": "Toppoint Holdings Inc.",
+          "sector": "Industrials",
+          "country": "US",
+          "floatM": 4.16,
+          "floatTier": "Micro",
+          "floatSrc": "FP",
+          "fp": {
+            "hqCountry": "United States",
+            "hqCode": "US",
+            "incCountry": "United States",
+            "incCode": "US",
+            "shares": 4940000,
+            "sharesAsOf": "2026-11-23",
+            "float": 4160000,
+            "floatReliable": true,
+            "canSellNow": true,
+            "canSellHow": [
+              "resale"
+            ],
+            "canSellLine": "Universal shelf S-3 ($300M) ($1.28M left). Up to about $1.28M over the next 12 months.",
+            "otherDilution": null,
+            "pendingRegs": 0,
+            "dilutionRisk": "Low",
+            "ratings": {
+              "offering": "Medium",
+              "overhead": "Low",
+              "historical": "Medium",
+              "cash": "Low"
+            },
+            "cashUsd": 4766190,
+            "netCashUsd": 3828583,
+            "cashAsOf": "2026-09-30",
+            "runwayMonths": 60.1,
+            "splits": [
+              {
+                "ratio": 5,
+                "direction": "reverse",
+                "effective": "2026-11-23"
+              }
+            ],
+            "deficiencyNotice": "2026-11-12",
+            "page": null,
+            "built": "2026-12-12 06:06 ET"
+          },
+          "marketCap": "$5M",
+          "riskBadges": [
+            "Float 4.16M"
+          ],
+          "sections": [
+            {
+              "title": "Why it ran",
+              "emoji": null,
+              "bullets": [
+                "No direct catalyst — sector/sympathy driven"
+              ],
+              "prose": null
+            }
+          ],
+          "reasons": [
+            "No direct catalyst — sector/sympathy driven"
+          ],
+          "insights": [],
+          "jmtNotes": [],
+          "tldr": [],
+          "prevClose": 0.4288,
+          "open": 0.66,
+          "gapPct": 53.92,
+          "time": "regular session",
+          "session": "after-hours",
+          "high": 1.05,
+          "hodTimeExact": "10:00 PM ET",
+          "close": 0.92,
+          "fade": 12,
+          "fadeExact": 12.38,
+          "vwap": 0.8178,
+          "vsVwap": "above",
+          "pmHigh": null,
+          "volRaw": "133.7M",
+          "volDollar": 109317519,
+          "relVol": 5.3,
+          "avgVolM": 25.1,
+          "ssr": false,
+          "reverseSplit": "5:1",
+          "newsHeadlines": [
+            "Form 8-K"
+          ],
+          "newsItems": [
+            {
+              "title": "Form 8-K",
+              "url": "https://www.sec.gov/Archives/edgar/data/1960847/000121390026128077/ea0314863-8k_toppoint.htm",
+              "publisher": "SEC EDGAR",
+              "published_utc": "2026-12-09T21:00:00Z",
+              "source_type": "SEC",
+              "form": "8-K",
+              "rel": "before"
+            }
+          ],
+          "newsStatus": "ok",
+          "themes": [],
+          "themeStatus": "none",
+          "exchange": "XASE",
+          "tvSymbol": "AMEX:TOPP",
+          "newsSummary": null,
+          "bullFactors": [],
+          "bearFactors": [],
+          "setupGrade": null
+        },
+        {
+          "sym": "JUNS",
+          "hod": 139,
+          "hodExact": 139.51,
+          "news": [],
+          "tag": "NO-NEWS",
+          "name": "Jupiter Neurosciences, Inc. Common Stock",
+          "sector": "Healthcare",
+          "country": "US",
+          "floatM": 1.12,
+          "floatTier": "Micro",
+          "floatSrc": "FP",
+          "fp": {
+            "hqCountry": "United States",
+            "hqCode": "US",
+            "incCountry": "United States",
+            "incCode": "US",
+            "shares": 1318521,
+            "sharesAsOf": "2026-11-16",
+            "float": 1115690,
+            "floatReliable": true,
+            "canSellNow": false,
+            "canSellHow": [
+              "resale"
+            ],
+            "canSellLine": "Not today: S-3 shelf 333-295085 is effective, but the baby-shelf limit allows $0 now; room starts coming back May 21, 2027.",
+            "otherDilution": "A private placement needs no registration",
+            "pendingRegs": 1,
+            "dilutionRisk": "High",
+            "ratings": {
+              "offering": "Low",
+              "overhead": "High",
+              "historical": "High",
+              "cash": "High"
+            },
+            "cashUsd": 300623,
+            "netCashUsd": -1644368,
+            "cashAsOf": "2026-09-30",
+            "runwayMonths": -2,
+            "splits": [
+              {
+                "ratio": 75,
+                "direction": "reverse",
+                "effective": "2026-08-07"
+              }
+            ],
+            "deficiencyNotice": "2026-02-27",
+            "page": null,
+            "built": "2026-12-12 06:06 ET"
+          },
+          "marketCap": "$2M",
+          "riskBadges": [
+            "Float 1.12M"
+          ],
+          "sections": [
+            {
+              "title": "Why it ran",
+              "emoji": null,
+              "bullets": [
+                "No filings or news catalyst — social-driven",
+                "Float 1.12M + RelVol 19.5x"
+              ],
+              "prose": null
+            }
+          ],
+          "reasons": [
+            "No filings or news catalyst — social-driven",
+            "Float 1.12M + RelVol 19.5x"
+          ],
+          "insights": [],
+          "jmtNotes": [],
+          "tldr": [],
+          "prevClose": 0.572,
+          "open": 0.58,
+          "gapPct": 1.4,
+          "time": "regular session",
+          "session": "afternoon",
+          "high": 1.37,
+          "hodTimeExact": "01:18 PM ET",
+          "close": 1.2,
+          "fade": 12,
+          "fadeExact": 12.41,
+          "vwap": 1.0686,
+          "vsVwap": "above",
+          "pmHigh": 0.6513,
+          "volRaw": "38.8M",
+          "volDollar": 41475355,
+          "relVol": 19.5,
+          "avgVolM": 2.0,
+          "ssr": false,
+          "reverseSplit": null,
+          "newsHeadlines": [],
+          "newsItems": [],
+          "newsStatus": "none",
+          "themes": [],
+          "themeStatus": "nonews",
+          "exchange": "XNAS",
+          "tvSymbol": "NASDAQ:JUNS",
+          "newsSummary": null,
+          "bullFactors": [],
+          "bearFactors": [],
+          "setupGrade": null
+        },
+        {
+          "sym": "PDC",
+          "hod": 133,
+          "hodExact": 133.78,
+          "news": [
+            "Perpetuals.com Makes Kronos X Exchange Platform Quantum-Ready and Opens It to Agentic AI",
+            "Perpetuals.com and Compute Desk Bring Benchmark-Settled GPU Compute Futures to an EU-Regulated Trading Venue",
+            "Perpetuals Technology Powers First Compute Futures Market on an EU-Regulated Trading Venue"
+          ],
+          "tag": "SYMPATHY",
+          "name": "Perpetuals.com Ltd American Depositary Shares",
+          "sector": "Technology",
+          "country": "JP",
+          "floatM": 31.18,
+          "floatTier": "Thick",
+          "floatSrc": "FP",
+          "fp": {
+            "hqCountry": "Japan",
+            "hqCode": "JP",
+            "incCountry": "Japan",
+            "incCode": "JP",
+            "shares": 40570692,
+            "sharesAsOf": "2026-09-15",
+            "float": 31179673,
+            "floatReliable": true,
+            "canSellNow": false,
+            "canSellHow": [],
+            "canSellLine": "Not today. Nothing registered is effective or pending.",
+            "otherDilution": "3.40M warrant ADSs can be exercised now (pre-funded)",
+            "pendingRegs": 0,
+            "dilutionRisk": "High",
+            "ratings": {
+              "offering": "Low",
+              "overhead": "High",
+              "historical": "High",
+              "cash": "High"
+            },
+            "cashUsd": 1070239,
+            "netCashUsd": 543002,
+            "cashAsOf": "2026-04-30",
+            "runwayMonths": 2.5,
+            "splits": [],
+            "deficiencyNotice": null,
+            "page": null,
+            "built": "2026-12-12 06:06 ET"
+          },
+          "marketCap": "$32M",
+          "riskBadges": [],
+          "sections": [
+            {
+              "title": "Why it ran",
+              "emoji": null,
+              "bullets": [
+                "No direct catalyst — sector/sympathy driven"
+              ],
+              "prose": null
+            }
+          ],
+          "reasons": [
+            "No direct catalyst — sector/sympathy driven"
+          ],
+          "insights": [],
+          "jmtNotes": [],
+          "tldr": [],
+          "prevClose": 0.4269,
+          "open": 0.655,
+          "gapPct": 53.43,
+          "time": "regular session",
+          "session": "morning",
+          "high": 0.998,
+          "hodTimeExact": "11:55 AM ET",
+          "close": 0.7901,
+          "fade": 20,
+          "fadeExact": 20.83,
+          "vwap": 0.7925,
+          "vsVwap": "below",
+          "pmHigh": 0.7759,
+          "volRaw": "185.6M",
+          "volDollar": 147118495,
+          "relVol": 17.5,
+          "avgVolM": 10.6,
+          "ssr": false,
+          "reverseSplit": null,
+          "newsHeadlines": [
+            "Perpetuals.com Makes Kronos X Exchange Platform Quantum-Ready and Opens It to Agentic AI",
+            "Perpetuals.com and Compute Desk Bring Benchmark-Settled GPU Compute Futures to an EU-Regulated Trading Venue",
+            "Perpetuals Technology Powers First Compute Futures Market on an EU-Regulated Trading Venue"
+          ],
+          "newsItems": [
+            {
+              "title": "Perpetuals.com Makes Kronos X Exchange Platform Quantum-Ready and Opens It to Agentic AI",
+              "url": "https://www.stocktitan.net/news/PDC/perpetuals-com-makes-kronos-x-exchange-platform-quantum-ready-and-tk8mbl3phczz.html",
+              "publisher": "StockTitan",
+              "published_utc": "2026-12-10T11:30:00Z",
+              "source_type": "PR",
+              "rel": "before"
+            },
+            {
+              "title": "Perpetuals.com and Compute Desk Bring Benchmark-Settled GPU Compute Futures to an EU-Regulated Trading Venue",
+              "url": "https://www.stocktitan.net/news/PDC/perpetuals-com-and-compute-desk-bring-benchmark-settled-gpu-compute-wvvg9ap6vqru.html",
+              "publisher": "StockTitan",
+              "published_utc": "2026-12-03T21:00:00Z",
+              "source_type": "PR",
+              "rel": "before"
+            },
+            {
+              "title": "Perpetuals Technology Powers First Compute Futures Market on an EU-Regulated Trading Venue",
+              "url": "https://www.stocktitan.net/news/PDC/perpetuals-technology-powers-first-compute-futures-market-on-an-eu-a74j83exrap7.html",
+              "publisher": "StockTitan",
+              "published_utc": "2026-12-03T11:30:00Z",
+              "source_type": "PR",
+              "rel": "before"
+            }
+          ],
+          "newsStatus": "ok",
+          "themes": [
+            {
+              "theme": "Quantum",
+              "confidence": 0.85,
+              "uncertain": false
+            },
+            {
+              "theme": "AI",
+              "confidence": 0.75,
+              "uncertain": false
+            }
+          ],
+          "themeStatus": "ok",
+          "exchange": "XNAS",
+          "tvSymbol": "NASDAQ:PDC",
+          "newsSummary": null,
+          "bullFactors": [],
+          "bearFactors": [],
+          "setupGrade": null
+        },
+        {
+          "sym": "AURE",
+          "hod": 95,
+          "hodExact": 95.48,
+          "news": [
+            "Aurelion Inc. Schedules Extraordinary General Meeting on December 22, 2026 to Authorize Potential Share Consolidation",
+            "Form 6-K",
+            "Antalpha Reports Third Quarter 2026 Results",
+            "Aurelion Reports Fourth Quarter and Fiscal Year 2026 Financial Results",
+            "Aurelion Announces Up to US$4 Million Share Repurchase Program",
+            "Aurelion Provides Risk Management Technology for XAUE and DCS Co-Branded Card"
+          ],
+          "tag": "SHARE-BUYBACK",
+          "name": "Aurelion Inc. Class A Ordinary Shares",
+          "sector": "Technology",
+          "country": "HK",
+          "floatM": 722.1,
+          "floatTier": "Mega Thick",
+          "floatSrc": "AE",
+          "fp": {
+            "hqCountry": "Hong Kong",
+            "hqCode": "HK",
+            "incCountry": "Cayman Islands",
+            "incCode": "KY",
+            "shares": 34664562,
+            "sharesAsOf": "2026-09-30",
+            "float": 10853047,
+            "floatReliable": false,
+            "canSellNow": true,
+            "canSellHow": [],
+            "canSellLine": "Cantor et al. ATM ($500.00M left) (sells under shelf 333-290953, not on top of it); Universal shelf (primary) in same F-3 ($10.05M left). Up to about $10.05M over the next 12 months (the ATM sells under shelf 333-290953, not on top).",
+            "otherDilution": "2.22M warrant shares can be exercised now (pre-funded)",
+            "pendingRegs": 0,
+            "dilutionRisk": "High",
+            "ratings": {
+              "offering": "Medium",
+              "overhead": "High",
+              "historical": "High",
+              "cash": "High"
+            },
+            "cashUsd": 670867,
+            "netCashUsd": 1781203,
+            "cashAsOf": "2026-09-30",
+            "runwayMonths": 3.1,
+            "splits": [
+              {
+                "ratio": 10,
+                "direction": "reverse",
+                "effective": "2026-02-19"
+              }
+            ],
+            "deficiencyNotice": null,
+            "page": null,
+            "built": "2026-12-12 06:06 ET"
+          },
+          "marketCap": "$26M",
+          "riskBadges": [],
+          "sections": [
+            {
+              "title": "Why it ran",
+              "emoji": null,
+              "bullets": [
+                "No direct catalyst — sector/sympathy driven"
+              ],
+              "prose": null
+            }
+          ],
+          "reasons": [
+            "No direct catalyst — sector/sympathy driven"
+          ],
+          "insights": [],
+          "jmtNotes": [],
+          "tldr": [],
+          "prevClose": 0.4558,
+          "open": 0.45,
+          "gapPct": -1.27,
+          "time": "regular session",
+          "session": "afternoon",
+          "high": 0.891,
+          "hodTimeExact": "02:33 PM ET",
+          "close": 0.7639,
+          "fade": 14,
+          "fadeExact": 14.26,
+          "vwap": 0.7019,
+          "vsVwap": "above",
+          "pmHigh": 0.4902,
+          "volRaw": "7.5M",
+          "volDollar": 5236432,
+          "relVol": 6.9,
+          "avgVolM": 1.1,
+          "ssr": false,
+          "reverseSplit": null,
+          "newsHeadlines": [
+            "Aurelion Inc. Schedules Extraordinary General Meeting on December 22, 2026 to Authorize Potential Share Consolidation",
+            "Form 6-K",
+            "Antalpha Reports Third Quarter 2026 Results",
+            "Aurelion Reports Fourth Quarter and Fiscal Year 2026 Financial Results",
+            "Aurelion Announces Up to US$4 Million Share Repurchase Program",
+            "Aurelion Provides Risk Management Technology for XAUE and DCS Co-Branded Card"
+          ],
+          "newsItems": [
+            {
+              "title": "Aurelion Inc. Schedules Extraordinary General Meeting on December 22, 2026 to Authorize Potential Share Consolidation",
+              "url": "https://www.stocktitan.net/news/AURE/aurelion-inc-schedules-extraordinary-general-meeting-on-december-22-r05lbfx237nd.html",
+              "publisher": "StockTitan",
+              "published_utc": "2026-12-11T14:00:00Z",
+              "source_type": "PR",
+              "rel": "after"
+            },
+            {
+              "title": "Form 6-K",
+              "url": "https://www.sec.gov/Archives/edgar/data/1765850/000121390026127468/ea0314799-6k_aurelion.htm",
+              "publisher": "SEC EDGAR",
+              "published_utc": "2026-12-08T21:00:00Z",
+              "source_type": "SEC",
+              "form": "6-K",
+              "rel": "before"
+            },
+            {
+              "title": "Antalpha Reports Third Quarter 2026 Results",
+              "url": "https://www.stocktitan.net/news/ANTA/antalpha-reports-third-quarter-2026-m34h86z1d06p.html",
+              "publisher": "StockTitan",
+              "published_utc": "2026-12-08T12:31:00Z",
+              "source_type": "PR",
+              "rel": "before"
+            },
+            {
+              "title": "Aurelion Reports Fourth Quarter and Fiscal Year 2026 Financial Results",
+              "url": "https://www.stocktitan.net/news/AURE/aurelion-reports-fourth-quarter-and-fiscal-year-2026-financial-nsxj5j159cr7.html",
+              "publisher": "StockTitan",
+              "published_utc": "2026-12-08T11:53:00Z",
+              "source_type": "PR",
+              "rel": "before"
+            },
+            {
+              "title": "Aurelion Announces Up to US$4 Million Share Repurchase Program",
+              "url": "https://www.stocktitan.net/news/AURE/aurelion-announces-up-to-us-4-million-share-repurchase-ep9a3p4ljavg.html",
+              "publisher": "StockTitan",
+              "published_utc": "2026-12-08T11:30:00Z",
+              "source_type": "PR",
+              "rel": "before"
+            },
+            {
+              "title": "Aurelion Provides Risk Management Technology for XAUE and DCS Co-Branded Card",
+              "url": "https://www.stocktitan.net/news/AURE/aurelion-provides-risk-management-technology-for-xaue-and-dcs-co-poxe7gs9uja6.html",
+              "publisher": "StockTitan",
+              "published_utc": "2026-12-08T11:00:00Z",
+              "source_type": "PR",
+              "rel": "before"
+            }
+          ],
+          "newsStatus": "ok",
+          "themes": [
+            {
+              "theme": "Fintech/Payments",
+              "confidence": 0.6,
+              "uncertain": false
+            }
+          ],
+          "themeStatus": "ok",
+          "exchange": "XNAS",
+          "tvSymbol": "NASDAQ:AURE",
+          "newsSummary": null,
+          "bullFactors": [],
+          "bearFactors": [],
+          "setupGrade": null
+        },
+        {
+          "sym": "ICCM",
+          "hod": 83,
+          "hodExact": 83.17,
+          "news": [
+            "IceCure Medical to Present Its ProSense® Cryoablation Technology and Commercial Activities at A.G.P. Emerging Medical Technology Virtual Showcase",
+            "Form 6-K",
+            "IceCure Medical Announces a Warrant Inducement Transaction for $3.7 Million in Gross Proceeds",
+            "IceCure Reports New Clinical Data from Phase III Breast Cancer Cryoablation Trial Presented at RSNA 2026: 100% Technical Success, No Tumor Recurrences Observed",
+            "IceCure's ProSense® Cited in U.S. Report on Breast Cancer Cryoablation at Mayo Clinic Jacksonville",
+            "IceCure Reports 131% Year-Over-Year Growth in Active U.S. Commercial Install Base, Accelerating from 70% Growth Reported Five Months Earlier"
+          ],
+          "tag": "PHASE-3",
+          "name": "IceCure Medical Ltd. Ordinary Shares",
+          "sector": "Healthcare",
+          "country": "IL",
+          "floatM": 4.44,
+          "floatTier": "Micro",
+          "floatSrc": "FP",
+          "fp": {
+            "hqCountry": "Israel",
+            "hqCode": "IL",
+            "incCountry": "Israel",
+            "incCode": "IL",
+            "shares": 5563265,
+            "sharesAsOf": "2026-09-30",
+            "float": 4442157,
+            "floatReliable": true,
+            "canSellNow": false,
+            "canSellHow": [],
+            "canSellLine": "The Mar 27, 2026 sale leaves the 12-month window Mar 27, 2027, but the sales after it still use the limit, so no room comes back that day.",
+            "otherDilution": "630.3K warrant shares can be exercised now (pre-funded)",
+            "pendingRegs": 0,
+            "dilutionRisk": "High",
+            "ratings": {
+              "offering": "Low",
+              "overhead": "High",
+              "historical": "High",
+              "cash": "High"
+            },
+            "cashUsd": 8220000,
+            "netCashUsd": 6530067,
+            "cashAsOf": "2026-09-30",
+            "runwayMonths": 5,
+            "splits": [
+              {
+                "ratio": 30,
+                "direction": "reverse",
+                "effective": "2026-06-04"
+              }
+            ],
+            "deficiencyNotice": null,
+            "page": null,
+            "built": "2026-12-12 06:06 ET"
+          },
+          "marketCap": "$6M",
+          "riskBadges": [
+            "Float 4.44M"
+          ],
+          "sections": [
+            {
+              "title": "Why it ran",
+              "emoji": null,
+              "bullets": [
+                "Material news catalyst from credible publisher",
+                "Clean capital structure — no active ATM/shelf/ITM warrants"
+              ],
+              "prose": null
+            }
+          ],
+          "reasons": [
+            "Material news catalyst from credible publisher",
+            "Clean capital structure — no active ATM/shelf/ITM warrants"
+          ],
+          "insights": [],
+          "jmtNotes": [],
+          "tldr": [],
+          "prevClose": 1.01,
+          "open": 1.83,
+          "gapPct": 81.19,
+          "time": "regular session",
+          "session": "morning",
+          "high": 1.85,
+          "hodTimeExact": "10:28 AM ET",
+          "close": 1.06,
+          "fade": 42,
+          "fadeExact": 42.7,
+          "vwap": 1.5192,
+          "vsVwap": "below",
+          "pmHigh": 1.26,
+          "volRaw": "78.0M",
+          "volDollar": 118509820,
+          "relVol": 15.2,
+          "avgVolM": 5.1,
+          "ssr": false,
+          "reverseSplit": null,
+          "newsHeadlines": [
+            "IceCure Medical to Present Its ProSense® Cryoablation Technology and Commercial Activities at A.G.P. Emerging Medical Technology Virtual Showcase",
+            "Form 6-K",
+            "IceCure Medical Announces a Warrant Inducement Transaction for $3.7 Million in Gross Proceeds",
+            "IceCure Reports New Clinical Data from Phase III Breast Cancer Cryoablation Trial Presented at RSNA 2026: 100% Technical Success, No Tumor Recurrences Observed",
+            "IceCure's ProSense® Cited in U.S. Report on Breast Cancer Cryoablation at Mayo Clinic Jacksonville",
+            "IceCure Reports 131% Year-Over-Year Growth in Active U.S. Commercial Install Base, Accelerating from 70% Growth Reported Five Months Earlier"
+          ],
+          "newsItems": [
+            {
+              "title": "IceCure Medical to Present Its ProSense® Cryoablation Technology and Commercial Activities at A.G.P. Emerging Medical Technology Virtual Showcase",
+              "url": "https://www.stocktitan.net/news/ICCM/ice-cure-medical-to-present-its-pro-sense-cryoablation-technology-aq29kt8cbb43.html",
+              "publisher": "StockTitan",
+              "published_utc": "2026-12-11T13:30:00Z",
+              "source_type": "PR",
+              "rel": "after"
+            },
+            {
+              "title": "Form 6-K",
+              "url": "https://www.sec.gov/Archives/edgar/data/1584371/000121390026128161/ea0315050-6k_icecure.htm",
+              "publisher": "SEC EDGAR",
+              "published_utc": "2026-12-10T21:00:00Z",
+              "source_type": "SEC",
+              "form": "6-K",
+              "rel": "after"
+            },
+            {
+              "title": "IceCure Medical Announces a Warrant Inducement Transaction for $3.7 Million in Gross Proceeds",
+              "url": "https://www.stocktitan.net/news/ICCM/ice-cure-medical-announces-a-warrant-inducement-transaction-for-3-7-5tqn449ouek5.html",
+              "publisher": "StockTitan",
+              "published_utc": "2026-12-10T17:40:00Z",
+              "source_type": "PR",
+              "rel": "after"
+            },
+            {
+              "title": "IceCure Reports New Clinical Data from Phase III Breast Cancer Cryoablation Trial Presented at RSNA 2026: 100% Technical Success, No Tumor Recurrences Observed",
+              "url": "https://www.stocktitan.net/news/ICCM/ice-cure-reports-new-clinical-data-from-phase-iii-breast-cancer-t3gqxx0xwweg.html",
+              "publisher": "StockTitan",
+              "published_utc": "2026-12-10T13:25:00Z",
+              "source_type": "PR",
+              "rel": "before"
+            },
+            {
+              "title": "IceCure's ProSense® Cited in U.S. Report on Breast Cancer Cryoablation at Mayo Clinic Jacksonville",
+              "url": "https://www.stocktitan.net/news/ICCM/ice-cure-s-pro-sense-cited-in-u-s-report-on-breast-cancer-f7l1hv5arws9.html",
+              "publisher": "StockTitan",
+              "published_utc": "2026-12-08T13:15:00Z",
+              "source_type": "PR",
+              "rel": "before"
+            },
+            {
+              "title": "IceCure Reports 131% Year-Over-Year Growth in Active U.S. Commercial Install Base, Accelerating from 70% Growth Reported Five Months Earlier",
+              "url": "https://www.stocktitan.net/news/ICCM/ice-cure-reports-131-year-over-year-growth-in-active-u-s-commercial-tt65f3xjc7cb.html",
+              "publisher": "StockTitan",
+              "published_utc": "2026-12-07T13:20:00Z",
+              "source_type": "PR",
+              "rel": "before"
+            }
+          ],
+          "newsStatus": "ok",
+          "themes": [
+            {
+              "theme": "Biotech-Clinical",
+              "confidence": 0.95,
+              "uncertain": false
+            },
+            {
+              "theme": "Medical Device",
+              "confidence": 0.85,
+              "uncertain": false
+            }
+          ],
+          "themeStatus": "ok",
+          "exchange": "XNAS",
+          "tvSymbol": "NASDAQ:ICCM",
+          "newsSummary": null,
+          "bullFactors": [],
+          "bearFactors": [],
+          "setupGrade": null
+        },
+        {
+          "sym": "YDKG",
+          "hod": 82,
+          "hodExact": 82.14,
+          "news": [],
+          "tag": "NO-NEWS",
+          "name": "Yueda Digital Holding Class A Ordinary Share",
+          "sector": "Unknown",
+          "country": "US",
+          "floatM": 5.46,
+          "floatTier": "Low",
+          "floatSrc": "FP",
+          "fp": {
+            "hqCountry": "United States",
+            "hqCode": "US",
+            "incCountry": "Cayman Islands",
+            "incCode": "KY",
+            "shares": 5529189,
+            "sharesAsOf": "2026-06-30",
+            "float": 5459088,
+            "floatReliable": true,
+            "canSellNow": true,
+            "canSellHow": [
+              "shelf",
+              "resale"
+            ],
+            "canSellLine": "F-3 shelf 333-279318 ($1.89M left). Up to about $1.89M over the next 12 months.",
+            "otherDilution": null,
+            "pendingRegs": 0,
+            "dilutionRisk": "Medium",
+            "ratings": {
+              "offering": "Medium",
+              "overhead": "Low",
+              "historical": "High",
+              "cash": "High"
+            },
+            "cashUsd": 101000,
+            "netCashUsd": -1172733,
+            "cashAsOf": "2026-06-30",
+            "runwayMonths": -5,
+            "splits": [
+              {
+                "ratio": 100,
+                "direction": "reverse",
+                "effective": "2025-11-14"
+              }
+            ],
+            "deficiencyNotice": "2026-08-25",
+            "page": null,
+            "built": "2026-12-12 06:06 ET"
+          },
+          "marketCap": "$4M",
+          "riskBadges": [
+            "Float 5.46M"
+          ],
+          "sections": [
+            {
+              "title": "Why it ran",
+              "emoji": null,
+              "bullets": [
+                "No filings or news catalyst — social-driven",
+                "Float 5.46M + RelVol 18.7x"
+              ],
+              "prose": null
+            }
+          ],
+          "reasons": [
+            "No filings or news catalyst — social-driven",
+            "Float 5.46M + RelVol 18.7x"
+          ],
+          "insights": [],
+          "jmtNotes": [],
+          "tldr": [],
+          "prevClose": 0.435,
+          "open": 0.45,
+          "gapPct": 3.45,
+          "time": "regular session",
+          "session": "after-hours",
+          "high": 0.7923,
+          "hodTimeExact": "06:59 PM ET",
+          "close": 0.65,
+          "fade": 17,
+          "fadeExact": 17.96,
+          "vwap": 0.6546,
+          "vsVwap": "below",
+          "pmHigh": 0.463,
+          "volRaw": "8.8M",
+          "volDollar": 5782225,
+          "relVol": 18.7,
+          "avgVolM": 0.5,
+          "ssr": false,
+          "reverseSplit": null,
+          "newsHeadlines": [],
+          "newsItems": [],
+          "newsStatus": "none",
+          "themes": [],
+          "themeStatus": "nonews",
+          "exchange": "XNAS",
+          "tvSymbol": "NASDAQ:YDKG",
+          "newsSummary": null,
+          "bullFactors": [],
+          "bearFactors": [],
+          "setupGrade": null
+        },
+        {
+          "sym": "JZ",
+          "hod": 81,
+          "hodExact": 81.82,
+          "news": [],
+          "tag": "NO-NEWS",
+          "name": "Jianzhi Education Technology Group Company Limited American Depositary Shares",
+          "sector": "Technology",
+          "country": "CN",
+          "floatM": 722.1,
+          "floatTier": "Mega Thick",
+          "floatSrc": "AE",
+          "fp": {
+            "hqCountry": "China",
+            "hqCode": "CN",
+            "incCountry": "Cayman Islands",
+            "incCode": "KY",
+            "shares": 25880172800,
+            "sharesAsOf": "2026-08-14",
+            "float": 25880172800,
+            "floatReliable": false,
+            "canSellNow": true,
+            "canSellHow": [
+              "shelf"
+            ],
+            "canSellLine": "F-3 shelf 333-283260 (primary) ($3.51M left). Up to about $3.51M over the next 12 months.",
+            "otherDilution": null,
+            "pendingRegs": 0,
+            "dilutionRisk": "Medium",
+            "ratings": {
+              "offering": "Medium",
+              "overhead": "Low",
+              "historical": "High",
+              "cash": "Medium"
+            },
+            "cashUsd": 3289598,
+            "netCashUsd": 5865923,
+            "cashAsOf": "2026-06-30",
+            "runwayMonths": 11.4,
+            "splits": [],
+            "deficiencyNotice": null,
+            "page": null,
+            "built": "2026-12-12 06:06 ET"
+          },
+          "marketCap": "$56.0B",
+          "riskBadges": [],
+          "sections": [
+            {
+              "title": "Why it ran",
+              "emoji": null,
+              "bullets": [
+                "No direct catalyst — sector/sympathy driven"
+              ],
+              "prose": null
+            }
+          ],
+          "reasons": [
+            "No direct catalyst — sector/sympathy driven"
+          ],
+          "insights": [],
+          "jmtNotes": [],
+          "tldr": [],
+          "prevClose": 1.32,
+          "open": 1.34,
+          "gapPct": 1.52,
+          "time": "regular session",
+          "session": "after-hours",
+          "high": 2.4,
+          "hodTimeExact": "07:54 PM ET",
+          "close": 2.165,
+          "fade": 9,
+          "fadeExact": 9.79,
+          "vwap": 2.0854,
+          "vsVwap": "above",
+          "pmHigh": 1.32,
+          "volRaw": "7.6M",
+          "volDollar": 15782109,
+          "relVol": 4.5,
+          "avgVolM": 1.7,
+          "ssr": false,
+          "reverseSplit": null,
+          "newsHeadlines": [],
+          "newsItems": [],
+          "newsStatus": "none",
+          "themes": [
+            {
+              "theme": "China Rig",
+              "confidence": 0.85,
+              "uncertain": false
+            }
+          ],
+          "themeStatus": "ok",
+          "exchange": "XNAS",
+          "tvSymbol": "NASDAQ:JZ",
+          "newsSummary": null,
+          "bullFactors": [],
+          "bearFactors": [],
+          "setupGrade": null
+        }
+      ],
+      "hod": 768,
+      "fade": 19,
+      "hodTime": "regular session",
+      "theme": "Hot Tape",
+      "note": "YSXT led +768.09% (27% fade). 6/10 held <20% fade. news: CNEY — \"CN Energy Group Announces Subsidiary's Signing of Activated Carbon Supply Contract\".",
+      "aiSummary": null
+    },
     {
       "date": "2026-12-09",
       "runners": [

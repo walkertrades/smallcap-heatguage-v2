@@ -23,6 +23,18 @@
    ],
    "source": "FirstPrint",
    "asOf": "2026-12-09"
+  },
+  "2026-12-10": {
+   "supply": "CNEY can sell about $7.2M on its shelf; OLOX cannot, with nothing registered effective or pending. YSXT has $14.9M of shelf room and PDC none; CNEY and PDC each have about 3 months of cash.",
+   "watch": "CNEY has a Nasdaq bid-price deficiency notice with a Jan 12, 2027 deadline and 3 reverse splits in 3 years. No name has a pending registration; YSXT has the least overhead supply, with no registered warrants or convertibles.",
+   "tickers": [
+    "CNEY",
+    "OLOX",
+    "PDC",
+    "YSXT"
+   ],
+   "source": "FirstPrint",
+   "asOf": "2026-12-12"
   }
  }
 }
