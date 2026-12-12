@@ -1,7 +1,7 @@
 {
   "schema": "heat-gauge.v1",
-  "exportedAt": "2026-12-12T19:26:08.983100Z",
-  "count": 10448,
+  "exportedAt": "2026-12-12T19:35:04.216291Z",
+  "count": 10458,
   "thresholds": {
     "hodHot": 150,
     "hodNeutralLo": 100,
@@ -9,6 +9,1336 @@
     "fadeCold": 40
   },
   "entries": [
+    {
+      "date": "2026-12-11",
+      "runners": [
+        {
+          "sym": "YSXT",
+          "hod": 347,
+          "hodExact": 347.31,
+          "news": [],
+          "tag": "NO-NEWS",
+          "name": "YSX Tech. Co., Ltd Class A Ordinary Shares",
+          "sector": "Unknown",
+          "country": "CN",
+          "floatM": 17.41,
+          "floatTier": "Mid",
+          "floatSrc": "FP",
+          "fp": {
+            "hqCountry": "China",
+            "hqCode": "CN",
+            "incCountry": "Cayman Islands",
+            "incCode": "KY",
+            "shares": 31882500,
+            "sharesAsOf": "2026-09-30",
+            "float": 17412682,
+            "floatReliable": true,
+            "canSellNow": true,
+            "canSellHow": [
+              "shelf"
+            ],
+            "canSellLine": "Form F-3 universal shelf (primary, company offering) ($14.93M left). Up to about $14.93M over the next 12 months.",
+            "otherDilution": null,
+            "pendingRegs": 0,
+            "dilutionRisk": "Low",
+            "ratings": {
+              "offering": "Medium",
+              "overhead": "Low",
+              "historical": "Low",
+              "cash": "Low"
+            },
+            "cashUsd": 5889033,
+            "netCashUsd": -242630,
+            "cashAsOf": "2026-03-31",
+            "runwayMonths": 26.7,
+            "splits": [],
+            "deficiencyNotice": null,
+            "page": null,
+            "built": "2026-12-12 06:06 ET"
+          },
+          "marketCap": "$94M",
+          "riskBadges": [],
+          "sections": [
+            {
+              "title": "Why it ran",
+              "emoji": null,
+              "bullets": [
+                "No direct catalyst — sector/sympathy driven"
+              ],
+              "prose": null
+            }
+          ],
+          "reasons": [
+            "No direct catalyst — sector/sympathy driven"
+          ],
+          "insights": [],
+          "jmtNotes": [],
+          "tldr": [],
+          "prevClose": 3.34,
+          "open": 4.3,
+          "gapPct": 28.74,
+          "time": "regular session",
+          "session": "after-hours",
+          "high": 14.94,
+          "hodTimeExact": "10:00 PM ET",
+          "close": 2.96,
+          "fade": 80,
+          "fadeExact": 80.19,
+          "vwap": 7.5992,
+          "vsVwap": "below",
+          "pmHigh": null,
+          "volRaw": "66.8M",
+          "volDollar": 507755465,
+          "relVol": 11.7,
+          "avgVolM": 5.7,
+          "ssr": false,
+          "reverseSplit": null,
+          "newsHeadlines": [],
+          "newsItems": [],
+          "newsStatus": "none",
+          "themes": [
+            {
+              "theme": "China Rig",
+              "confidence": 0.85,
+              "uncertain": false
+            }
+          ],
+          "themeStatus": "ok",
+          "exchange": "XNAS",
+          "tvSymbol": "NASDAQ:YSXT",
+          "newsSummary": null,
+          "bullFactors": [],
+          "bearFactors": [],
+          "setupGrade": null
+        },
+        {
+          "sym": "GNLN",
+          "hod": 258,
+          "hodExact": 258.76,
+          "news": [
+            "Form 8-K",
+            "Greenlane Announces Review of Strategic Alternatives"
+          ],
+          "tag": "ACQUISITION",
+          "name": "Greenlane Holdings, Inc. Class A Common Stock",
+          "sector": "Consumer Defensive",
+          "country": "US",
+          "floatM": 0.91,
+          "floatTier": "Nano",
+          "floatSrc": "FP",
+          "fp": {
+            "hqCountry": "United States",
+            "hqCode": "US",
+            "incCountry": "United States",
+            "incCode": "US",
+            "shares": 1073464,
+            "sharesAsOf": "2026-11-20",
+            "float": 913964,
+            "floatReliable": true,
+            "canSellNow": true,
+            "canSellHow": [
+              "atm",
+              "resale"
+            ],
+            "canSellLine": "Yorkville ATM ($5.36M left) (sells under shelf 333-290085, not on top of it); S-3 universal shelf ($862K left). Up to about $862K over the next 12 months (the ATM sells under shelf 333-290085, not on top).",
+            "otherDilution": null,
+            "pendingRegs": 0,
+            "dilutionRisk": "Medium",
+            "ratings": {
+              "offering": "Low",
+              "overhead": "High",
+              "historical": "High",
+              "cash": "Low"
+            },
+            "cashUsd": 31012000,
+            "netCashUsd": 28396800,
+            "cashAsOf": "2026-09-30",
+            "runwayMonths": 26.1,
+            "splits": [
+              {
+                "ratio": 8,
+                "direction": "reverse",
+                "effective": "2026-04-06"
+              },
+              {
+                "ratio": 750,
+                "direction": "reverse",
+                "effective": "2025-06-27"
+              },
+              {
+                "ratio": 11,
+                "direction": "reverse",
+                "effective": "2024-08-05"
+              },
+              {
+                "ratio": 10,
+                "direction": "reverse",
+                "effective": "2023-06-05"
+              },
+              {
+                "ratio": 20,
+                "direction": "reverse",
+                "effective": "2022-08-09"
+              }
+            ],
+            "deficiencyNotice": "2026-03-30",
+            "page": null,
+            "built": "2026-12-12 06:06 ET"
+          },
+          "marketCap": "$1M",
+          "riskBadges": [
+            "Float 0.91M"
+          ],
+          "sections": [
+            {
+              "title": "Why it ran",
+              "emoji": null,
+              "bullets": [
+                "No direct catalyst — sector/sympathy driven"
+              ],
+              "prose": null
+            }
+          ],
+          "reasons": [
+            "No direct catalyst — sector/sympathy driven"
+          ],
+          "insights": [],
+          "jmtNotes": [],
+          "tldr": [],
+          "prevClose": 0.485,
+          "open": 1.34,
+          "gapPct": 176.29,
+          "time": "regular session",
+          "session": "morning",
+          "high": 1.74,
+          "hodTimeExact": "09:34 AM ET",
+          "close": 1.15,
+          "fade": 33,
+          "fadeExact": 33.91,
+          "vwap": 1.2546,
+          "vsVwap": "below",
+          "pmHigh": 0.471,
+          "volRaw": "114.3M",
+          "volDollar": 143381192,
+          "relVol": 14.6,
+          "avgVolM": 7.8,
+          "ssr": false,
+          "reverseSplit": null,
+          "newsHeadlines": [
+            "Form 8-K",
+            "Greenlane Announces Review of Strategic Alternatives"
+          ],
+          "newsItems": [
+            {
+              "title": "Form 8-K",
+              "url": "https://www.sec.gov/Archives/edgar/data/1743745/000149315226056312/form8-k.htm",
+              "publisher": "SEC EDGAR",
+              "published_utc": "2026-12-11T21:00:00Z",
+              "source_type": "SEC",
+              "form": "8-K",
+              "rel": "after"
+            },
+            {
+              "title": "Greenlane Announces Review of Strategic Alternatives",
+              "url": "https://www.stocktitan.net/news/GNLN/greenlane-announces-review-of-strategic-sc54zxi9bvvf.html",
+              "publisher": "StockTitan",
+              "published_utc": "2026-12-11T13:30:00Z",
+              "source_type": "PR",
+              "rel": "before"
+            }
+          ],
+          "newsStatus": "ok",
+          "themes": [
+            {
+              "theme": "Cannabis",
+              "confidence": 0.85,
+              "uncertain": false
+            }
+          ],
+          "themeStatus": "ok",
+          "exchange": "XNAS",
+          "tvSymbol": "NASDAQ:GNLN",
+          "newsSummary": null,
+          "bullFactors": [],
+          "bearFactors": [],
+          "setupGrade": null
+        },
+        {
+          "sym": "CABO",
+          "hod": 219,
+          "hodExact": 219.73,
+          "news": [
+            "Form 8-K"
+          ],
+          "tag": "SYMPATHY",
+          "name": "Cable One, Inc.",
+          "sector": "Communication Services",
+          "country": "US",
+          "floatM": 5.64,
+          "floatTier": "Low",
+          "floatSrc": "FP",
+          "fp": {
+            "hqCountry": "United States",
+            "hqCode": "US",
+            "incCountry": "United States",
+            "incCode": "US",
+            "shares": 5680440,
+            "sharesAsOf": "2026-10-30",
+            "float": 5636848,
+            "floatReliable": true,
+            "canSellNow": false,
+            "canSellHow": [],
+            "canSellLine": "Not today. Nothing registered is effective or pending.",
+            "otherDilution": null,
+            "pendingRegs": 0,
+            "dilutionRisk": "Low",
+            "ratings": {
+              "offering": "Low",
+              "overhead": "Low",
+              "historical": "Low",
+              "cash": "Low"
+            },
+            "cashUsd": 674751000,
+            "netCashUsd": -2867345000,
+            "cashAsOf": "2026-09-30",
+            "runwayMonths": null,
+            "splits": [],
+            "deficiencyNotice": "2026-11-16",
+            "page": null,
+            "built": "2026-12-12 06:06 ET"
+          },
+          "marketCap": "$22M",
+          "riskBadges": [
+            "Float 5.64M"
+          ],
+          "sections": [
+            {
+              "title": "Why it ran",
+              "emoji": null,
+              "bullets": [
+                "No filings or news catalyst — social-driven",
+                "Float 5.64M + RelVol 16.2x"
+              ],
+              "prose": null
+            }
+          ],
+          "reasons": [
+            "No filings or news catalyst — social-driven",
+            "Float 5.64M + RelVol 16.2x"
+          ],
+          "insights": [],
+          "jmtNotes": [],
+          "tldr": [],
+          "prevClose": 1.47,
+          "open": 1.55,
+          "gapPct": 5.44,
+          "time": "regular session",
+          "session": "after-hours",
+          "high": 4.7,
+          "hodTimeExact": "04:45 PM ET",
+          "close": 3.95,
+          "fade": 15,
+          "fadeExact": 15.96,
+          "vwap": 3.7468,
+          "vsVwap": "above",
+          "pmHigh": 1.69,
+          "volRaw": "55.7M",
+          "volDollar": 208549290,
+          "relVol": 16.2,
+          "avgVolM": 3.4,
+          "ssr": false,
+          "reverseSplit": null,
+          "newsHeadlines": [
+            "Form 8-K"
+          ],
+          "newsItems": [
+            {
+              "title": "Form 8-K",
+              "url": "https://www.sec.gov/Archives/edgar/data/1632127/000095015726001341/form8-k.htm",
+              "publisher": "SEC EDGAR",
+              "published_utc": "2026-12-11T21:00:00Z",
+              "source_type": "SEC",
+              "form": "8-K",
+              "rel": "after"
+            }
+          ],
+          "newsStatus": "ok",
+          "themes": [],
+          "themeStatus": "none",
+          "exchange": "XNYS",
+          "tvSymbol": "NYSE:CABO",
+          "newsSummary": null,
+          "bullFactors": [],
+          "bearFactors": [],
+          "setupGrade": null
+        },
+        {
+          "sym": "RMSG",
+          "hod": 94,
+          "hodExact": 94.36,
+          "news": [
+            "Form 6-K"
+          ],
+          "tag": "NO-NEWS",
+          "name": "Real Messenger Corporation Ordinary Shares",
+          "sector": "Technology",
+          "country": "US",
+          "floatM": 1.44,
+          "floatTier": "Micro",
+          "floatSrc": "FP",
+          "fp": {
+            "hqCountry": "United States",
+            "hqCode": "US",
+            "incCountry": "Cayman Islands",
+            "incCode": "KY",
+            "shares": 16168670,
+            "sharesAsOf": "2026-07-01",
+            "float": 1443435,
+            "floatReliable": true,
+            "canSellNow": false,
+            "canSellHow": [],
+            "canSellLine": "Not today. Nothing registered is effective or pending.",
+            "otherDilution": "638.6K warrant shares can be exercised now (pre-funded)",
+            "pendingRegs": 0,
+            "dilutionRisk": "High",
+            "ratings": {
+              "offering": "Low",
+              "overhead": "High",
+              "historical": "High",
+              "cash": "High"
+            },
+            "cashUsd": 321965,
+            "netCashUsd": 1793562,
+            "cashAsOf": "2026-03-31",
+            "runwayMonths": 6,
+            "splits": [],
+            "deficiencyNotice": "2026-07-22",
+            "page": null,
+            "built": "2026-12-12 06:06 ET"
+          },
+          "marketCap": "$4M",
+          "riskBadges": [
+            "Float 1.44M"
+          ],
+          "sections": [
+            {
+              "title": "Why it ran",
+              "emoji": null,
+              "bullets": [
+                "No direct catalyst — sector/sympathy driven"
+              ],
+              "prose": null
+            }
+          ],
+          "reasons": [
+            "No direct catalyst — sector/sympathy driven"
+          ],
+          "insights": [],
+          "jmtNotes": [],
+          "tldr": [],
+          "prevClose": 0.1739,
+          "open": 0.1735,
+          "gapPct": -0.23,
+          "time": "regular session",
+          "session": "afternoon",
+          "high": 0.338,
+          "hodTimeExact": "02:49 PM ET",
+          "close": 0.259,
+          "fade": 23,
+          "fadeExact": 23.37,
+          "vwap": 0.275,
+          "vsVwap": "below",
+          "pmHigh": 0.18,
+          "volRaw": "98.7M",
+          "volDollar": 27156038,
+          "relVol": 7.4,
+          "avgVolM": 13.4,
+          "ssr": false,
+          "reverseSplit": null,
+          "newsHeadlines": [
+            "Form 6-K"
+          ],
+          "newsItems": [
+            {
+              "title": "Form 6-K",
+              "url": "https://www.sec.gov/Archives/edgar/data/1983324/000149315226055779/form6-k.htm",
+              "publisher": "SEC EDGAR",
+              "published_utc": "2026-12-08T21:00:00Z",
+              "source_type": "SEC",
+              "form": "6-K",
+              "rel": "before"
+            }
+          ],
+          "newsStatus": "ok",
+          "themes": [],
+          "themeStatus": "none",
+          "exchange": "XNAS",
+          "tvSymbol": "NASDAQ:RMSG",
+          "newsSummary": null,
+          "bullFactors": [],
+          "bearFactors": [],
+          "setupGrade": null
+        },
+        {
+          "sym": "OLOX",
+          "hod": 92,
+          "hodExact": 92.27,
+          "news": [
+            "Form 8-K",
+            "Olenox Satisfies Series C Financing Obligations; No Additional Conversions Nor Shares to Be Issued",
+            "Olenox Accelerates Growth with Proposed Transformational Acquisition of Natural Resources Worldwide",
+            "Olenox Surpasses 110 BTC in Cumulative Reported Production as Mining Operations Sustain Improved Performance",
+            "CORRECTION - Olenox Sets Record Date for January 21, 2027 Special Meeting of Stockholders",
+            "Olenox Sets Record Date for Shareholder Meeting"
+          ],
+          "tag": "ACQUISITION",
+          "name": "Olenox Industries Inc. Common Stock",
+          "sector": "Industrials",
+          "country": "US",
+          "floatM": 10.81,
+          "floatTier": "Mid",
+          "floatSrc": "FP",
+          "fp": {
+            "hqCountry": "United States",
+            "hqCode": "US",
+            "incCountry": "United States",
+            "incCode": "US",
+            "shares": 11148098,
+            "sharesAsOf": "2026-11-30",
+            "float": 10813873,
+            "floatReliable": true,
+            "canSellNow": false,
+            "canSellHow": [],
+            "canSellLine": "Not today. Nothing registered is effective or pending.",
+            "otherDilution": "A private placement needs no registration",
+            "pendingRegs": 0,
+            "dilutionRisk": "Medium",
+            "ratings": {
+              "offering": "Low",
+              "overhead": "High",
+              "historical": "High",
+              "cash": "Medium"
+            },
+            "cashUsd": 1527694,
+            "netCashUsd": -21820143,
+            "cashAsOf": "2026-09-30",
+            "runwayMonths": 11.4,
+            "splits": [
+              {
+                "ratio": 10,
+                "direction": "reverse",
+                "effective": "2026-05-08"
+              },
+              {
+                "ratio": 64,
+                "direction": "reverse",
+                "effective": "2025-09-08"
+              },
+              {
+                "ratio": 20,
+                "direction": "reverse",
+                "effective": "2023-12-06"
+              },
+              {
+                "ratio": 20,
+                "direction": "reverse",
+                "effective": "2020-02-05"
+              },
+              {
+                "ratio": 3,
+                "direction": "reverse",
+                "effective": "2017-02-28"
+              }
+            ],
+            "deficiencyNotice": "2026-08-06",
+            "page": null,
+            "built": "2026-12-12 06:06 ET"
+          },
+          "marketCap": "$3M",
+          "riskBadges": [],
+          "sections": [
+            {
+              "title": "Why it ran",
+              "emoji": null,
+              "bullets": [
+                "Material news catalyst from credible publisher",
+                "Clean capital structure — no active ATM/shelf/ITM warrants"
+              ],
+              "prose": null
+            }
+          ],
+          "reasons": [
+            "Material news catalyst from credible publisher",
+            "Clean capital structure — no active ATM/shelf/ITM warrants"
+          ],
+          "insights": [],
+          "jmtNotes": [],
+          "tldr": [],
+          "prevClose": 0.2304,
+          "open": 0.24,
+          "gapPct": 4.17,
+          "time": "premarket",
+          "session": "premarket",
+          "high": 0.443,
+          "hodTimeExact": "06:52 AM ET",
+          "close": 0.285,
+          "fade": 35,
+          "fadeExact": 35.67,
+          "vwap": 0.3412,
+          "vsVwap": "below",
+          "pmHigh": 0.2024,
+          "volRaw": "329.2M",
+          "volDollar": 112332437,
+          "relVol": 6.1,
+          "avgVolM": 53.7,
+          "ssr": false,
+          "reverseSplit": null,
+          "newsHeadlines": [
+            "Form 8-K",
+            "Olenox Satisfies Series C Financing Obligations; No Additional Conversions Nor Shares to Be Issued",
+            "Olenox Accelerates Growth with Proposed Transformational Acquisition of Natural Resources Worldwide",
+            "Olenox Surpasses 110 BTC in Cumulative Reported Production as Mining Operations Sustain Improved Performance",
+            "CORRECTION - Olenox Sets Record Date for January 21, 2027 Special Meeting of Stockholders",
+            "Olenox Sets Record Date for Shareholder Meeting"
+          ],
+          "newsItems": [
+            {
+              "title": "Form 8-K",
+              "url": "https://www.sec.gov/Archives/edgar/data/1023994/000121390026128974/ea0315263-8k_olenox.htm",
+              "publisher": "SEC EDGAR",
+              "published_utc": "2026-12-11T21:00:00Z",
+              "source_type": "SEC",
+              "form": "8-K",
+              "rel": "after"
+            },
+            {
+              "title": "Olenox Satisfies Series C Financing Obligations; No Additional Conversions Nor Shares to Be Issued",
+              "url": "https://www.stocktitan.net/news/OLOX/olenox-satisfies-series-c-financing-obligations-no-additional-lga1ld4e1fmp.html",
+              "publisher": "StockTitan",
+              "published_utc": "2026-12-11T13:00:00Z",
+              "source_type": "PR",
+              "rel": "after"
+            },
+            {
+              "title": "Olenox Accelerates Growth with Proposed Transformational Acquisition of Natural Resources Worldwide",
+              "url": "https://www.stocktitan.net/news/OLOX/olenox-accelerates-growth-with-proposed-transformational-acquisition-0bkc96svmufr.html",
+              "publisher": "StockTitan",
+              "published_utc": "2026-12-10T13:00:00Z",
+              "source_type": "PR",
+              "rel": "before"
+            },
+            {
+              "title": "Olenox Surpasses 110 BTC in Cumulative Reported Production as Mining Operations Sustain Improved Performance",
+              "url": "https://www.stocktitan.net/news/OLOX/olenox-surpasses-110-btc-in-cumulative-reported-production-as-mining-nz19j8z2tvvf.html",
+              "publisher": "StockTitan",
+              "published_utc": "2026-12-09T13:00:00Z",
+              "source_type": "PR",
+              "rel": "before"
+            },
+            {
+              "title": "CORRECTION - Olenox Sets Record Date for January 21, 2027 Special Meeting of Stockholders",
+              "url": "https://www.stocktitan.net/news/OLOX/correction-olenox-sets-record-date-for-january-21-2027-special-119ammirmivt.html",
+              "publisher": "StockTitan",
+              "published_utc": "2026-12-04T21:20:00Z",
+              "source_type": "PR",
+              "rel": "before"
+            },
+            {
+              "title": "Olenox Sets Record Date for Shareholder Meeting",
+              "url": "https://www.stocktitan.net/news/OLOX/olenox-sets-record-date-for-shareholder-otg471mojxwl.html",
+              "publisher": "StockTitan",
+              "published_utc": "2026-12-04T17:53:00Z",
+              "source_type": "PR",
+              "rel": "before"
+            }
+          ],
+          "newsStatus": "ok",
+          "themes": [
+            {
+              "theme": "Crypto/Bitcoin",
+              "confidence": 0.85,
+              "uncertain": false
+            }
+          ],
+          "themeStatus": "ok",
+          "exchange": "XNAS",
+          "tvSymbol": "NASDAQ:OLOX",
+          "newsSummary": null,
+          "bullFactors": [],
+          "bearFactors": [],
+          "setupGrade": null
+        },
+        {
+          "sym": "AIIO",
+          "hod": 91,
+          "hodExact": 91.3,
+          "news": [
+            "New to The Street Show #784 Premieres Tonight on Bloomberg Television with Graphene Manufacturing Group, BioVie, CleanGo Innovations and Opportunity Austin",
+            "RTA and Neurovia AI Sign MoU to Explore Enhanced Visual Data Management Efficiency in Support of Smart and Sustainable Mobility",
+            "424B3 offering",
+            "Form 6-K",
+            "Robo.ai's Neurovia AI Signs Strategic Partnership with Cross Point Targeting a US$90 Million Commercial Opportunity in the UAE"
+          ],
+          "tag": "OFFERING",
+          "name": "Robo.ai Inc. Class B Ordinary Shares",
+          "sector": "Consumer Cyclical",
+          "country": "AE",
+          "floatM": 4.38,
+          "floatTier": "Micro",
+          "floatSrc": "FP",
+          "fp": {
+            "hqCountry": "United Arab Emirates",
+            "hqCode": "AE",
+            "incCountry": "Cayman Islands",
+            "incCode": "KY",
+            "shares": 8894680,
+            "sharesAsOf": "2026-11-06",
+            "float": 4378062,
+            "floatReliable": true,
+            "canSellNow": false,
+            "canSellHow": [
+              "equity_line",
+              "resale"
+            ],
+            "canSellLine": "No equity line can be used now: the July 15, 2026 Securities Purchase Agreement with the JAK note investors, Section 4(n), bars any Variable Rate Transaction (an equity line or ATM included), \"including through an agreement in existence on the date hereof\", during the Covenant Period, which runs until the later of the…",
+            "otherDilution": "650.0K shares from convertibles can convert now",
+            "pendingRegs": 0,
+            "dilutionRisk": "Medium",
+            "ratings": {
+              "offering": "Low",
+              "overhead": "Medium",
+              "historical": "High",
+              "cash": "Low"
+            },
+            "cashUsd": 2110000,
+            "netCashUsd": -1963418,
+            "cashAsOf": "2026-06-30",
+            "runwayMonths": 75.5,
+            "splits": [
+              {
+                "ratio": 25,
+                "direction": "reverse",
+                "effective": "2026-11-06"
+              },
+              {
+                "ratio": 20,
+                "direction": "reverse",
+                "effective": "2026-04-06"
+              }
+            ],
+            "deficiencyNotice": null,
+            "page": null,
+            "built": "2026-12-12 06:06 ET"
+          },
+          "marketCap": "$95M",
+          "riskBadges": [
+            "Float 4.38M"
+          ],
+          "sections": [
+            {
+              "title": "Why it ran",
+              "emoji": null,
+              "bullets": [
+                "Material news catalyst from credible publisher",
+                "Clean capital structure — no active ATM/shelf/ITM warrants"
+              ],
+              "prose": null
+            }
+          ],
+          "reasons": [
+            "Material news catalyst from credible publisher",
+            "Clean capital structure — no active ATM/shelf/ITM warrants"
+          ],
+          "insights": [],
+          "jmtNotes": [],
+          "tldr": [],
+          "prevClose": 7.24,
+          "open": 7.33,
+          "gapPct": 1.24,
+          "time": "regular session",
+          "session": "afternoon",
+          "high": 13.8499,
+          "hodTimeExact": "03:16 PM ET",
+          "close": 10.63,
+          "fade": 23,
+          "fadeExact": 23.25,
+          "vwap": 11.8992,
+          "vsVwap": "below",
+          "pmHigh": 7.44,
+          "volRaw": "2.6M",
+          "volDollar": 30869607,
+          "relVol": 11.4,
+          "avgVolM": 0.2,
+          "ssr": false,
+          "reverseSplit": null,
+          "newsHeadlines": [
+            "New to The Street Show #784 Premieres Tonight on Bloomberg Television with Graphene Manufacturing Group, BioVie, CleanGo Innovations and Opportunity Austin",
+            "RTA and Neurovia AI Sign MoU to Explore Enhanced Visual Data Management Efficiency in Support of Smart and Sustainable Mobility",
+            "424B3 offering",
+            "Form 6-K",
+            "Robo.ai's Neurovia AI Signs Strategic Partnership with Cross Point Targeting a US$90 Million Commercial Opportunity in the UAE"
+          ],
+          "newsItems": [
+            {
+              "title": "New to The Street Show #784 Premieres Tonight on Bloomberg Television with Graphene Manufacturing Group, BioVie, CleanGo Innovations and Opportunity Austin",
+              "url": "https://www.stocktitan.net/news/ACXP/new-to-the-street-show-784-premieres-tonight-on-bloomberg-television-79kphho6z72u.html",
+              "publisher": "StockTitan",
+              "published_utc": "2026-12-12T15:55:00Z",
+              "source_type": "PR",
+              "rel": "after"
+            },
+            {
+              "title": "RTA and Neurovia AI Sign MoU to Explore Enhanced Visual Data Management Efficiency in Support of Smart and Sustainable Mobility",
+              "url": "https://www.stocktitan.net/news/AIIO/rta-and-neurovia-ai-sign-mo-u-to-explore-enhanced-visual-data-a1kp90oi04az.html",
+              "publisher": "StockTitan",
+              "published_utc": "2026-12-11T13:05:00Z",
+              "source_type": "PR",
+              "rel": "after"
+            },
+            {
+              "title": "424B3 offering",
+              "url": "https://www.sec.gov/Archives/edgar/data/1932737/000121390026128179/ea0315060-424b3_robo.htm",
+              "publisher": "SEC EDGAR",
+              "published_utc": "2026-12-10T21:00:00Z",
+              "source_type": "SEC",
+              "form": "424B3",
+              "rel": "before"
+            },
+            {
+              "title": "Form 6-K",
+              "url": "https://www.sec.gov/Archives/edgar/data/1932737/000121390026128177/ea0315060-6k_robo.htm",
+              "publisher": "SEC EDGAR",
+              "published_utc": "2026-12-10T21:00:00Z",
+              "source_type": "SEC",
+              "form": "6-K",
+              "rel": "before"
+            },
+            {
+              "title": "Robo.ai's Neurovia AI Signs Strategic Partnership with Cross Point Targeting a US$90 Million Commercial Opportunity in the UAE",
+              "url": "https://www.stocktitan.net/news/AIIO/robo-ai-s-neurovia-ai-signs-strategic-partnership-with-cross-point-n40g7lpv4ics.html",
+              "publisher": "StockTitan",
+              "published_utc": "2026-12-10T13:19:00Z",
+              "source_type": "PR",
+              "rel": "before"
+            }
+          ],
+          "newsStatus": "ok",
+          "themes": [
+            {
+              "theme": "AI",
+              "confidence": 0.75,
+              "uncertain": false
+            },
+            {
+              "theme": "Robotics",
+              "confidence": 0.6,
+              "uncertain": false
+            }
+          ],
+          "themeStatus": "ok",
+          "exchange": "XNAS",
+          "tvSymbol": "NASDAQ:AIIO",
+          "newsSummary": null,
+          "bullFactors": [],
+          "bearFactors": [],
+          "setupGrade": null
+        },
+        {
+          "sym": "ELPW",
+          "hod": 91,
+          "hodExact": 91.03,
+          "news": [
+            "Form 6-K",
+            "Elong Power (NASDAQ: ELPW) Accelerates Global Distribution Strategy; US$25.5 Million Framework Agreement Continues to Be Fulfilled with Cumulative US$2.3 Million in Orders Delivered and Earnings Quality Improved"
+          ],
+          "tag": "CONTRACT",
+          "name": "Elong Power Holding Limited Class A Ordinary Shares",
+          "sector": "Industrials",
+          "country": "CN",
+          "floatM": 2.56,
+          "floatTier": "Micro",
+          "floatSrc": "FP",
+          "fp": {
+            "hqCountry": "China",
+            "hqCode": "CN",
+            "incCountry": "Cayman Islands",
+            "incCode": "KY",
+            "shares": 2557727,
+            "sharesAsOf": "2026-12-07",
+            "float": 2557248,
+            "floatReliable": true,
+            "canSellNow": false,
+            "canSellHow": [],
+            "canSellLine": "No company shelf, ATM or equity line is effective or pending; on file: resale F-3 333-300468 (pending), resale F-1 333-298531 (effective) (holders' resale, not company sales).",
+            "otherDilution": "A private placement needs no registration",
+            "pendingRegs": 1,
+            "dilutionRisk": "Medium",
+            "ratings": {
+              "offering": "Low",
+              "overhead": "High",
+              "historical": "High",
+              "cash": "Medium"
+            },
+            "cashUsd": 8880440,
+            "netCashUsd": 14688199,
+            "cashAsOf": "2026-06-30",
+            "runwayMonths": 12.5,
+            "splits": [
+              {
+                "ratio": 45,
+                "direction": "reverse",
+                "effective": "2026-08-11"
+              },
+              {
+                "ratio": 80,
+                "direction": "reverse",
+                "effective": "2026-03-12"
+              },
+              {
+                "ratio": 16,
+                "direction": "reverse",
+                "effective": "2025-12-26"
+              }
+            ],
+            "deficiencyNotice": null,
+            "page": null,
+            "built": "2026-12-12 06:06 ET"
+          },
+          "marketCap": "$3M",
+          "riskBadges": [
+            "Float 2.56M"
+          ],
+          "sections": [
+            {
+              "title": "Why it ran",
+              "emoji": null,
+              "bullets": [
+                "Material news catalyst from credible publisher",
+                "Clean capital structure — no active ATM/shelf/ITM warrants"
+              ],
+              "prose": null
+            }
+          ],
+          "reasons": [
+            "Material news catalyst from credible publisher",
+            "Clean capital structure — no active ATM/shelf/ITM warrants"
+          ],
+          "insights": [],
+          "jmtNotes": [],
+          "tldr": [],
+          "prevClose": 0.78,
+          "open": 0.7493,
+          "gapPct": -3.94,
+          "time": "premarket",
+          "session": "premarket",
+          "high": 1.49,
+          "hodTimeExact": "09:01 AM ET",
+          "close": 1.04,
+          "fade": 30,
+          "fadeExact": 30.2,
+          "vwap": 1.2118,
+          "vsVwap": "below",
+          "pmHigh": 1.7,
+          "volRaw": "35.0M",
+          "volDollar": 42436479,
+          "relVol": 7.0,
+          "avgVolM": 5.0,
+          "ssr": false,
+          "reverseSplit": null,
+          "newsHeadlines": [
+            "Form 6-K",
+            "Elong Power (NASDAQ: ELPW) Accelerates Global Distribution Strategy; US$25.5 Million Framework Agreement Continues to Be Fulfilled with Cumulative US$2.3 Million in Orders Delivered and Earnings Quality Improved"
+          ],
+          "newsItems": [
+            {
+              "title": "Form 6-K",
+              "url": "https://www.sec.gov/Archives/edgar/data/2015691/000149315226055644/form6-k.htm",
+              "publisher": "SEC EDGAR",
+              "published_utc": "2026-12-07T21:00:00Z",
+              "source_type": "SEC",
+              "form": "6-K",
+              "rel": "before"
+            },
+            {
+              "title": "Elong Power (NASDAQ: ELPW) Accelerates Global Distribution Strategy; US$25.5 Million Framework Agreement Continues to Be Fulfilled with Cumulative US$2.3 Million in Orders Delivered and Earnings Quality Improved",
+              "url": "https://www.stocktitan.net/news/ELPW/elong-power-nasdaq-elpw-accelerates-global-distribution-strategy-us-e5y0u40dpbu1.html",
+              "publisher": "StockTitan",
+              "published_utc": "2026-12-04T14:00:00Z",
+              "source_type": "PR",
+              "rel": "before"
+            }
+          ],
+          "newsStatus": "ok",
+          "themes": [
+            {
+              "theme": "China Rig",
+              "confidence": 0.85,
+              "uncertain": false
+            }
+          ],
+          "themeStatus": "ok",
+          "exchange": "XNAS",
+          "tvSymbol": "NASDAQ:ELPW",
+          "newsSummary": null,
+          "bullFactors": [],
+          "bearFactors": [],
+          "setupGrade": null
+        },
+        {
+          "sym": "ZSQR",
+          "hod": 88,
+          "hodExact": 88.62,
+          "news": [],
+          "tag": "NO-NEWS",
+          "name": "Z Squared Inc. Common Stock",
+          "sector": "Financial Services",
+          "country": "US",
+          "floatM": 11.48,
+          "floatTier": "Mid",
+          "floatSrc": "FP",
+          "fp": {
+            "hqCountry": "United States",
+            "hqCode": "US",
+            "incCountry": "United States",
+            "incCode": "US",
+            "shares": 53231351,
+            "sharesAsOf": "2026-11-13",
+            "float": 11479121,
+            "floatReliable": true,
+            "canSellNow": true,
+            "canSellHow": [],
+            "canSellLine": ". Up to about $300.00M over the next 12 months.",
+            "otherDilution": "A private placement needs no registration",
+            "pendingRegs": 1,
+            "dilutionRisk": "Medium",
+            "ratings": {
+              "offering": "High",
+              "overhead": "Low",
+              "historical": "High",
+              "cash": "Low"
+            },
+            "cashUsd": 12392326,
+            "netCashUsd": 11622040,
+            "cashAsOf": "2026-09-30",
+            "runwayMonths": 36.2,
+            "splits": [
+              {
+                "ratio": 20,
+                "direction": "reverse",
+                "effective": "2026-04-24"
+              },
+              {
+                "ratio": 20,
+                "direction": "reverse",
+                "effective": "2025-08-14"
+              },
+              {
+                "ratio": 20,
+                "direction": "reverse",
+                "effective": "2024-12-31"
+              }
+            ],
+            "deficiencyNotice": "2026-01-16",
+            "page": null,
+            "built": "2026-12-12 06:06 ET"
+          },
+          "marketCap": "$160M",
+          "riskBadges": [],
+          "sections": [
+            {
+              "title": "Why it ran",
+              "emoji": null,
+              "bullets": [
+                "No direct catalyst — sector/sympathy driven"
+              ],
+              "prose": null
+            }
+          ],
+          "reasons": [
+            "No direct catalyst — sector/sympathy driven"
+          ],
+          "insights": [],
+          "jmtNotes": [],
+          "tldr": [],
+          "prevClose": 1.67,
+          "open": 1.69,
+          "gapPct": 1.2,
+          "time": "regular session",
+          "session": "after-hours",
+          "high": 3.15,
+          "hodTimeExact": "04:59 PM ET",
+          "close": 3,
+          "fade": 4,
+          "fadeExact": 4.76,
+          "vwap": 2.465,
+          "vsVwap": "above",
+          "pmHigh": null,
+          "volRaw": "1.6M",
+          "volDollar": 3885180,
+          "relVol": 4.0,
+          "avgVolM": 0.4,
+          "ssr": false,
+          "reverseSplit": null,
+          "newsHeadlines": [],
+          "newsItems": [],
+          "newsStatus": "none",
+          "themes": [],
+          "themeStatus": "nonews",
+          "exchange": "XNAS",
+          "tvSymbol": "NASDAQ:ZSQR",
+          "newsSummary": null,
+          "bullFactors": [],
+          "bearFactors": [],
+          "setupGrade": null
+        },
+        {
+          "sym": "XHG",
+          "hod": 88,
+          "hodExact": 88.62,
+          "news": [
+            "XChange TEC.INC Announces Proposed US$30 Million Strategic Investment to Launch the Longevity Technology Platform"
+          ],
+          "tag": "SYMPATHY",
+          "name": "XChange TEC.INC American Depositary Shares",
+          "sector": "Financial Services",
+          "country": "CN",
+          "floatM": 123715.03,
+          "floatTier": "Mega Thick",
+          "floatSrc": "FP",
+          "fp": {
+            "hqCountry": "China",
+            "hqCode": "CN",
+            "incCountry": null,
+            "incCode": null,
+            "shares": 123715025075,
+            "sharesAsOf": "2026-04-16",
+            "float": 123715025075,
+            "floatReliable": true,
+            "canSellNow": true,
+            "canSellHow": [
+              "shelf"
+            ],
+            "canSellLine": "VG Master Fund SPC committed equity facility ($100.00M left); F-3 universal shelf ($300.00M left). Up to about $300.00M over the next 12 months.",
+            "otherDilution": null,
+            "pendingRegs": 0,
+            "dilutionRisk": "High",
+            "ratings": {
+              "offering": "High",
+              "overhead": "Low",
+              "historical": "High",
+              "cash": "High"
+            },
+            "cashUsd": 1704000,
+            "netCashUsd": -98844333,
+            "cashAsOf": "2026-03-31",
+            "runwayMonths": -0.2,
+            "splits": [],
+            "deficiencyNotice": null,
+            "page": null,
+            "built": "2026-12-12 06:06 ET"
+          },
+          "marketCap": "$316.7B",
+          "riskBadges": [],
+          "sections": [
+            {
+              "title": "Why it ran",
+              "emoji": null,
+              "bullets": [
+                "No direct catalyst — sector/sympathy driven"
+              ],
+              "prose": null
+            }
+          ],
+          "reasons": [
+            "No direct catalyst — sector/sympathy driven"
+          ],
+          "insights": [],
+          "jmtNotes": [],
+          "tldr": [],
+          "prevClose": 2.9,
+          "open": 3.78,
+          "gapPct": 30.34,
+          "time": "regular session",
+          "session": "morning",
+          "high": 5.4699,
+          "hodTimeExact": "10:38 AM ET",
+          "close": 2.56,
+          "fade": 53,
+          "fadeExact": 53.2,
+          "vwap": 3.5245,
+          "vsVwap": "below",
+          "pmHigh": 3.22,
+          "volRaw": "16.7M",
+          "volDollar": 58839529,
+          "relVol": 4.9,
+          "avgVolM": 3.4,
+          "ssr": false,
+          "reverseSplit": null,
+          "newsHeadlines": [
+            "XChange TEC.INC Announces Proposed US$30 Million Strategic Investment to Launch the Longevity Technology Platform"
+          ],
+          "newsItems": [
+            {
+              "title": "XChange TEC.INC Announces Proposed US$30 Million Strategic Investment to Launch the Longevity Technology Platform",
+              "url": "https://www.stocktitan.net/news/XHG/x-change-tec-inc-announces-proposed-us-30-million-strategic-ocbi60qtbbk9.html",
+              "publisher": "StockTitan",
+              "published_utc": "2026-12-09T13:00:00Z",
+              "source_type": "PR",
+              "rel": "before"
+            }
+          ],
+          "newsStatus": "ok",
+          "themes": [
+            {
+              "theme": "China Rig",
+              "confidence": 0.85,
+              "uncertain": false
+            },
+            {
+              "theme": "Fintech/Payments",
+              "confidence": 0.6,
+              "uncertain": false
+            }
+          ],
+          "themeStatus": "ok",
+          "exchange": "XNAS",
+          "tvSymbol": "NASDAQ:XHG",
+          "newsSummary": null,
+          "bullFactors": [],
+          "bearFactors": [],
+          "setupGrade": null
+        },
+        {
+          "sym": "PASW",
+          "hod": 86,
+          "hodExact": 86.64,
+          "news": [
+            "Ping An Biomedical Co., Ltd. Announces Notice of Intent of Controlling Shareholder and Major Shareholder to Purchase Class A Ordinary Shares"
+          ],
+          "tag": "SHARE-BUYBACK",
+          "name": "Ping An Biomedical Co., Ltd. Class A Ordinary Shares",
+          "sector": "Industrials",
+          "country": "HK",
+          "floatM": 2.82,
+          "floatTier": "Micro",
+          "floatSrc": "FP",
+          "fp": {
+            "hqCountry": "Hong Kong",
+            "hqCode": "HK",
+            "incCountry": "Cayman Islands",
+            "incCode": "KY",
+            "shares": 3127925,
+            "sharesAsOf": "2026-12-12",
+            "float": 2821675,
+            "floatReliable": true,
+            "canSellNow": true,
+            "canSellHow": [
+              "shelf",
+              "resale"
+            ],
+            "canSellLine": "F-3 universal shelf (up to US$300M) ($5.04M left). Up to about $5.04M over the next 12 months.",
+            "otherDilution": null,
+            "pendingRegs": 0,
+            "dilutionRisk": "Medium",
+            "ratings": {
+              "offering": "Medium",
+              "overhead": "Low",
+              "historical": "High",
+              "cash": "Low"
+            },
+            "cashUsd": 991589,
+            "netCashUsd": -457599,
+            "cashAsOf": "2026-03-31",
+            "runwayMonths": null,
+            "splits": [
+              {
+                "ratio": 40,
+                "direction": "reverse",
+                "effective": "2026-10-23"
+              }
+            ],
+            "deficiencyNotice": null,
+            "page": null,
+            "built": "2026-12-12 06:06 ET"
+          },
+          "marketCap": "$4M",
+          "riskBadges": [
+            "Float 2.82M"
+          ],
+          "sections": [
+            {
+              "title": "Why it ran",
+              "emoji": null,
+              "bullets": [
+                "No filings or news catalyst — social-driven",
+                "Float 2.82M + RelVol 19.3x"
+              ],
+              "prose": null
+            }
+          ],
+          "reasons": [
+            "No filings or news catalyst — social-driven",
+            "Float 2.82M + RelVol 19.3x"
+          ],
+          "insights": [],
+          "jmtNotes": [],
+          "tldr": [],
+          "prevClose": 0.7501,
+          "open": 0.8282,
+          "gapPct": 10.41,
+          "time": "premarket",
+          "session": "premarket",
+          "high": 1.4,
+          "hodTimeExact": "05:00 AM ET",
+          "close": 1.21,
+          "fade": 13,
+          "fadeExact": 13.57,
+          "vwap": 1.0958,
+          "vsVwap": "above",
+          "pmHigh": 2,
+          "volRaw": "27.1M",
+          "volDollar": 29749730,
+          "relVol": 19.3,
+          "avgVolM": 1.4,
+          "ssr": false,
+          "reverseSplit": null,
+          "newsHeadlines": [
+            "Ping An Biomedical Co., Ltd. Announces Notice of Intent of Controlling Shareholder and Major Shareholder to Purchase Class A Ordinary Shares"
+          ],
+          "newsItems": [
+            {
+              "title": "Ping An Biomedical Co., Ltd. Announces Notice of Intent of Controlling Shareholder and Major Shareholder to Purchase Class A Ordinary Shares",
+              "url": "https://www.stocktitan.net/news/PASW/ping-an-biomedical-co-ltd-announces-notice-of-intent-of-controlling-0cpxwgf4exwu.html",
+              "publisher": "StockTitan",
+              "published_utc": "2026-12-11T16:00:00Z",
+              "source_type": "PR",
+              "rel": "after"
+            }
+          ],
+          "newsStatus": "ok",
+          "themes": [
+            {
+              "theme": "China Rig",
+              "confidence": 0.75,
+              "uncertain": false
+            }
+          ],
+          "themeStatus": "ok",
+          "exchange": "XNAS",
+          "tvSymbol": "NASDAQ:PASW",
+          "newsSummary": null,
+          "bullFactors": [],
+          "bearFactors": [],
+          "setupGrade": null
+        }
+      ],
+      "hod": 347,
+      "fade": 31,
+      "hodTime": "regular session",
+      "theme": "Active Tape",
+      "note": "YSXT led +347.31% (80% fade). 3/10 held <20% fade. news: GNLN — \"Form 8-K\".",
+      "aiSummary": null
+    },
     {
       "date": "2026-12-10",
       "runners": [

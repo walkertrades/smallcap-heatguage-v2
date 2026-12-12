@@ -35,6 +35,17 @@
    ],
    "source": "FirstPrint",
    "asOf": "2026-12-12"
+  },
+  "2026-12-11": {
+   "supply": "YSXT can sell about $14.9M on its shelf; CABO cannot, with nothing registered effective or pending. GNLN has an ATM but only about $862K of room under its shelf limit; none of the three is short of cash.",
+   "watch": "CABO got an NYSE deficiency notice on Nov 16, 2026, with a deadline of May 15, 2027. GNLN has had 3 reverse splits in 3 years and about 6M warrants against 1.07M shares; YSXT has the least overhead supply.",
+   "tickers": [
+    "YSXT",
+    "CABO",
+    "GNLN"
+   ],
+   "source": "FirstPrint",
+   "asOf": "2026-12-12"
   }
  }
 }
