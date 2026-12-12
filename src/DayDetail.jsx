@@ -252,7 +252,7 @@ function AdvancedRunnersTable({ runners, thresholds, entry, onDeleteRunner, expa
                   </td>
                   <td className="adv-t-name" title={r.name || ""}>{r.name || "—"}</td>
                   <td>{r.sector || "—"}</td>
-                  <td className="num">{r.country || "—"}</td>
+                  <td className="num">{r.country ? <window.CountryFlag code={r.country} showCode /> : "—"}</td>
                   <td className="num">{r.floatM != null ? `${r.floatM}M` : "—"}</td>
                   <td className="num">{r.marketCap || "—"}</td>
                   <td className="num runner-hod">+{r.hodExact != null ? r.hodExact.toFixed(1) : r.hod}%</td>
@@ -1315,7 +1315,9 @@ function ShotOrName({ by, fallback }) {
 const HIDDEN_SECTIONS = /dilution|compliance|debt|liabilit|^\s*why it ran\s*$/i;
 function visibleSections(sections) {
   if (!Array.isArray(sections)) return [];
-  return sections.filter((s) => !HIDDEN_SECTIONS.test(String(s && s.title) || ""));
+  // `derived` marks the rebuilt "Why it ran" (why.py, 2026-12-12): made from the
+  // stored news, themes and FirstPrint facts. Shown. The old one stays hidden.
+  return sections.filter((s) => (s && s.derived) || !HIDDEN_SECTIONS.test(String(s && s.title) || ""));
 }
 
 // Claude's setupGrade uses B+/C+, which the manual GRADES list doesn't have —

@@ -587,7 +587,7 @@ function TopMovers({ entries, selectedDate, filterPredicate, filterActive, hodWi
                     <td className="mv-rank">{(safePage - 1) * PER_PAGE + i + 1}</td>
                     <td className="mv-date">{fmtShortDate(r._date)}</td>
                     <td className="mv-tick">
-                      <span className="mv-sym">{r.sym}</span>
+                      <span className="mv-sym"><window.CountryFlag code={r.country} />{r.sym}</span>
                       <span className="mv-name">{r.name || ""}</span>
                     </td>
                     <td className="num">{r.floatM != null ? `${r.floatM}M` : "—"}</td>
@@ -599,8 +599,8 @@ function TopMovers({ entries, selectedDate, filterPredicate, filterActive, hodWi
                     <td className="num pos">+{hodDisp(r)}%</td>
                     <td className={`num ${fadeCls(r.fade)}`}>{r.fade != null ? `${r.fade}%` : "—"}</td>
                     <td className="num">{r.volRaw || "—"}</td>
-                    <td title={r.country ? window.countryLabel(r.country) : null}>
-                      {r.country || "—"}
+                    <td>
+                      {r.country ? <window.CountryFlag code={r.country} showCode /> : "—"}
                       {r._manual && r._manual.country && (
                         <span className="rt-chip-man" title="Country set manually">✎</span>
                       )}

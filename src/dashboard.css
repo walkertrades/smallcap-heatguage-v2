@@ -352,6 +352,15 @@ body { background: var(--app-bg); }
    otherwise the expanded detail row (sticky to the visible edge) overhangs. */
 .mv-tick { display: flex; flex-direction: column; max-width: 96px; }
 .mv-sym { font-weight: 700; color: var(--neutral); }
+/* Country flag (CountryFlag in v2schema.jsx). Fixed box so rows do not shift
+   while the image loads. */
+.ctry-flag-wrap { display: inline-flex; align-items: center; gap: 5px; vertical-align: middle; }
+.ctry-flag {
+  width: 18px; height: 13px; object-fit: cover; border-radius: 2px; flex: 0 0 18px;
+  box-shadow: 0 0 0 1px oklch(1 0 0 / 0.16);
+}
+.mv-sym .ctry-flag-wrap { margin-right: 6px; }
+.ctry-flag-txt { font-size: 10px; font-weight: 700; color: var(--text-muted); margin-right: 6px; }
 .mv-name { font-size: 10.5px; color: var(--text-muted); max-width: 96px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .mv-sector { max-width: 88px; overflow: hidden; text-overflow: ellipsis; }
 .mv-cats { display: flex; gap: 5px; flex-wrap: wrap; }

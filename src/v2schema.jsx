@@ -336,6 +336,39 @@ function countryLabel(code) {
   return n ? `${c} — ${n}` : c;
 }
 
+// Full country name only ("China"), for hover text. Falls back to the
+// browser's own region names for codes not in the table above (MO, MX ...),
+// and to the bare code if even that fails.
+function countryName(code) {
+  const c = String(code || "").toUpperCase();
+  if (!c) return "";
+  if (V2_COUNTRY_NAMES[c]) return V2_COUNTRY_NAMES[c];
+  try {
+    const n = new Intl.DisplayNames(["en"], { type: "region" }).of(c);
+    if (n && n !== c) return n;
+  } catch (_) {}
+  return c;
+}
+
+// Small flag for a 2-letter country code; hovering it shows the full name.
+// Flag EMOJI are not used: Windows draws them as the two letters, not a flag.
+// The image comes from flagcdn.com; if it cannot load, the code is shown as
+// text so the country is never lost.
+function CountryFlag({ code, showCode }) {
+  const c = String(code || "").toUpperCase();
+  const [broken, setBroken] = React.useState(false);
+  if (!/^[A-Z]{2}$/.test(c)) return showCode && c ? <span>{c}</span> : null;
+  const name = countryName(c);
+  if (broken) return <span className="ctry-flag-txt" title={name}>{c}</span>;
+  return (
+    <span className="ctry-flag-wrap" title={name}>
+      <img className="ctry-flag" src={`https://flagcdn.com/${c.toLowerCase()}.svg`}
+        alt={name} loading="lazy" onError={() => setBroken(true)} />
+      {showCode && <span className="ctry-flag-code">{c}</span>}
+    </span>
+  );
+}
+
 // Country / sector — many distinct values, so hash the string to a stable hue.
 function hueHash(str, salt) {
   let h = 2166136261 >>> 0;
@@ -497,6 +530,8 @@ Object.assign(window, {
   V2_COUNTRIES,
   V2_COUNTRY_NAMES,
   countryLabel,
+  countryName,
+  CountryFlag,
   V2_THEMES,
   V2_ENTITY_THEMES,
   V2_THEME_MAX,
