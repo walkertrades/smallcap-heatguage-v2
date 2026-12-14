@@ -1,7 +1,7 @@
 {
   "schema": "heat-gauge.v1",
-  "exportedAt": "2026-12-12T19:35:04.216291Z",
-  "count": 10458,
+  "exportedAt": "2026-12-14T21:18:19.871230Z",
+  "count": 10468,
   "thresholds": {
     "hodHot": 150,
     "hodNeutralLo": 100,
@@ -9,6 +9,1200 @@
     "fadeCold": 40
   },
   "entries": [
+    {
+      "date": "2026-12-14",
+      "runners": [
+        {
+          "sym": "ESYN",
+          "hod": 414,
+          "hodExact": 414.13,
+          "news": [
+            "Form 8-K"
+          ],
+          "tag": "COMPLIANCE",
+          "name": "EnerSyn Global Inc. Common Stock",
+          "sector": "Healthcare",
+          "country": "US",
+          "floatM": 1.44,
+          "floatTier": "Micro",
+          "floatSrc": "FP",
+          "fp": {
+            "hqCountry": "United States",
+            "hqCode": "US",
+            "incCountry": "United States",
+            "incCode": "US",
+            "shares": 33726400,
+            "sharesAsOf": "2026-11-13",
+            "float": 1444456,
+            "floatReliable": true,
+            "canSellNow": false,
+            "canSellHow": [
+              "resale"
+            ],
+            "canSellLine": "Not today. Nothing registered is effective or pending.",
+            "otherDilution": "156.00M resellable from Feb 10, 2027 (Rule 144)",
+            "pendingRegs": 0,
+            "dilutionRisk": "Low",
+            "ratings": {
+              "offering": "Low",
+              "overhead": "Low",
+              "historical": "High",
+              "cash": "Low"
+            },
+            "cashUsd": 10940487,
+            "netCashUsd": 10917967,
+            "cashAsOf": "2026-09-30",
+            "runwayMonths": null,
+            "splits": [
+              {
+                "ratio": 5,
+                "direction": "reverse",
+                "effective": "2025-02-24"
+              }
+            ],
+            "deficiencyNotice": "2026-05-29",
+            "page": null,
+            "built": "2026-12-12 06:06 ET"
+          },
+          "marketCap": "$104M",
+          "riskBadges": [
+            "Float 1.44M"
+          ],
+          "sections": [
+            {
+              "title": "Why it ran",
+              "emoji": null,
+              "bullets": [
+                "No filings or news catalyst — social-driven",
+                "Float 1.44M + RelVol 19.9x"
+              ],
+              "prose": null
+            }
+          ],
+          "reasons": [
+            "No filings or news catalyst — social-driven",
+            "Float 1.44M + RelVol 19.9x"
+          ],
+          "insights": [],
+          "jmtNotes": [],
+          "tldr": [],
+          "prevClose": 0.92,
+          "open": 0.922,
+          "gapPct": 0.22,
+          "time": "regular session",
+          "session": "morning",
+          "high": 4.73,
+          "hodTimeExact": "11:35 AM ET",
+          "close": 3.08,
+          "fade": 34,
+          "fadeExact": 34.88,
+          "vwap": 3.5595,
+          "vsVwap": "below",
+          "pmHigh": null,
+          "volRaw": "75.9M",
+          "volDollar": 270138969,
+          "relVol": 19.9,
+          "avgVolM": 3.8,
+          "ssr": false,
+          "reverseSplit": null,
+          "newsHeadlines": [
+            "Form 8-K"
+          ],
+          "newsItems": [
+            {
+              "title": "Form 8-K",
+              "url": "https://www.sec.gov/Archives/edgar/data/1897245/000149315226056324/form8-k.htm",
+              "publisher": "SEC EDGAR",
+              "published_utc": "2026-12-11T21:00:00Z",
+              "source_type": "SEC",
+              "form": "8-K",
+              "rel": "before"
+            }
+          ],
+          "newsStatus": "ok",
+          "themes": [],
+          "themeStatus": "none",
+          "exchange": "XNAS",
+          "tvSymbol": "NASDAQ:ESYN",
+          "newsSummary": null,
+          "bullFactors": [],
+          "bearFactors": [],
+          "setupGrade": null
+        },
+        {
+          "sym": "YAAS",
+          "hod": 291,
+          "hodExact": 291.52,
+          "news": [
+            "Form 6-K"
+          ],
+          "tag": "RETAIL PUMP",
+          "name": "Youxin Technology Ltd Class A Ordinary shares",
+          "sector": "Technology",
+          "country": "CN",
+          "floatM": 0.27,
+          "floatTier": "Nano",
+          "floatSrc": "FP",
+          "fp": {
+            "hqCountry": "China",
+            "hqCode": "CN",
+            "incCountry": "Cayman Islands",
+            "incCode": "KY",
+            "shares": 436518,
+            "sharesAsOf": "2026-12-02",
+            "float": 273956,
+            "floatReliable": true,
+            "canSellNow": true,
+            "canSellHow": [
+              "atm",
+              "resale"
+            ],
+            "canSellLine": "Aegis ATM ($6.36M left) (sells under shelf 333-295763, not on top of it); F-3 universal shelf (primary) ($819K left). Up to about $819K over the next 12 months (the ATM sells under shelf 333-295763, not on top).",
+            "otherDilution": "A private placement needs no registration",
+            "pendingRegs": 0,
+            "dilutionRisk": "Medium",
+            "ratings": {
+              "offering": "Low",
+              "overhead": "Medium",
+              "historical": "High",
+              "cash": "Medium"
+            },
+            "cashUsd": 4552381,
+            "netCashUsd": 2833348,
+            "cashAsOf": "2026-03-31",
+            "runwayMonths": 14.01,
+            "splits": [
+              {
+                "ratio": 6,
+                "direction": "reverse",
+                "effective": "2026-11-27"
+              },
+              {
+                "ratio": 5,
+                "direction": "reverse",
+                "effective": "2026-07-30"
+              },
+              {
+                "ratio": 80,
+                "direction": "reverse",
+                "effective": "2025-09-30"
+              }
+            ],
+            "deficiencyNotice": null,
+            "page": null,
+            "built": "2026-12-12 06:06 ET"
+          },
+          "marketCap": "$1M",
+          "riskBadges": [
+            "Float 0.27M"
+          ],
+          "sections": [
+            {
+              "title": "Why it ran",
+              "emoji": null,
+              "bullets": [
+                "No filings or news catalyst — social-driven",
+                "Float 0.27M + RelVol 19.4x"
+              ],
+              "prose": null
+            }
+          ],
+          "reasons": [
+            "No filings or news catalyst — social-driven",
+            "Float 0.27M + RelVol 19.4x"
+          ],
+          "insights": [],
+          "jmtNotes": [],
+          "tldr": [],
+          "prevClose": 1.65,
+          "open": 1.61,
+          "gapPct": -2.42,
+          "time": "regular session",
+          "session": "afternoon",
+          "high": 6.46,
+          "hodTimeExact": "12:12 PM ET",
+          "close": 2.37,
+          "fade": 63,
+          "fadeExact": 63.31,
+          "vwap": 3.7377,
+          "vsVwap": "below",
+          "pmHigh": 1.7039,
+          "volRaw": "43.8M",
+          "volDollar": 163757495,
+          "relVol": 19.4,
+          "avgVolM": 2.3,
+          "ssr": false,
+          "reverseSplit": "6:1",
+          "newsHeadlines": [
+            "Form 6-K"
+          ],
+          "newsItems": [
+            {
+              "title": "Form 6-K",
+              "url": "https://www.sec.gov/Archives/edgar/data/1964946/000149315226056456/form6-k.htm",
+              "publisher": "SEC EDGAR",
+              "published_utc": "2026-12-11T21:00:00Z",
+              "source_type": "SEC",
+              "form": "6-K",
+              "rel": "before"
+            }
+          ],
+          "newsStatus": "ok",
+          "themes": [
+            {
+              "theme": "China Rig",
+              "confidence": 0.95,
+              "uncertain": false
+            }
+          ],
+          "themeStatus": "ok",
+          "exchange": "XNAS",
+          "tvSymbol": "NASDAQ:YAAS",
+          "newsSummary": null,
+          "bullFactors": [],
+          "bearFactors": [],
+          "setupGrade": null
+        },
+        {
+          "sym": "BYSI",
+          "hod": 185,
+          "hodExact": 185.71,
+          "news": [],
+          "tag": "NO-NEWS",
+          "name": "BeyondSpring Inc. Ordinary Shares",
+          "sector": "Healthcare",
+          "country": "US",
+          "floatM": 35.28,
+          "floatTier": "Thick",
+          "floatSrc": "FP",
+          "fp": {
+            "hqCountry": "United States",
+            "hqCode": "US",
+            "incCountry": null,
+            "incCode": null,
+            "shares": 41409059,
+            "sharesAsOf": "2026-10-30",
+            "float": 35282467,
+            "floatReliable": true,
+            "canSellNow": true,
+            "canSellHow": [
+              "atm"
+            ],
+            "canSellLine": "Citizens JMP Open Market Sale Agreement (2026 ATM) ($11.94M left) (sells under shelf 333-280153, not on top of it); Form F-3 converted to S-3 shelf (ordinary shares) ($9.46M left). Up to about $9.46M over the next 12 months (the ATM sells under shelf 333-280153, not on top).",
+            "otherDilution": null,
+            "pendingRegs": 0,
+            "dilutionRisk": "Medium",
+            "ratings": {
+              "offering": "Medium",
+              "overhead": "High",
+              "historical": "Low",
+              "cash": "High"
+            },
+            "cashUsd": 580000,
+            "netCashUsd": -2259467,
+            "cashAsOf": "2026-09-30",
+            "runwayMonths": -1.91,
+            "splits": [],
+            "deficiencyNotice": "2026-09-18",
+            "page": null,
+            "built": "2026-12-12 06:06 ET"
+          },
+          "marketCap": "$23M",
+          "riskBadges": [],
+          "sections": [
+            {
+              "title": "Why it ran",
+              "emoji": null,
+              "bullets": [
+                "No direct catalyst — sector/sympathy driven"
+              ],
+              "prose": null
+            }
+          ],
+          "reasons": [
+            "No direct catalyst — sector/sympathy driven"
+          ],
+          "insights": [],
+          "jmtNotes": [],
+          "tldr": [],
+          "prevClose": 0.3395,
+          "open": 0.3892,
+          "gapPct": 14.64,
+          "time": "regular session",
+          "session": "morning",
+          "high": 0.97,
+          "hodTimeExact": "10:48 AM ET",
+          "close": 0.5479,
+          "fade": 43,
+          "fadeExact": 43.52,
+          "vwap": 0.7171,
+          "vsVwap": "below",
+          "pmHigh": 0.3851,
+          "volRaw": "132.9M",
+          "volDollar": 95332822,
+          "relVol": 19.7,
+          "avgVolM": 6.7,
+          "ssr": false,
+          "reverseSplit": null,
+          "newsHeadlines": [],
+          "newsItems": [],
+          "newsStatus": "none",
+          "themes": [],
+          "themeStatus": "nonews",
+          "exchange": "XNAS",
+          "tvSymbol": "NASDAQ:BYSI",
+          "newsSummary": null,
+          "bullFactors": [],
+          "bearFactors": [],
+          "setupGrade": null
+        },
+        {
+          "sym": "EPSM",
+          "hod": 169,
+          "hodExact": 169.28,
+          "news": [],
+          "tag": "NO-NEWS",
+          "name": "Epsium Enterprise Limited Class A Ordinary Shares",
+          "sector": "Consumer Defensive",
+          "country": "CN",
+          "floatM": 2.65,
+          "floatTier": "Micro",
+          "floatSrc": "FP",
+          "fp": {
+            "hqCountry": "China",
+            "hqCode": "CN",
+            "incCountry": "British Virgin Islands",
+            "incCode": "VG",
+            "shares": 13438034,
+            "sharesAsOf": "2026-06-30",
+            "float": 2649644,
+            "floatReliable": true,
+            "canSellNow": false,
+            "canSellHow": [
+              "resale"
+            ],
+            "canSellLine": "Not today. Nothing registered is effective or pending.",
+            "otherDilution": null,
+            "pendingRegs": 0,
+            "dilutionRisk": "Low",
+            "ratings": {
+              "offering": "Low",
+              "overhead": "Low",
+              "historical": "Low",
+              "cash": "High"
+            },
+            "cashUsd": 612761,
+            "netCashUsd": -630427,
+            "cashAsOf": "2026-06-30",
+            "runwayMonths": -2.77,
+            "splits": [],
+            "deficiencyNotice": null,
+            "page": null,
+            "built": "2026-12-12 06:06 ET"
+          },
+          "marketCap": "$14M",
+          "riskBadges": [
+            "Float 2.65M"
+          ],
+          "sections": [
+            {
+              "title": "Why it ran",
+              "emoji": null,
+              "bullets": [
+                "No filings or news catalyst — social-driven",
+                "Float 2.65M + RelVol 19.2x"
+              ],
+              "prose": null
+            }
+          ],
+          "reasons": [
+            "No filings or news catalyst — social-driven",
+            "Float 2.65M + RelVol 19.2x"
+          ],
+          "insights": [],
+          "jmtNotes": [],
+          "tldr": [],
+          "prevClose": 0.713,
+          "open": 0.744,
+          "gapPct": 4.35,
+          "time": "regular session",
+          "session": "afternoon",
+          "high": 1.92,
+          "hodTimeExact": "01:22 PM ET",
+          "close": 1.07,
+          "fade": 44,
+          "fadeExact": 44.27,
+          "vwap": 1.3927,
+          "vsVwap": "below",
+          "pmHigh": null,
+          "volRaw": "23.2M",
+          "volDollar": 32333968,
+          "relVol": 19.2,
+          "avgVolM": 1.2,
+          "ssr": false,
+          "reverseSplit": null,
+          "newsHeadlines": [],
+          "newsItems": [],
+          "newsStatus": "none",
+          "themes": [
+            {
+              "theme": "China Rig",
+              "confidence": 0.95,
+              "uncertain": false
+            }
+          ],
+          "themeStatus": "ok",
+          "exchange": "XNAS",
+          "tvSymbol": "NASDAQ:EPSM",
+          "newsSummary": null,
+          "bullFactors": [],
+          "bearFactors": [],
+          "setupGrade": null
+        },
+        {
+          "sym": "COOT",
+          "hod": 115,
+          "hodExact": 115.12,
+          "news": [],
+          "tag": "NO-NEWS",
+          "name": "Australian Oilseeds Holdings Limited Ordinary Shares",
+          "sector": "Consumer Defensive",
+          "country": "AU",
+          "floatM": 49.3,
+          "floatTier": "Thick",
+          "floatSrc": "FP",
+          "fp": {
+            "hqCountry": "Australia",
+            "hqCode": "AU",
+            "incCountry": "Cayman Islands",
+            "incCode": "KY",
+            "shares": 67108604,
+            "sharesAsOf": "2026-12-04",
+            "float": 49304145,
+            "floatReliable": true,
+            "canSellNow": false,
+            "canSellHow": [],
+            "canSellLine": "Not today. Next: Universal F-3 filed Dec 8 filed 2026-12-08, not effective yet. Once effective: up to about $7.50M over 12 months.",
+            "otherDilution": null,
+            "pendingRegs": 1,
+            "dilutionRisk": "Medium",
+            "ratings": {
+              "offering": "Low",
+              "overhead": "Low",
+              "historical": "High",
+              "cash": "High"
+            },
+            "cashUsd": 101640,
+            "netCashUsd": 659263,
+            "cashAsOf": "2026-06-30",
+            "runwayMonths": 1,
+            "splits": [],
+            "deficiencyNotice": "2026-11-20",
+            "page": null,
+            "built": "2026-12-12 06:06 ET"
+          },
+          "marketCap": "$10M",
+          "riskBadges": [],
+          "sections": [
+            {
+              "title": "Why it ran",
+              "emoji": null,
+              "bullets": [
+                "No direct catalyst — sector/sympathy driven"
+              ],
+              "prose": null
+            }
+          ],
+          "reasons": [
+            "No direct catalyst — sector/sympathy driven"
+          ],
+          "insights": [],
+          "jmtNotes": [],
+          "tldr": [],
+          "prevClose": 0.1627,
+          "open": 0.1759,
+          "gapPct": 8.11,
+          "time": "regular session",
+          "session": "morning",
+          "high": 0.35,
+          "hodTimeExact": "10:39 AM ET",
+          "close": 0.1427,
+          "fade": 59,
+          "fadeExact": 59.23,
+          "vwap": 0.2282,
+          "vsVwap": "below",
+          "pmHigh": 0.1971,
+          "volRaw": "10.4M",
+          "volDollar": 2371946,
+          "relVol": 18.4,
+          "avgVolM": 0.6,
+          "ssr": false,
+          "reverseSplit": null,
+          "newsHeadlines": [],
+          "newsItems": [],
+          "newsStatus": "none",
+          "themes": [],
+          "themeStatus": "nonews",
+          "exchange": "XNAS",
+          "tvSymbol": "NASDAQ:COOT",
+          "newsSummary": null,
+          "bullFactors": [],
+          "bearFactors": [],
+          "setupGrade": null
+        },
+        {
+          "sym": "GNLN",
+          "hod": 113,
+          "hodExact": 113.91,
+          "news": [
+            "Form 8-K",
+            "Greenlane Announces Review of Strategic Alternatives"
+          ],
+          "tag": "ACQUISITION",
+          "name": "Greenlane Holdings, Inc. Class A Common Stock",
+          "sector": "Consumer Defensive",
+          "country": "US",
+          "floatM": 0.91,
+          "floatTier": "Nano",
+          "floatSrc": "FP",
+          "fp": {
+            "hqCountry": "United States",
+            "hqCode": "US",
+            "incCountry": "United States",
+            "incCode": "US",
+            "shares": 1073464,
+            "sharesAsOf": "2026-11-20",
+            "float": 913964,
+            "floatReliable": true,
+            "canSellNow": true,
+            "canSellHow": [
+              "atm",
+              "resale"
+            ],
+            "canSellLine": "Yorkville ATM ($5.36M left) (sells under shelf 333-290085, not on top of it); S-3 universal shelf ($862K left). Up to about $862K over the next 12 months (the ATM sells under shelf 333-290085, not on top).",
+            "otherDilution": null,
+            "pendingRegs": 0,
+            "dilutionRisk": "Medium",
+            "ratings": {
+              "offering": "Low",
+              "overhead": "High",
+              "historical": "High",
+              "cash": "Low"
+            },
+            "cashUsd": 39140000,
+            "netCashUsd": 36524800,
+            "cashAsOf": "2026-09-30",
+            "runwayMonths": 33.5,
+            "splits": [
+              {
+                "ratio": 8,
+                "direction": "reverse",
+                "effective": "2026-04-06"
+              },
+              {
+                "ratio": 750,
+                "direction": "reverse",
+                "effective": "2025-06-27"
+              },
+              {
+                "ratio": 11,
+                "direction": "reverse",
+                "effective": "2024-08-05"
+              },
+              {
+                "ratio": 10,
+                "direction": "reverse",
+                "effective": "2023-06-05"
+              },
+              {
+                "ratio": 20,
+                "direction": "reverse",
+                "effective": "2022-08-09"
+              }
+            ],
+            "deficiencyNotice": "2026-03-30",
+            "page": null,
+            "built": "2026-12-12 06:06 ET"
+          },
+          "marketCap": "$2M",
+          "riskBadges": [
+            "Float 0.91M"
+          ],
+          "sections": [
+            {
+              "title": "Why it ran",
+              "emoji": null,
+              "bullets": [
+                "No direct catalyst — sector/sympathy driven"
+              ],
+              "prose": null
+            }
+          ],
+          "reasons": [
+            "No direct catalyst — sector/sympathy driven"
+          ],
+          "insights": [],
+          "jmtNotes": [],
+          "tldr": [],
+          "prevClose": 1.15,
+          "open": 1.94,
+          "gapPct": 68.7,
+          "time": "premarket",
+          "session": "premarket",
+          "high": 2.46,
+          "hodTimeExact": "05:04 AM ET",
+          "close": 2,
+          "fade": 18,
+          "fadeExact": 18.7,
+          "vwap": 2.1252,
+          "vsVwap": "below",
+          "pmHigh": 2.18,
+          "volRaw": "89.5M",
+          "volDollar": 190135825,
+          "relVol": 7.3,
+          "avgVolM": 12.3,
+          "ssr": false,
+          "reverseSplit": null,
+          "newsHeadlines": [
+            "Form 8-K",
+            "Greenlane Announces Review of Strategic Alternatives"
+          ],
+          "newsItems": [
+            {
+              "title": "Form 8-K",
+              "url": "https://www.sec.gov/Archives/edgar/data/1743745/000149315226056312/form8-k.htm",
+              "publisher": "SEC EDGAR",
+              "published_utc": "2026-12-11T21:00:00Z",
+              "source_type": "SEC",
+              "form": "8-K",
+              "rel": "before"
+            },
+            {
+              "title": "Greenlane Announces Review of Strategic Alternatives",
+              "url": "https://www.stocktitan.net/news/GNLN/greenlane-announces-review-of-strategic-sc54zxi9bvvf.html",
+              "publisher": "StockTitan",
+              "published_utc": "2026-12-11T13:30:00Z",
+              "source_type": "PR",
+              "rel": "before"
+            }
+          ],
+          "newsStatus": "ok",
+          "themes": [
+            {
+              "theme": "Consumer Brand",
+              "confidence": 0.85,
+              "uncertain": false
+            }
+          ],
+          "themeStatus": "ok",
+          "exchange": "XNAS",
+          "tvSymbol": "NASDAQ:GNLN",
+          "newsSummary": null,
+          "bullFactors": [],
+          "bearFactors": [],
+          "setupGrade": null
+        },
+        {
+          "sym": "MSAI",
+          "hod": 93,
+          "hodExact": 93.39,
+          "news": [
+            "Form 8-K",
+            "MultiSensor AI Board Authorizes $1 Million Share Repurchase Program"
+          ],
+          "tag": "SHARE-BUYBACK",
+          "name": "MultiSensor AI Holdings, Inc. Common Stock",
+          "sector": "Technology",
+          "country": "US",
+          "floatM": 1.44,
+          "floatTier": "Micro",
+          "floatSrc": "FP",
+          "fp": {
+            "hqCountry": "United States",
+            "hqCode": "US",
+            "incCountry": "United States",
+            "incCode": "US",
+            "shares": 2218278,
+            "sharesAsOf": "2026-11-09",
+            "float": 1443137,
+            "floatReliable": true,
+            "canSellNow": true,
+            "canSellHow": [
+              "atm",
+              "shelf"
+            ],
+            "canSellLine": "2026 Sales Agreement (Roth / H.C. Wainwright) ($60.00M left) (sells under shelf 333-284437, not on top of it); S-3 shelf 333-284437 ($2.12M left); S-3 shelf 333-292106 ($2.12M left). Up to about $2.12M over the next 12 months (the baby-shelf limit is per company: the shelves share it; ATM sales come out of it, not on…",
+            "otherDilution": null,
+            "pendingRegs": 0,
+            "dilutionRisk": "Medium",
+            "ratings": {
+              "offering": "Medium",
+              "overhead": "High",
+              "historical": "High",
+              "cash": "Low"
+            },
+            "cashUsd": 20402000,
+            "netCashUsd": 19210800,
+            "cashAsOf": "2026-09-30",
+            "runwayMonths": 38.7,
+            "splits": [
+              {
+                "ratio": 40,
+                "direction": "reverse",
+                "effective": "2026-04-13"
+              }
+            ],
+            "deficiencyNotice": null,
+            "page": null,
+            "built": "2026-12-12 06:06 ET"
+          },
+          "marketCap": "$9M",
+          "riskBadges": [
+            "Float 1.44M"
+          ],
+          "sections": [
+            {
+              "title": "Why it ran",
+              "emoji": null,
+              "bullets": [
+                "No filings or news catalyst — social-driven",
+                "Float 1.44M + RelVol 19.9x"
+              ],
+              "prose": null
+            }
+          ],
+          "reasons": [
+            "No filings or news catalyst — social-driven",
+            "Float 1.44M + RelVol 19.9x"
+          ],
+          "insights": [],
+          "jmtNotes": [],
+          "tldr": [],
+          "prevClose": 2.27,
+          "open": 3.96,
+          "gapPct": 74.45,
+          "time": "regular session",
+          "session": "morning",
+          "high": 4.39,
+          "hodTimeExact": "10:30 AM ET",
+          "close": 3.99,
+          "fade": 9,
+          "fadeExact": 9.11,
+          "vwap": 3.8751,
+          "vsVwap": "above",
+          "pmHigh": 3.73,
+          "volRaw": "70.2M",
+          "volDollar": 272116028,
+          "relVol": 19.9,
+          "avgVolM": 3.5,
+          "ssr": false,
+          "reverseSplit": null,
+          "newsHeadlines": [
+            "Form 8-K",
+            "MultiSensor AI Board Authorizes $1 Million Share Repurchase Program"
+          ],
+          "newsItems": [
+            {
+              "title": "Form 8-K",
+              "url": "https://www.sec.gov/Archives/edgar/data/1863990/000110465926136768/msai-20261214x8k.htm",
+              "publisher": "SEC EDGAR",
+              "published_utc": "2026-12-14T21:00:00Z",
+              "source_type": "SEC",
+              "form": "8-K",
+              "rel": "after"
+            },
+            {
+              "title": "MultiSensor AI Board Authorizes $1 Million Share Repurchase Program",
+              "url": "https://www.stocktitan.net/news/MSAI/multi-sensor-ai-board-authorizes-1-million-share-repurchase-g3kgn4kltwti.html",
+              "publisher": "StockTitan",
+              "published_utc": "2026-12-14T13:00:00Z",
+              "source_type": "PR",
+              "rel": "before"
+            }
+          ],
+          "newsStatus": "ok",
+          "themes": [
+            {
+              "theme": "AI",
+              "confidence": 0.75,
+              "uncertain": false
+            }
+          ],
+          "themeStatus": "ok",
+          "exchange": "XNAS",
+          "tvSymbol": "NASDAQ:MSAI",
+          "newsSummary": null,
+          "bullFactors": [],
+          "bearFactors": [],
+          "setupGrade": null
+        },
+        {
+          "sym": "FAMI",
+          "hod": 87,
+          "hodExact": 87.5,
+          "news": [
+            "FARMMI Subsidiary Signs Construction Materials Delivery Cooperation Agreement, Expanding Its Logistics Services into the Construction Materials Sector"
+          ],
+          "tag": "CONTRACT",
+          "name": "Farmmi, Inc. Class A Ordinary Shares",
+          "sector": "Consumer Defensive",
+          "country": "CN",
+          "floatM": 42.42,
+          "floatTier": "Thick",
+          "floatSrc": "FP",
+          "fp": {
+            "hqCountry": "China",
+            "hqCode": "CN",
+            "incCountry": "Cayman Islands",
+            "incCode": "KY",
+            "shares": 42422303,
+            "sharesAsOf": "2026-08-17",
+            "float": 42418348,
+            "floatReliable": true,
+            "canSellNow": false,
+            "canSellHow": [
+              "resale"
+            ],
+            "canSellLine": "The Jun 17, 2026 sale leaves the 12-month window Jun 17, 2027, but the sales after it still use the limit, so no room comes back that day.",
+            "otherDilution": "5.00M warrant shares can be exercised now (pre-funded) 10.39M shares from convertibles can convert now",
+            "pendingRegs": 0,
+            "dilutionRisk": "Medium",
+            "ratings": {
+              "offering": "Low",
+              "overhead": "Medium",
+              "historical": "High",
+              "cash": "Low"
+            },
+            "cashUsd": 249252,
+            "netCashUsd": null,
+            "cashAsOf": "2026-03-31",
+            "runwayMonths": 33.8,
+            "splits": [
+              {
+                "ratio": 12,
+                "direction": "reverse",
+                "effective": "2025-03-17"
+              },
+              {
+                "ratio": 8,
+                "direction": "reverse",
+                "effective": "2023-09-21"
+              }
+            ],
+            "deficiencyNotice": null,
+            "page": null,
+            "built": "2026-12-12 06:06 ET"
+          },
+          "marketCap": "$11M",
+          "riskBadges": [],
+          "sections": [
+            {
+              "title": "Why it ran",
+              "emoji": null,
+              "bullets": [
+                "No direct catalyst — sector/sympathy driven"
+              ],
+              "prose": null
+            }
+          ],
+          "reasons": [
+            "No direct catalyst — sector/sympathy driven"
+          ],
+          "insights": [],
+          "jmtNotes": [],
+          "tldr": [],
+          "prevClose": 0.228,
+          "open": 0.1985,
+          "gapPct": -12.94,
+          "time": "premarket",
+          "session": "premarket",
+          "high": 0.4275,
+          "hodTimeExact": "02:28 AM ET",
+          "close": 0.2676,
+          "fade": 37,
+          "fadeExact": 37.42,
+          "vwap": 0.3179,
+          "vsVwap": "below",
+          "pmHigh": 0.2479,
+          "volRaw": "72.3M",
+          "volDollar": 22968837,
+          "relVol": 1.3,
+          "avgVolM": 55.7,
+          "ssr": false,
+          "reverseSplit": null,
+          "newsHeadlines": [
+            "FARMMI Subsidiary Signs Construction Materials Delivery Cooperation Agreement, Expanding Its Logistics Services into the Construction Materials Sector"
+          ],
+          "newsItems": [
+            {
+              "title": "FARMMI Subsidiary Signs Construction Materials Delivery Cooperation Agreement, Expanding Its Logistics Services into the Construction Materials Sector",
+              "url": "https://www.stocktitan.net/news/FAMI/farmmi-subsidiary-signs-construction-materials-delivery-cooperation-8ec6xcyck4yv.html",
+              "publisher": "StockTitan",
+              "published_utc": "2026-12-09T09:00:00Z",
+              "source_type": "PR",
+              "rel": "before"
+            }
+          ],
+          "newsStatus": "ok",
+          "themes": [
+            {
+              "theme": "Logistics",
+              "confidence": 0.85,
+              "uncertain": false
+            },
+            {
+              "theme": "China Rig",
+              "confidence": 0.6,
+              "uncertain": false
+            }
+          ],
+          "themeStatus": "ok",
+          "exchange": "XNAS",
+          "tvSymbol": "NASDAQ:FAMI",
+          "newsSummary": null,
+          "bullFactors": [],
+          "bearFactors": [],
+          "setupGrade": null
+        },
+        {
+          "sym": "BIYA",
+          "hod": 65,
+          "hodExact": 65.82,
+          "news": [],
+          "tag": "NO-NEWS",
+          "name": "Baiya International Group Inc Class A Ordinary Shares",
+          "sector": "Technology",
+          "country": "CN",
+          "floatM": 722.1,
+          "floatTier": "Mega Thick",
+          "floatSrc": "AE",
+          "fp": {
+            "hqCountry": "China",
+            "hqCode": "CN",
+            "incCountry": null,
+            "incCode": null,
+            "shares": 4015475,
+            "sharesAsOf": "2026-10-14",
+            "float": 4015184,
+            "floatReliable": false,
+            "canSellNow": true,
+            "canSellHow": [
+              "shelf",
+              "resale"
+            ],
+            "canSellLine": "Standby Equity Subscription Agreements (Feb 26, 2026); F-3 universal shelf (primary) ($1.31M left). Up to about $1.31M over the next 12 months.",
+            "otherDilution": "A private placement needs no registration",
+            "pendingRegs": 0,
+            "dilutionRisk": "Medium",
+            "ratings": {
+              "offering": "Medium",
+              "overhead": "High",
+              "historical": "High",
+              "cash": "Low"
+            },
+            "cashUsd": 4889771,
+            "netCashUsd": 4721382,
+            "cashAsOf": "2026-06-30",
+            "runwayMonths": 153.3,
+            "splits": [
+              {
+                "ratio": 10,
+                "direction": "reverse",
+                "effective": "2026-07-13"
+              },
+              {
+                "ratio": 25,
+                "direction": "reverse",
+                "effective": "2025-12-30"
+              }
+            ],
+            "deficiencyNotice": null,
+            "page": null,
+            "built": "2026-12-12 06:06 ET"
+          },
+          "marketCap": "$8M",
+          "riskBadges": [],
+          "sections": [
+            {
+              "title": "Why it ran",
+              "emoji": null,
+              "bullets": [
+                "No direct catalyst — sector/sympathy driven"
+              ],
+              "prose": null
+            }
+          ],
+          "reasons": [
+            "No direct catalyst — sector/sympathy driven"
+          ],
+          "insights": [],
+          "jmtNotes": [],
+          "tldr": [],
+          "prevClose": 1.2001,
+          "open": 1.2,
+          "gapPct": -0.01,
+          "time": "regular session",
+          "session": "after-hours",
+          "high": 1.99,
+          "hodTimeExact": "04:59 PM ET",
+          "close": 1.96,
+          "fade": 1,
+          "fadeExact": 1.51,
+          "vwap": 1.4425,
+          "vsVwap": "above",
+          "pmHigh": null,
+          "volRaw": "672K",
+          "volDollar": 969986,
+          "relVol": 9.0,
+          "avgVolM": 0.1,
+          "ssr": false,
+          "reverseSplit": null,
+          "newsHeadlines": [],
+          "newsItems": [],
+          "newsStatus": "none",
+          "themes": [
+            {
+              "theme": "China Rig",
+              "confidence": 0.85,
+              "uncertain": false
+            }
+          ],
+          "themeStatus": "ok",
+          "exchange": "XNAS",
+          "tvSymbol": "NASDAQ:BIYA",
+          "newsSummary": null,
+          "bullFactors": [],
+          "bearFactors": [],
+          "setupGrade": null
+        },
+        {
+          "sym": "PMAX",
+          "hod": 59,
+          "hodExact": 59.77,
+          "news": [
+            "Powell Max Strengthens Strategic Position in Remington Acquisition"
+          ],
+          "tag": "ACQUISITION",
+          "name": "Powell Max Limited Class A Ordinary Shares",
+          "sector": "Technology",
+          "country": "US",
+          "floatM": 722.1,
+          "floatTier": "Mega Thick",
+          "floatSrc": "AE",
+          "fp": {
+            "hqCountry": "United States",
+            "hqCode": "US",
+            "incCountry": "British Virgin Islands",
+            "incCode": "VG",
+            "shares": 2820367,
+            "sharesAsOf": "2026-10-21",
+            "float": 2250761,
+            "floatReliable": false,
+            "canSellNow": true,
+            "canSellHow": [
+              "shelf",
+              "resale"
+            ],
+            "canSellLine": "F-3 universal shelf (primary) ($978K left). Up to about $978K over the next 12 months.",
+            "otherDilution": "682.7K warrant shares can be exercised now (pre-funded) 242.1K more resellable from Feb 24, 2027 (Rule 144)",
+            "pendingRegs": 0,
+            "dilutionRisk": "Medium",
+            "ratings": {
+              "offering": "Low",
+              "overhead": "Medium",
+              "historical": "High",
+              "cash": "Low"
+            },
+            "cashUsd": 881268,
+            "netCashUsd": 19325536,
+            "cashAsOf": "2025-12-31",
+            "runwayMonths": 206.3,
+            "splits": [
+              {
+                "ratio": 10,
+                "direction": "reverse",
+                "effective": "2026-04-17"
+              },
+              {
+                "ratio": 8,
+                "direction": "reverse",
+                "effective": "2025-10-06"
+              }
+            ],
+            "deficiencyNotice": null,
+            "page": null,
+            "built": "2026-12-12 06:06 ET"
+          },
+          "marketCap": "$2M",
+          "riskBadges": [],
+          "sections": [
+            {
+              "title": "Why it ran",
+              "emoji": null,
+              "bullets": [
+                "Material news catalyst from credible publisher",
+                "Clean capital structure — no active ATM/shelf/ITM warrants"
+              ],
+              "prose": null
+            }
+          ],
+          "reasons": [
+            "Material news catalyst from credible publisher",
+            "Clean capital structure — no active ATM/shelf/ITM warrants"
+          ],
+          "insights": [],
+          "jmtNotes": [],
+          "tldr": [],
+          "prevClose": 0.6572,
+          "open": 0.6629,
+          "gapPct": 0.87,
+          "time": "regular session",
+          "session": "afternoon",
+          "high": 1.05,
+          "hodTimeExact": "02:19 PM ET",
+          "close": 0.7873,
+          "fade": 25,
+          "fadeExact": 25.02,
+          "vwap": 0.8637,
+          "vsVwap": "below",
+          "pmHigh": 0.715,
+          "volRaw": "9.8M",
+          "volDollar": 8458902,
+          "relVol": 12.4,
+          "avgVolM": 0.8,
+          "ssr": false,
+          "reverseSplit": null,
+          "newsHeadlines": [
+            "Powell Max Strengthens Strategic Position in Remington Acquisition"
+          ],
+          "newsItems": [
+            {
+              "title": "Powell Max Strengthens Strategic Position in Remington Acquisition",
+              "url": "https://www.stocktitan.net/news/PMAX/powell-max-strengthens-strategic-position-in-remington-u1utbjfx1bes.html",
+              "publisher": "StockTitan",
+              "published_utc": "2026-12-14T13:30:00Z",
+              "source_type": "PR",
+              "rel": "after"
+            }
+          ],
+          "newsStatus": "ok",
+          "themes": [],
+          "themeStatus": "none",
+          "exchange": "XNAS",
+          "tvSymbol": "NASDAQ:PMAX",
+          "newsSummary": null,
+          "bullFactors": [],
+          "bearFactors": [],
+          "setupGrade": null
+        }
+      ],
+      "hod": 414,
+      "fade": 33,
+      "hodTime": "regular session",
+      "theme": "Hot Tape",
+      "note": "ESYN led +414.13% (34% fade). 3/10 held <20% fade. news: ESYN — \"Form 8-K\".",
+      "aiSummary": null
+    },
     {
       "date": "2026-12-11",
       "runners": [

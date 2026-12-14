@@ -46,6 +46,18 @@
    ],
    "source": "FirstPrint",
    "asOf": "2026-12-12"
+  },
+  "2026-12-14": {
+   "supply": "ESYN cannot sell today (no effective shelf, nothing pending); GNLN's ATM has about $862K of room. YAAS's ATM has about $288K and BYSI's about $9.46M; BYSI's estimated cash is below zero.",
+   "watch": "ESYN is past its Nov 25 deficiency deadline and has the least overhead supply, but 156M unregistered warrants at $0.63 are resellable from Feb 10, 2027. BYSI's bid-price notice runs to Mar 16, 2027; YAAS reverse split 1-for-6 on Nov 27.",
+   "tickers": [
+    "ESYN",
+    "GNLN",
+    "YAAS",
+    "BYSI"
+   ],
+   "source": "FirstPrint",
+   "asOf": "2026-12-14"
   }
  }
 }
