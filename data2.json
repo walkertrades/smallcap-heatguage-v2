@@ -1,7 +1,7 @@
 {
   "schema": "heat-gauge.v1",
-  "exportedAt": "2026-12-27T16:42:51.710968Z",
-  "count": 10478,
+  "exportedAt": "2026-12-27T17:56:58.963784Z",
+  "count": 10488,
   "thresholds": {
     "hodHot": 150,
     "hodNeutralLo": 100,
@@ -9,6 +9,938 @@
     "fadeCold": 40
   },
   "entries": [
+    {
+      "date": "2026-12-16",
+      "runners": [
+        {
+          "sym": "OLB",
+          "hod": 166,
+          "hodExact": 166.85,
+          "news": [
+            "The OLB Group Puts At-the-Market Offering on Hold Until Nasdaq Compliance Is Complete, Taking Decisive Action to Protect Stockholder Value",
+            "424B5 offering"
+          ],
+          "tag": "COMPLIANCE",
+          "name": "The OLB Group, Inc. Common Stock",
+          "sector": "Technology",
+          "country": "US",
+          "floatM": 717.81,
+          "floatTier": "Mega Thick",
+          "floatSrc": "AE",
+          "fp": null,
+          "marketCap": "$31M",
+          "riskBadges": [],
+          "sections": [
+            {
+              "title": "Why it ran",
+              "emoji": null,
+              "bullets": [
+                "No direct catalyst — sector/sympathy driven"
+              ],
+              "prose": null
+            }
+          ],
+          "reasons": [
+            "No direct catalyst — sector/sympathy driven"
+          ],
+          "insights": [],
+          "jmtNotes": [],
+          "tldr": [],
+          "prevClose": 0.1255,
+          "open": 0.261,
+          "gapPct": 107.97,
+          "time": "regular session",
+          "session": "morning",
+          "high": 0.3349,
+          "hodTimeExact": "10:41 AM ET",
+          "close": 0.2242,
+          "fade": 33,
+          "fadeExact": 33.05,
+          "vwap": 0.2534,
+          "vsVwap": "below",
+          "pmHigh": 6.53,
+          "volRaw": "471.2M",
+          "volDollar": 119407118,
+          "relVol": 463.6,
+          "avgVolM": 1.0,
+          "ssr": false,
+          "reverseSplit": null,
+          "newsHeadlines": [
+            "The OLB Group Puts At-the-Market Offering on Hold Until Nasdaq Compliance Is Complete, Taking Decisive Action to Protect Stockholder Value",
+            "424B5 offering"
+          ],
+          "newsItems": [
+            {
+              "title": "The OLB Group Puts At-the-Market Offering on Hold Until Nasdaq Compliance Is Complete, Taking Decisive Action to Protect Stockholder Value",
+              "url": "https://www.stocktitan.net/news/OLB/the-olb-group-puts-at-the-market-offering-on-hold-until-nasdaq-eibxeil0w7o0.html",
+              "publisher": "StockTitan",
+              "published_utc": "2026-12-16T13:00:00Z",
+              "source_type": "PR",
+              "rel": "before"
+            },
+            {
+              "title": "424B5 offering",
+              "url": "https://www.sec.gov/Archives/edgar/data/1314196/000118518526005985/olbgroup424b5121126.htm",
+              "publisher": "SEC EDGAR",
+              "published_utc": "2026-12-11T21:00:00Z",
+              "source_type": "SEC",
+              "form": "424B5",
+              "rel": "before"
+            }
+          ],
+          "newsStatus": "ok",
+          "themes": [
+            {
+              "theme": "Nasdaq Compliance",
+              "confidence": 0.95,
+              "uncertain": false
+            }
+          ],
+          "themeStatus": "ok",
+          "exchange": "XNAS",
+          "tvSymbol": "NASDAQ:OLB",
+          "newsSummary": null,
+          "bullFactors": [],
+          "bearFactors": [],
+          "setupGrade": null
+        },
+        {
+          "sym": "CSAI",
+          "hod": 150,
+          "hodExact": 150.86,
+          "news": [
+            "Form 8-K",
+            "Cloudastructure to Acquire Independently Evaluated Helium Portfolio to Supply Critical Technology End Markets Including Semiconductor Manufacturing, AI, Space and Medical Technologies"
+          ],
+          "tag": "ACQUISITION",
+          "name": "Cloudastructure, Inc. Class A Common Stock",
+          "sector": "Technology",
+          "country": "US",
+          "floatM": 717.81,
+          "floatTier": "Mega Thick",
+          "floatSrc": "AE",
+          "fp": null,
+          "marketCap": "$31M",
+          "riskBadges": [],
+          "sections": [
+            {
+              "title": "Why it ran",
+              "emoji": null,
+              "bullets": [
+                "No direct catalyst — sector/sympathy driven"
+              ],
+              "prose": null
+            }
+          ],
+          "reasons": [
+            "No direct catalyst — sector/sympathy driven"
+          ],
+          "insights": [],
+          "jmtNotes": [],
+          "tldr": [],
+          "prevClose": 0.382,
+          "open": 0.3989,
+          "gapPct": 4.42,
+          "time": "regular session",
+          "session": "after-hours",
+          "high": 0.9583,
+          "hodTimeExact": "05:29 PM ET",
+          "close": 0.8245,
+          "fade": 13,
+          "fadeExact": 13.96,
+          "vwap": 0.8087,
+          "vsVwap": "above",
+          "pmHigh": 0.4228,
+          "volRaw": "132.0M",
+          "volDollar": 106710171,
+          "relVol": 18.6,
+          "avgVolM": 7.1,
+          "ssr": false,
+          "reverseSplit": null,
+          "newsHeadlines": [
+            "Form 8-K",
+            "Cloudastructure to Acquire Independently Evaluated Helium Portfolio to Supply Critical Technology End Markets Including Semiconductor Manufacturing, AI, Space and Medical Technologies"
+          ],
+          "newsItems": [
+            {
+              "title": "Form 8-K",
+              "url": "https://www.sec.gov/Archives/edgar/data/1709628/000168316826009567/cloud_8k.htm",
+              "publisher": "SEC EDGAR",
+              "published_utc": "2026-12-16T21:00:00Z",
+              "source_type": "SEC",
+              "form": "8-K",
+              "rel": "after"
+            },
+            {
+              "title": "Cloudastructure to Acquire Independently Evaluated Helium Portfolio to Supply Critical Technology End Markets Including Semiconductor Manufacturing, AI, Space and Medical Technologies",
+              "url": "https://www.stocktitan.net/news/CSAI/cloudastructure-to-acquire-independently-evaluated-helium-portfolio-q9c04cf7q5uv.html",
+              "publisher": "StockTitan",
+              "published_utc": "2026-12-16T15:30:00Z",
+              "source_type": "PR",
+              "rel": "after"
+            }
+          ],
+          "newsStatus": "ok",
+          "themes": [
+            {
+              "theme": "Semiconductor",
+              "confidence": 0.85,
+              "uncertain": false
+            },
+            {
+              "theme": "AI",
+              "confidence": 0.7,
+              "uncertain": false
+            },
+            {
+              "theme": "Space",
+              "confidence": 0.55,
+              "uncertain": true
+            }
+          ],
+          "themeStatus": "ok",
+          "exchange": "XNAS",
+          "tvSymbol": "NASDAQ:CSAI",
+          "newsSummary": null,
+          "bullFactors": [],
+          "bearFactors": [],
+          "setupGrade": null
+        },
+        {
+          "sym": "AMOD",
+          "hod": 135,
+          "hodExact": 135.46,
+          "news": [
+            "Form 8-K"
+          ],
+          "tag": "SYMPATHY",
+          "name": "Alpha Modus Holdings, Inc. Class A Common Stock",
+          "sector": "Technology",
+          "country": "US",
+          "floatM": 717.81,
+          "floatTier": "Mega Thick",
+          "floatSrc": "AE",
+          "fp": null,
+          "marketCap": "$31M",
+          "riskBadges": [],
+          "sections": [
+            {
+              "title": "Why it ran",
+              "emoji": null,
+              "bullets": [
+                "No direct catalyst — sector/sympathy driven"
+              ],
+              "prose": null
+            }
+          ],
+          "reasons": [
+            "No direct catalyst — sector/sympathy driven"
+          ],
+          "insights": [],
+          "jmtNotes": [],
+          "tldr": [],
+          "prevClose": 0.0454,
+          "open": 0.04,
+          "gapPct": -11.89,
+          "time": "regular session",
+          "session": "after-hours",
+          "high": 0.1069,
+          "hodTimeExact": "10:40 PM ET",
+          "close": 0.1052,
+          "fade": 1,
+          "fadeExact": 1.59,
+          "vwap": 0.0787,
+          "vsVwap": "above",
+          "pmHigh": null,
+          "volRaw": "494.8M",
+          "volDollar": 38938866,
+          "relVol": 8.5,
+          "avgVolM": 58.4,
+          "ssr": false,
+          "reverseSplit": null,
+          "newsHeadlines": [
+            "Form 8-K"
+          ],
+          "newsItems": [
+            {
+              "title": "Form 8-K",
+              "url": "https://www.sec.gov/Archives/edgar/data/1862463/000149315226055968/form8-k.htm",
+              "publisher": "SEC EDGAR",
+              "published_utc": "2026-12-09T21:00:00Z",
+              "source_type": "SEC",
+              "form": "8-K",
+              "rel": "before"
+            }
+          ],
+          "newsStatus": "ok",
+          "themes": [],
+          "themeStatus": "none",
+          "exchange": "XNAS",
+          "tvSymbol": "NASDAQ:AMOD",
+          "newsSummary": null,
+          "bullFactors": [],
+          "bearFactors": [],
+          "setupGrade": null
+        },
+        {
+          "sym": "MB",
+          "hod": 131,
+          "hodExact": 131.7,
+          "news": [
+            "Form 6-K",
+            "MASTERBEEF GROUP Announces Results of Annual General Meeting of Members"
+          ],
+          "tag": "SYMPATHY",
+          "name": "MasterBeef Group Ordinary Shares",
+          "sector": "Technology",
+          "country": "US",
+          "floatM": 717.81,
+          "floatTier": "Mega Thick",
+          "floatSrc": "AE",
+          "fp": null,
+          "marketCap": "$31M",
+          "riskBadges": [],
+          "sections": [
+            {
+              "title": "Why it ran",
+              "emoji": null,
+              "bullets": [
+                "No direct catalyst — sector/sympathy driven"
+              ],
+              "prose": null
+            }
+          ],
+          "reasons": [
+            "No direct catalyst — sector/sympathy driven"
+          ],
+          "insights": [],
+          "jmtNotes": [],
+          "tldr": [],
+          "prevClose": 3.06,
+          "open": 3.69,
+          "gapPct": 20.59,
+          "time": "regular session",
+          "session": "morning",
+          "high": 7.09,
+          "hodTimeExact": "11:16 AM ET",
+          "close": 5.26,
+          "fade": 25,
+          "fadeExact": 25.81,
+          "vwap": 5.5178,
+          "vsVwap": "below",
+          "pmHigh": 4.2,
+          "volRaw": "7.4M",
+          "volDollar": 40957046,
+          "relVol": 19.6,
+          "avgVolM": 0.4,
+          "ssr": false,
+          "reverseSplit": null,
+          "newsHeadlines": [
+            "Form 6-K",
+            "MASTERBEEF GROUP Announces Results of Annual General Meeting of Members"
+          ],
+          "newsItems": [
+            {
+              "title": "Form 6-K",
+              "url": "https://www.sec.gov/Archives/edgar/data/2027265/000149315226056781/form6-k.htm",
+              "publisher": "SEC EDGAR",
+              "published_utc": "2026-12-15T21:00:00Z",
+              "source_type": "SEC",
+              "form": "6-K",
+              "rel": "before"
+            },
+            {
+              "title": "MASTERBEEF GROUP Announces Results of Annual General Meeting of Members",
+              "url": "https://www.stocktitan.net/news/MB/masterbeef-group-announces-results-of-annual-general-meeting-of-9f6q7onsl8pj.html",
+              "publisher": "StockTitan",
+              "published_utc": "2026-12-14T13:30:00Z",
+              "source_type": "PR",
+              "rel": "before"
+            }
+          ],
+          "newsStatus": "ok",
+          "themes": [],
+          "themeStatus": "none",
+          "exchange": "XNAS",
+          "tvSymbol": "NASDAQ:MB",
+          "newsSummary": null,
+          "bullFactors": [],
+          "bearFactors": [],
+          "setupGrade": null
+        },
+        {
+          "sym": "SKIL",
+          "hod": 126,
+          "hodExact": 126.4,
+          "news": [
+            "Skillsoft Reports Financial Results for the Third Quarter of Fiscal 2027",
+            "Form 10-Q",
+            "Form 8-K"
+          ],
+          "tag": "EARNINGS",
+          "name": "Skillsoft Corp.",
+          "sector": "Technology",
+          "country": "US",
+          "floatM": 717.81,
+          "floatTier": "Mega Thick",
+          "floatSrc": "AE",
+          "fp": null,
+          "marketCap": "$31M",
+          "riskBadges": [],
+          "sections": [
+            {
+              "title": "Why it ran",
+              "emoji": null,
+              "bullets": [
+                "No direct catalyst — sector/sympathy driven"
+              ],
+              "prose": null
+            }
+          ],
+          "reasons": [
+            "No direct catalyst — sector/sympathy driven"
+          ],
+          "insights": [],
+          "jmtNotes": [],
+          "tldr": [],
+          "prevClose": 1.78,
+          "open": 1.99,
+          "gapPct": 11.8,
+          "time": "regular session",
+          "session": "after-hours",
+          "high": 4.0299,
+          "hodTimeExact": "05:18 PM ET",
+          "close": 3.65,
+          "fade": 9,
+          "fadeExact": 9.43,
+          "vwap": 3.0886,
+          "vsVwap": "above",
+          "pmHigh": 1.95,
+          "volRaw": "39.3M",
+          "volDollar": 121324362,
+          "relVol": 19.4,
+          "avgVolM": 2.0,
+          "ssr": false,
+          "reverseSplit": null,
+          "newsHeadlines": [
+            "Skillsoft Reports Financial Results for the Third Quarter of Fiscal 2027",
+            "Form 10-Q",
+            "Form 8-K"
+          ],
+          "newsItems": [
+            {
+              "title": "Skillsoft Reports Financial Results for the Third Quarter of Fiscal 2027",
+              "url": "https://www.stocktitan.net/news/SKIL/skillsoft-reports-financial-results-for-the-third-quarter-of-fiscal-swqin3cqg624.html",
+              "publisher": "StockTitan",
+              "published_utc": "2026-12-09T21:05:00Z",
+              "source_type": "PR",
+              "rel": "before"
+            },
+            {
+              "title": "Form 10-Q",
+              "url": "https://www.sec.gov/Archives/edgar/data/1774675/000143774926039245/skil20261031_10q.htm",
+              "publisher": "SEC EDGAR",
+              "published_utc": "2026-12-09T21:00:00Z",
+              "source_type": "SEC",
+              "form": "10-Q",
+              "rel": "before"
+            },
+            {
+              "title": "Form 8-K",
+              "url": "https://www.sec.gov/Archives/edgar/data/1774675/000143774926039244/skil20260915_8k.htm",
+              "publisher": "SEC EDGAR",
+              "published_utc": "2026-12-09T21:00:00Z",
+              "source_type": "SEC",
+              "form": "8-K",
+              "rel": "before"
+            }
+          ],
+          "newsStatus": "ok",
+          "themes": [
+            {
+              "theme": "Education",
+              "confidence": 0.85,
+              "uncertain": false
+            }
+          ],
+          "themeStatus": "ok",
+          "exchange": "XNYS",
+          "tvSymbol": "NYSE:SKIL",
+          "newsSummary": null,
+          "bullFactors": [],
+          "bearFactors": [],
+          "setupGrade": null
+        },
+        {
+          "sym": "LIDR",
+          "hod": 111,
+          "hodExact": 111.57,
+          "news": [
+            "AEye Signs Multi-Year Agreement with Anduril Industries to Deliver Apollo™ Lidar for Defense Platforms",
+            "AEye’s OPTIS™ with Flasheye Completes Qualification Testing with Major U.S. Tolling Provider",
+            "AEye Earns Validation of Apollo™ Lidar Production in Guadalajara, Mexico"
+          ],
+          "tag": "CONTRACT",
+          "name": "AEye, Inc. Class A Common Stock",
+          "sector": "Technology",
+          "country": "US",
+          "floatM": 717.81,
+          "floatTier": "Mega Thick",
+          "floatSrc": "AE",
+          "fp": null,
+          "marketCap": "$31M",
+          "riskBadges": [],
+          "sections": [
+            {
+              "title": "Why it ran",
+              "emoji": null,
+              "bullets": [
+                "No direct catalyst — sector/sympathy driven"
+              ],
+              "prose": null
+            }
+          ],
+          "reasons": [
+            "No direct catalyst — sector/sympathy driven"
+          ],
+          "insights": [],
+          "jmtNotes": [],
+          "tldr": [],
+          "prevClose": 0.5861,
+          "open": 1.17,
+          "gapPct": 99.62,
+          "time": "premarket",
+          "session": "premarket",
+          "high": 1.24,
+          "hodTimeExact": "09:19 AM ET",
+          "close": 1.07,
+          "fade": 13,
+          "fadeExact": 13.71,
+          "vwap": 1.1166,
+          "vsVwap": "below",
+          "pmHigh": 1.45,
+          "volRaw": "198.9M",
+          "volDollar": 222098313,
+          "relVol": 19.2,
+          "avgVolM": 10.4,
+          "ssr": false,
+          "reverseSplit": null,
+          "newsHeadlines": [
+            "AEye Signs Multi-Year Agreement with Anduril Industries to Deliver Apollo™ Lidar for Defense Platforms",
+            "AEye’s OPTIS™ with Flasheye Completes Qualification Testing with Major U.S. Tolling Provider",
+            "AEye Earns Validation of Apollo™ Lidar Production in Guadalajara, Mexico"
+          ],
+          "newsItems": [
+            {
+              "title": "AEye Signs Multi-Year Agreement with Anduril Industries to Deliver Apollo™ Lidar for Defense Platforms",
+              "url": "https://www.stocktitan.net/news/LIDR/a-eye-signs-multi-year-agreement-with-anduril-industries-to-deliver-839bnj7zw760.html",
+              "publisher": "StockTitan",
+              "published_utc": "2026-12-16T12:05:00Z",
+              "source_type": "PR",
+              "rel": "before"
+            },
+            {
+              "title": "AEye’s OPTIS™ with Flasheye Completes Qualification Testing with Major U.S. Tolling Provider",
+              "url": "https://www.stocktitan.net/news/LIDR/a-eye-s-optistm-with-flasheye-completes-qualification-testing-with-809q5se5kmkt.html",
+              "publisher": "StockTitan",
+              "published_utc": "2026-12-15T12:05:00Z",
+              "source_type": "PR",
+              "rel": "before"
+            },
+            {
+              "title": "AEye Earns Validation of Apollo™ Lidar Production in Guadalajara, Mexico",
+              "url": "https://www.stocktitan.net/news/LIDR/a-eye-earns-validation-of-apollo-tm-lidar-production-in-guadalajara-5xn7njoncg1c.html",
+              "publisher": "StockTitan",
+              "published_utc": "2026-12-14T12:05:00Z",
+              "source_type": "PR",
+              "rel": "before"
+            }
+          ],
+          "newsStatus": "ok",
+          "themes": [
+            {
+              "theme": "Defense",
+              "confidence": 0.95,
+              "uncertain": false
+            },
+            {
+              "theme": "Drone/UAV",
+              "confidence": 0.75,
+              "uncertain": false
+            }
+          ],
+          "themeStatus": "ok",
+          "exchange": "XNAS",
+          "tvSymbol": "NASDAQ:LIDR",
+          "newsSummary": null,
+          "bullFactors": [],
+          "bearFactors": [],
+          "setupGrade": null
+        },
+        {
+          "sym": "SEGG",
+          "hod": 91,
+          "hodExact": 91.62,
+          "news": [
+            "SEGG Media Relaunches Sports.com, Putting All Three Business Lines in Operation",
+            "Form 10-Q",
+            "SEGG Media Reports Third-Quarter Revenue of $2.6 Million, Up 1,794% From a Year Earlier"
+          ],
+          "tag": "EARNINGS",
+          "name": "Sports Entertainment Gaming Global Corporation Common Stock",
+          "sector": "Technology",
+          "country": "US",
+          "floatM": 717.81,
+          "floatTier": "Mega Thick",
+          "floatSrc": "AE",
+          "fp": null,
+          "marketCap": "$31M",
+          "riskBadges": [],
+          "sections": [
+            {
+              "title": "Why it ran",
+              "emoji": null,
+              "bullets": [
+                "No direct catalyst — sector/sympathy driven"
+              ],
+              "prose": null
+            }
+          ],
+          "reasons": [
+            "No direct catalyst — sector/sympathy driven"
+          ],
+          "insights": [],
+          "jmtNotes": [],
+          "tldr": [],
+          "prevClose": 0.501,
+          "open": 0.4878,
+          "gapPct": -2.63,
+          "time": "regular session",
+          "session": "morning",
+          "high": 0.96,
+          "hodTimeExact": "11:04 AM ET",
+          "close": 0.7936,
+          "fade": 17,
+          "fadeExact": 17.33,
+          "vwap": 0.7417,
+          "vsVwap": "above",
+          "pmHigh": 0.53,
+          "volRaw": "48.0M",
+          "volDollar": 35592979,
+          "relVol": 11.1,
+          "avgVolM": 4.3,
+          "ssr": false,
+          "reverseSplit": null,
+          "newsHeadlines": [
+            "SEGG Media Relaunches Sports.com, Putting All Three Business Lines in Operation",
+            "Form 10-Q",
+            "SEGG Media Reports Third-Quarter Revenue of $2.6 Million, Up 1,794% From a Year Earlier"
+          ],
+          "newsItems": [
+            {
+              "title": "SEGG Media Relaunches Sports.com, Putting All Three Business Lines in Operation",
+              "url": "https://www.stocktitan.net/news/SEGG/segg-media-relaunches-sports-com-putting-all-three-business-lines-in-e8ftdp2snq8i.html",
+              "publisher": "StockTitan",
+              "published_utc": "2026-12-17T19:35:00Z",
+              "source_type": "PR",
+              "rel": "after"
+            },
+            {
+              "title": "Form 10-Q",
+              "url": "https://www.sec.gov/Archives/edgar/data/1673481/000149315226056963/form10-q.htm",
+              "publisher": "SEC EDGAR",
+              "published_utc": "2026-12-16T21:00:00Z",
+              "source_type": "SEC",
+              "form": "10-Q",
+              "rel": "after"
+            },
+            {
+              "title": "SEGG Media Reports Third-Quarter Revenue of $2.6 Million, Up 1,794% From a Year Earlier",
+              "url": "https://www.stocktitan.net/news/SEGG/segg-media-reports-third-quarter-revenue-of-2-6-million-up-1-794-18v6y0jwfs3u.html",
+              "publisher": "StockTitan",
+              "published_utc": "2026-12-16T14:45:00Z",
+              "source_type": "PR",
+              "rel": "before"
+            }
+          ],
+          "newsStatus": "ok",
+          "themes": [],
+          "themeStatus": "none",
+          "exchange": "XNAS",
+          "tvSymbol": "NASDAQ:SEGG",
+          "newsSummary": null,
+          "bullFactors": [],
+          "bearFactors": [],
+          "setupGrade": null
+        },
+        {
+          "sym": "HCAI",
+          "hod": 75,
+          "hodExact": 75.3,
+          "news": [
+            "Huachen AI Parking Management Technology Holding Co., Ltd. (Nasdaq: HCAI) Announces US$6.75M Steel Supply Agreement with Indonesian Buyer and Receives Approximately US$1M Deposit, Bringing 2026 Signed Sales Agreement Value to US$34.41M",
+            "Huachen AI Parking Management Technology Holding Co., Ltd. (Nasdaq: HCAI) Highlights Previously Reported First-Half 2026 Revenue of US$2.473 Million and Gross Margin of 41%, Up from Approximately 6% in Full-Year 2025",
+            "Huachen AI Parking Management Technology Holding Co., Ltd. (Nasdaq: HCAI) Announces US$27.66M Overseas Structural Steel Supply Agreement and Completes Initial Delivery of Approximately US$1.83M, a Milestone for Its Global Supply Business"
+          ],
+          "tag": "CONTRACT",
+          "name": "Huachen AI Parking Management Technology Holding Co., Ltd. Ordinary Shares",
+          "sector": "Technology",
+          "country": "US",
+          "floatM": 717.81,
+          "floatTier": "Mega Thick",
+          "floatSrc": "AE",
+          "fp": null,
+          "marketCap": "$31M",
+          "riskBadges": [],
+          "sections": [
+            {
+              "title": "Why it ran",
+              "emoji": null,
+              "bullets": [
+                "No direct catalyst — sector/sympathy driven"
+              ],
+              "prose": null
+            }
+          ],
+          "reasons": [
+            "No direct catalyst — sector/sympathy driven"
+          ],
+          "insights": [],
+          "jmtNotes": [],
+          "tldr": [],
+          "prevClose": 2.47,
+          "open": 3.91,
+          "gapPct": 58.3,
+          "time": "premarket",
+          "session": "premarket",
+          "high": 4.33,
+          "hodTimeExact": "07:27 AM ET",
+          "close": 3.64,
+          "fade": 15,
+          "fadeExact": 15.94,
+          "vwap": 3.7379,
+          "vsVwap": "below",
+          "pmHigh": 4.87,
+          "volRaw": "30.5M",
+          "volDollar": 113915953,
+          "relVol": 11.9,
+          "avgVolM": 2.6,
+          "ssr": false,
+          "reverseSplit": null,
+          "newsHeadlines": [
+            "Huachen AI Parking Management Technology Holding Co., Ltd. (Nasdaq: HCAI) Announces US$6.75M Steel Supply Agreement with Indonesian Buyer and Receives Approximately US$1M Deposit, Bringing 2026 Signed Sales Agreement Value to US$34.41M",
+            "Huachen AI Parking Management Technology Holding Co., Ltd. (Nasdaq: HCAI) Highlights Previously Reported First-Half 2026 Revenue of US$2.473 Million and Gross Margin of 41%, Up from Approximately 6% in Full-Year 2025",
+            "Huachen AI Parking Management Technology Holding Co., Ltd. (Nasdaq: HCAI) Announces US$27.66M Overseas Structural Steel Supply Agreement and Completes Initial Delivery of Approximately US$1.83M, a Milestone for Its Global Supply Business"
+          ],
+          "newsItems": [
+            {
+              "title": "Huachen AI Parking Management Technology Holding Co., Ltd. (Nasdaq: HCAI) Announces US$6.75M Steel Supply Agreement with Indonesian Buyer and Receives Approximately US$1M Deposit, Bringing 2026 Signed Sales Agreement Value to US$34.41M",
+              "url": "https://www.stocktitan.net/news/HCAI/huachen-ai-parking-management-technology-holding-co-ltd-nasdaq-hcai-c19erx9c8ox9.html",
+              "publisher": "StockTitan",
+              "published_utc": "2026-12-17T12:15:00Z",
+              "source_type": "PR",
+              "rel": "after"
+            },
+            {
+              "title": "Huachen AI Parking Management Technology Holding Co., Ltd. (Nasdaq: HCAI) Highlights Previously Reported First-Half 2026 Revenue of US$2.473 Million and Gross Margin of 41%, Up from Approximately 6% in Full-Year 2025",
+              "url": "https://www.stocktitan.net/news/HCAI/huachen-ai-parking-management-technology-holding-co-ltd-nasdaq-hcai-mp005tl8hwnv.html",
+              "publisher": "StockTitan",
+              "published_utc": "2026-12-16T14:02:00Z",
+              "source_type": "PR",
+              "rel": "after"
+            },
+            {
+              "title": "Huachen AI Parking Management Technology Holding Co., Ltd. (Nasdaq: HCAI) Announces US$27.66M Overseas Structural Steel Supply Agreement and Completes Initial Delivery of Approximately US$1.83M, a Milestone for Its Global Supply Business",
+              "url": "https://www.stocktitan.net/news/HCAI/huachen-ai-parking-management-technology-holding-co-ltd-nasdaq-hcai-yz2f9ifnrhp4.html",
+              "publisher": "StockTitan",
+              "published_utc": "2026-12-16T10:00:00Z",
+              "source_type": "PR",
+              "rel": "before"
+            }
+          ],
+          "newsStatus": "ok",
+          "themes": [],
+          "themeStatus": "none",
+          "exchange": "XNAS",
+          "tvSymbol": "NASDAQ:HCAI",
+          "newsSummary": null,
+          "bullFactors": [],
+          "bearFactors": [],
+          "setupGrade": null
+        },
+        {
+          "sym": "BZAI",
+          "hod": 64,
+          "hodExact": 64.94,
+          "news": [
+            "Blaize Delivers 20,000 Xplorer X600M Accelerators in the Fourth Quarter of 2026",
+            "Blaize X600M M.2 AI Accelerator Approved into U.S. Army UAS Marketplace Provisional Phase"
+          ],
+          "tag": "CONTRACT",
+          "name": "Blaize Holdings, Inc. Common Stock",
+          "sector": "Technology",
+          "country": "US",
+          "floatM": 717.81,
+          "floatTier": "Mega Thick",
+          "floatSrc": "AE",
+          "fp": null,
+          "marketCap": "$31M",
+          "riskBadges": [],
+          "sections": [
+            {
+              "title": "Why it ran",
+              "emoji": null,
+              "bullets": [
+                "Material news catalyst from credible publisher",
+                "Clean capital structure — no active ATM/shelf/ITM warrants"
+              ],
+              "prose": null
+            }
+          ],
+          "reasons": [
+            "Material news catalyst from credible publisher",
+            "Clean capital structure — no active ATM/shelf/ITM warrants"
+          ],
+          "insights": [],
+          "jmtNotes": [],
+          "tldr": [],
+          "prevClose": 0.2122,
+          "open": 0.2318,
+          "gapPct": 9.24,
+          "time": "regular session",
+          "session": "after-hours",
+          "high": 0.35,
+          "hodTimeExact": "10:00 PM ET",
+          "close": 0.2969,
+          "fade": 15,
+          "fadeExact": 15.17,
+          "vwap": 0.2921,
+          "vsVwap": "above",
+          "pmHigh": null,
+          "volRaw": "265.4M",
+          "volDollar": 77529131,
+          "relVol": 3.9,
+          "avgVolM": 67.3,
+          "ssr": false,
+          "reverseSplit": null,
+          "newsHeadlines": [
+            "Blaize Delivers 20,000 Xplorer X600M Accelerators in the Fourth Quarter of 2026",
+            "Blaize X600M M.2 AI Accelerator Approved into U.S. Army UAS Marketplace Provisional Phase"
+          ],
+          "newsItems": [
+            {
+              "title": "Blaize Delivers 20,000 Xplorer X600M Accelerators in the Fourth Quarter of 2026",
+              "url": "https://www.stocktitan.net/news/BZAI/blaize-delivers-20-000-xplorer-x600m-accelerators-in-the-fourth-qzqaz712crby.html",
+              "publisher": "StockTitan",
+              "published_utc": "2026-12-16T13:00:00Z",
+              "source_type": "PR",
+              "rel": "before"
+            },
+            {
+              "title": "Blaize X600M M.2 AI Accelerator Approved into U.S. Army UAS Marketplace Provisional Phase",
+              "url": "https://www.stocktitan.net/news/BZAI/blaize-x600m-m-2-ai-accelerator-approved-into-u-s-army-uas-tfxfhcw6ygll.html",
+              "publisher": "StockTitan",
+              "published_utc": "2026-12-15T13:00:00Z",
+              "source_type": "PR",
+              "rel": "before"
+            }
+          ],
+          "newsStatus": "ok",
+          "themes": [
+            {
+              "theme": "AI",
+              "confidence": 0.95,
+              "uncertain": false
+            },
+            {
+              "theme": "Defense",
+              "confidence": 0.85,
+              "uncertain": false
+            },
+            {
+              "theme": "Drone/UAV",
+              "confidence": 0.8,
+              "uncertain": false
+            }
+          ],
+          "themeStatus": "ok",
+          "exchange": "XNAS",
+          "tvSymbol": "NASDAQ:BZAI",
+          "newsSummary": null,
+          "bullFactors": [],
+          "bearFactors": [],
+          "setupGrade": null
+        },
+        {
+          "sym": "GGR",
+          "hod": 63,
+          "hodExact": 63.11,
+          "news": [],
+          "tag": "NO-NEWS",
+          "name": "Gogoro Inc. Ordinary Shares",
+          "sector": "Technology",
+          "country": "US",
+          "floatM": 717.81,
+          "floatTier": "Mega Thick",
+          "floatSrc": "AE",
+          "fp": null,
+          "marketCap": "$31M",
+          "riskBadges": [],
+          "sections": [
+            {
+              "title": "Why it ran",
+              "emoji": null,
+              "bullets": [
+                "No direct catalyst — sector/sympathy driven"
+              ],
+              "prose": null
+            }
+          ],
+          "reasons": [
+            "No direct catalyst — sector/sympathy driven"
+          ],
+          "insights": [],
+          "jmtNotes": [],
+          "tldr": [],
+          "prevClose": 1.22,
+          "open": 1.34,
+          "gapPct": 9.84,
+          "time": "regular session",
+          "session": "morning",
+          "high": 1.99,
+          "hodTimeExact": "11:23 AM ET",
+          "close": 1.5,
+          "fade": 24,
+          "fadeExact": 24.62,
+          "vwap": 1.5507,
+          "vsVwap": "below",
+          "pmHigh": null,
+          "volRaw": "1.2M",
+          "volDollar": 1896675,
+          "relVol": 18.3,
+          "avgVolM": 0.1,
+          "ssr": false,
+          "reverseSplit": null,
+          "newsHeadlines": [],
+          "newsItems": [],
+          "newsStatus": "none",
+          "themes": [],
+          "themeStatus": "nonews",
+          "exchange": "XNAS",
+          "tvSymbol": "NASDAQ:GGR",
+          "newsSummary": null,
+          "bullFactors": [],
+          "bearFactors": [],
+          "setupGrade": null
+        }
+      ],
+      "hod": 166,
+      "fade": 16,
+      "hodTime": "regular session",
+      "theme": "Active Tape",
+      "note": "OLB led +166.85% (33% fade). 7/10 held <20% fade. news: OLB — \"The OLB Group Puts At-the-Market Offering on Hold Until Nasdaq Compliance Is Complete, Taking Decisive Action to Protect Stockholder Value\".",
+      "aiSummary": null
+    },
     {
       "date": "2026-12-15",
       "runners": [
