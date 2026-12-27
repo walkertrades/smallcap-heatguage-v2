@@ -1,7 +1,7 @@
 {
   "schema": "heat-gauge.v1",
-  "exportedAt": "2026-12-27T18:05:22.651777Z",
-  "count": 10508,
+  "exportedAt": "2026-12-27T18:09:14.056111Z",
+  "count": 10518,
   "thresholds": {
     "hodHot": 150,
     "hodNeutralLo": 100,
@@ -9,6 +9,915 @@
     "fadeCold": 40
   },
   "entries": [
+    {
+      "date": "2026-12-21",
+      "runners": [
+        {
+          "sym": "DOGZ",
+          "hod": 182,
+          "hodExact": 182.56,
+          "news": [
+            "Dogness Unveils Wireless AI Pet Feeders at the 2026 Master Concept Solution Day in Shenzhen, Advancing Smart Pet Care Applications"
+          ],
+          "tag": "SYMPATHY",
+          "name": "Dogness (International) Corporation Class A Common Stock",
+          "sector": "Technology",
+          "country": "US",
+          "floatM": 717.81,
+          "floatTier": "Mega Thick",
+          "floatSrc": "AE",
+          "fp": null,
+          "marketCap": "$31M",
+          "riskBadges": [],
+          "sections": [
+            {
+              "title": "Why it ran",
+              "emoji": null,
+              "bullets": [
+                "No direct catalyst — sector/sympathy driven"
+              ],
+              "prose": null
+            }
+          ],
+          "reasons": [
+            "No direct catalyst — sector/sympathy driven"
+          ],
+          "insights": [],
+          "jmtNotes": [],
+          "tldr": [],
+          "prevClose": 0.453,
+          "open": 0.5095,
+          "gapPct": 12.47,
+          "time": "premarket",
+          "session": "premarket",
+          "high": 1.28,
+          "hodTimeExact": "05:02 AM ET",
+          "close": 0.9565,
+          "fade": 25,
+          "fadeExact": 25.27,
+          "vwap": 0.9681,
+          "vsVwap": "below",
+          "pmHigh": 1.28,
+          "volRaw": "169.4M",
+          "volDollar": 164011234,
+          "relVol": 9.9,
+          "avgVolM": 17.1,
+          "ssr": false,
+          "reverseSplit": null,
+          "newsHeadlines": [
+            "Dogness Unveils Wireless AI Pet Feeders at the 2026 Master Concept Solution Day in Shenzhen, Advancing Smart Pet Care Applications"
+          ],
+          "newsItems": [
+            {
+              "title": "Dogness Unveils Wireless AI Pet Feeders at the 2026 Master Concept Solution Day in Shenzhen, Advancing Smart Pet Care Applications",
+              "url": "https://www.stocktitan.net/news/DOGZ/dogness-unveils-wireless-ai-pet-feeders-at-the-2026-master-concept-am817ewegif4.html",
+              "publisher": "StockTitan",
+              "published_utc": "2026-12-17T13:30:00Z",
+              "source_type": "PR",
+              "rel": "before"
+            }
+          ],
+          "newsStatus": "ok",
+          "themes": [
+            {
+              "theme": "AI",
+              "confidence": 0.6,
+              "uncertain": false
+            },
+            {
+              "theme": "Consumer Brand",
+              "confidence": 0.5,
+              "uncertain": true
+            }
+          ],
+          "themeStatus": "ok",
+          "exchange": "XNAS",
+          "tvSymbol": "NASDAQ:DOGZ",
+          "newsSummary": null,
+          "bullFactors": [],
+          "bearFactors": [],
+          "setupGrade": null
+        },
+        {
+          "sym": "CSBR",
+          "hod": 167,
+          "hodExact": 167.11,
+          "news": [
+            "Form 8-K",
+            "Champions Oncology Announces Corellia AI's Exclusive Licensing Agreement with Ipsen in a Deal Worth up to $880 Million",
+            "Form 10-Q",
+            "Champions Oncology Reports Revenue of $16.2 Million"
+          ],
+          "tag": "CONTRACT",
+          "name": "Champions Oncology, Inc.",
+          "sector": "Technology",
+          "country": "US",
+          "floatM": 717.81,
+          "floatTier": "Mega Thick",
+          "floatSrc": "AE",
+          "fp": null,
+          "marketCap": "$31M",
+          "riskBadges": [],
+          "sections": [
+            {
+              "title": "Why it ran",
+              "emoji": null,
+              "bullets": [
+                "No direct catalyst — sector/sympathy driven"
+              ],
+              "prose": null
+            }
+          ],
+          "reasons": [
+            "No direct catalyst — sector/sympathy driven"
+          ],
+          "insights": [],
+          "jmtNotes": [],
+          "tldr": [],
+          "prevClose": 6.75,
+          "open": 12.16,
+          "gapPct": 80.15,
+          "time": "regular session",
+          "session": "morning",
+          "high": 18.03,
+          "hodTimeExact": "10:50 AM ET",
+          "close": 13.1,
+          "fade": 27,
+          "fadeExact": 27.34,
+          "vwap": 15.6349,
+          "vsVwap": "below",
+          "pmHigh": 13.31,
+          "volRaw": "29.1M",
+          "volDollar": 455514932,
+          "relVol": 19.9,
+          "avgVolM": 1.5,
+          "ssr": false,
+          "reverseSplit": null,
+          "newsHeadlines": [
+            "Form 8-K",
+            "Champions Oncology Announces Corellia AI's Exclusive Licensing Agreement with Ipsen in a Deal Worth up to $880 Million",
+            "Form 10-Q",
+            "Champions Oncology Reports Revenue of $16.2 Million"
+          ],
+          "newsItems": [
+            {
+              "title": "Form 8-K",
+              "url": "https://www.sec.gov/Archives/edgar/data/771856/000162828026080560/csbr-20261218.htm",
+              "publisher": "SEC EDGAR",
+              "published_utc": "2026-12-21T21:00:00Z",
+              "source_type": "SEC",
+              "form": "8-K",
+              "rel": "after"
+            },
+            {
+              "title": "Champions Oncology Announces Corellia AI's Exclusive Licensing Agreement with Ipsen in a Deal Worth up to $880 Million",
+              "url": "https://www.stocktitan.net/news/CSBR/champions-oncology-announces-corellia-ai-s-exclusive-licensing-a56mtwxc2qkw.html",
+              "publisher": "StockTitan",
+              "published_utc": "2026-12-21T07:00:00Z",
+              "source_type": "PR",
+              "rel": "before"
+            },
+            {
+              "title": "Form 10-Q",
+              "url": "https://www.sec.gov/Archives/edgar/data/771856/000162828026079040/csbr-20261031.htm",
+              "publisher": "SEC EDGAR",
+              "published_utc": "2026-12-15T21:00:00Z",
+              "source_type": "SEC",
+              "form": "10-Q",
+              "rel": "before"
+            },
+            {
+              "title": "Champions Oncology Reports Revenue of $16.2 Million",
+              "url": "https://www.stocktitan.net/news/CSBR/champions-oncology-reports-revenue-of-16-2-o2o3bmi9qxk4.html",
+              "publisher": "StockTitan",
+              "published_utc": "2026-12-14T21:00:00Z",
+              "source_type": "PR",
+              "rel": "before"
+            }
+          ],
+          "newsStatus": "ok",
+          "themes": [
+            {
+              "theme": "AI",
+              "confidence": 0.85,
+              "uncertain": false
+            },
+            {
+              "theme": "Biotech-Clinical",
+              "confidence": 0.8,
+              "uncertain": false
+            }
+          ],
+          "themeStatus": "ok",
+          "exchange": "XNAS",
+          "tvSymbol": "NASDAQ:CSBR",
+          "newsSummary": null,
+          "bullFactors": [],
+          "bearFactors": [],
+          "setupGrade": null
+        },
+        {
+          "sym": "DGNX",
+          "hod": 144,
+          "hodExact": 144.04,
+          "news": [
+            "Diginex Signs Agreement with WMSJ to Support Sustainability, Climate and Financial Disclosure Readiness Across Arab Markets and the Middle East and North Africa (MENA) Region",
+            "Form 6-K",
+            "Diginex’s The Remedy Project and Primark share lessons on strengthening worker grievance channels"
+          ],
+          "tag": "CONTRACT",
+          "name": "Diginex Limited Ordinary Shares",
+          "sector": "Technology",
+          "country": "US",
+          "floatM": 717.81,
+          "floatTier": "Mega Thick",
+          "floatSrc": "AE",
+          "fp": null,
+          "marketCap": "$31M",
+          "riskBadges": [],
+          "sections": [
+            {
+              "title": "Why it ran",
+              "emoji": null,
+              "bullets": [
+                "No direct catalyst — sector/sympathy driven"
+              ],
+              "prose": null
+            }
+          ],
+          "reasons": [
+            "No direct catalyst — sector/sympathy driven"
+          ],
+          "insights": [],
+          "jmtNotes": [],
+          "tldr": [],
+          "prevClose": 5.7,
+          "open": 6,
+          "gapPct": 5.26,
+          "time": "regular session",
+          "session": "afternoon",
+          "high": 13.91,
+          "hodTimeExact": "03:49 PM ET",
+          "close": 9.53,
+          "fade": 31,
+          "fadeExact": 31.49,
+          "vwap": 11.335,
+          "vsVwap": "below",
+          "pmHigh": 6.08,
+          "volRaw": "1.6M",
+          "volDollar": 18656106,
+          "relVol": 15.2,
+          "avgVolM": 0.1,
+          "ssr": false,
+          "reverseSplit": "10:1",
+          "newsHeadlines": [
+            "Diginex Signs Agreement with WMSJ to Support Sustainability, Climate and Financial Disclosure Readiness Across Arab Markets and the Middle East and North Africa (MENA) Region",
+            "Form 6-K",
+            "Diginex’s The Remedy Project and Primark share lessons on strengthening worker grievance channels"
+          ],
+          "newsItems": [
+            {
+              "title": "Diginex Signs Agreement with WMSJ to Support Sustainability, Climate and Financial Disclosure Readiness Across Arab Markets and the Middle East and North Africa (MENA) Region",
+              "url": "https://www.stocktitan.net/news/DGNX/diginex-signs-agreement-with-wmsj-to-support-sustainability-climate-4ijq0a0tohct.html",
+              "publisher": "StockTitan",
+              "published_utc": "2026-12-22T13:55:00Z",
+              "source_type": "PR",
+              "rel": "after"
+            },
+            {
+              "title": "Form 6-K",
+              "url": "https://www.sec.gov/Archives/edgar/data/2010499/000149315226057696/form6-k.htm",
+              "publisher": "SEC EDGAR",
+              "published_utc": "2026-12-21T21:00:00Z",
+              "source_type": "SEC",
+              "form": "6-K",
+              "rel": "after"
+            },
+            {
+              "title": "Diginex’s The Remedy Project and Primark share lessons on strengthening worker grievance channels",
+              "url": "https://www.stocktitan.net/news/DGNX/diginex-s-the-remedy-project-and-primark-share-lessons-on-yupb3a4zjvgo.html",
+              "publisher": "StockTitan",
+              "published_utc": "2026-12-17T13:30:00Z",
+              "source_type": "PR",
+              "rel": "before"
+            }
+          ],
+          "newsStatus": "ok",
+          "themes": [
+            {
+              "theme": "Fintech/Payments",
+              "confidence": 0.7,
+              "uncertain": false
+            }
+          ],
+          "themeStatus": "ok",
+          "exchange": "XNAS",
+          "tvSymbol": "NASDAQ:DGNX",
+          "newsSummary": null,
+          "bullFactors": [],
+          "bearFactors": [],
+          "setupGrade": null
+        },
+        {
+          "sym": "MYND",
+          "hod": 133,
+          "hodExact": 133.74,
+          "news": [
+            "Form 6-K",
+            "Mynd.ai Announces Agreement with Majority Shareholder NetDragon on Proposed $12.5 Million Equity Settlement, Demonstrates Continued Support and Commitment to the Company"
+          ],
+          "tag": "ACQUISITION",
+          "name": "Mynd.ai, Inc. American Depositary Shares, each representing seventy-five (75) Class A Ordinary Shares",
+          "sector": "Technology",
+          "country": "US",
+          "floatM": 717.81,
+          "floatTier": "Mega Thick",
+          "floatSrc": "AE",
+          "fp": null,
+          "marketCap": "$31M",
+          "riskBadges": [],
+          "sections": [
+            {
+              "title": "Why it ran",
+              "emoji": null,
+              "bullets": [
+                "No direct catalyst — sector/sympathy driven"
+              ],
+              "prose": null
+            }
+          ],
+          "reasons": [
+            "No direct catalyst — sector/sympathy driven"
+          ],
+          "insights": [],
+          "jmtNotes": [],
+          "tldr": [],
+          "prevClose": 0.7701,
+          "open": 1.6699,
+          "gapPct": 116.84,
+          "time": "premarket",
+          "session": "premarket",
+          "high": 1.8,
+          "hodTimeExact": "09:01 AM ET",
+          "close": 1.27,
+          "fade": 29,
+          "fadeExact": 29.44,
+          "vwap": 1.4335,
+          "vsVwap": "below",
+          "pmHigh": 1.87,
+          "volRaw": "100.3M",
+          "volDollar": 143722157,
+          "relVol": 13.3,
+          "avgVolM": 7.5,
+          "ssr": false,
+          "reverseSplit": "7.5:1",
+          "newsHeadlines": [
+            "Form 6-K",
+            "Mynd.ai Announces Agreement with Majority Shareholder NetDragon on Proposed $12.5 Million Equity Settlement, Demonstrates Continued Support and Commitment to the Company"
+          ],
+          "newsItems": [
+            {
+              "title": "Form 6-K",
+              "url": "https://www.sec.gov/Archives/edgar/data/1708441/000170844126000131/amendment1tothendinventory.htm",
+              "publisher": "SEC EDGAR",
+              "published_utc": "2026-12-21T21:00:00Z",
+              "source_type": "SEC",
+              "form": "6-K",
+              "rel": "after"
+            },
+            {
+              "title": "Mynd.ai Announces Agreement with Majority Shareholder NetDragon on Proposed $12.5 Million Equity Settlement, Demonstrates Continued Support and Commitment to the Company",
+              "url": "https://www.stocktitan.net/news/MYND/mynd-ai-announces-agreement-with-majority-shareholder-net-dragon-on-502qcgnzvim1.html",
+              "publisher": "StockTitan",
+              "published_utc": "2026-12-21T11:45:00Z",
+              "source_type": "PR",
+              "rel": "before"
+            }
+          ],
+          "newsStatus": "ok",
+          "themes": [
+            {
+              "theme": "AI",
+              "confidence": 0.6,
+              "uncertain": false
+            }
+          ],
+          "themeStatus": "ok",
+          "exchange": "XASE",
+          "tvSymbol": "AMEX:MYND",
+          "newsSummary": null,
+          "bullFactors": [],
+          "bearFactors": [],
+          "setupGrade": null
+        },
+        {
+          "sym": "SDOT",
+          "hod": 109,
+          "hodExact": 109.65,
+          "news": [
+            "Sadot Group Provides Update on Proposed Trade-Finance and Real-World Asset Strategy",
+            "Form 8-K"
+          ],
+          "tag": "SYMPATHY",
+          "name": "Sadot Group Inc. Common Stock",
+          "sector": "Technology",
+          "country": "US",
+          "floatM": 717.81,
+          "floatTier": "Mega Thick",
+          "floatSrc": "AE",
+          "fp": null,
+          "marketCap": "$31M",
+          "riskBadges": [],
+          "sections": [
+            {
+              "title": "Why it ran",
+              "emoji": null,
+              "bullets": [
+                "No direct catalyst — sector/sympathy driven"
+              ],
+              "prose": null
+            }
+          ],
+          "reasons": [
+            "No direct catalyst — sector/sympathy driven"
+          ],
+          "insights": [],
+          "jmtNotes": [],
+          "tldr": [],
+          "prevClose": 1.14,
+          "open": 1.21,
+          "gapPct": 6.14,
+          "time": "regular session",
+          "session": "afternoon",
+          "high": 2.39,
+          "hodTimeExact": "12:32 PM ET",
+          "close": 1.21,
+          "fade": 49,
+          "fadeExact": 49.37,
+          "vwap": 1.7949,
+          "vsVwap": "below",
+          "pmHigh": 1.26,
+          "volRaw": "28.4M",
+          "volDollar": 51028806,
+          "relVol": 11.8,
+          "avgVolM": 2.4,
+          "ssr": false,
+          "reverseSplit": null,
+          "newsHeadlines": [
+            "Sadot Group Provides Update on Proposed Trade-Finance and Real-World Asset Strategy",
+            "Form 8-K"
+          ],
+          "newsItems": [
+            {
+              "title": "Sadot Group Provides Update on Proposed Trade-Finance and Real-World Asset Strategy",
+              "url": "https://www.stocktitan.net/news/SDOT/sadot-group-provides-update-on-proposed-trade-finance-and-real-world-azissko6valm.html",
+              "publisher": "StockTitan",
+              "published_utc": "2026-12-17T21:30:00Z",
+              "source_type": "PR",
+              "rel": "before"
+            },
+            {
+              "title": "Form 8-K",
+              "url": "https://www.sec.gov/Archives/edgar/data/1701756/000173112226001534/e8134_8-k.htm",
+              "publisher": "SEC EDGAR",
+              "published_utc": "2026-12-17T21:00:00Z",
+              "source_type": "SEC",
+              "form": "8-K",
+              "rel": "before"
+            }
+          ],
+          "newsStatus": "ok",
+          "themes": [
+            {
+              "theme": "Fintech/Payments",
+              "confidence": 0.6,
+              "uncertain": false
+            }
+          ],
+          "themeStatus": "ok",
+          "exchange": "XNAS",
+          "tvSymbol": "NASDAQ:SDOT",
+          "newsSummary": null,
+          "bullFactors": [],
+          "bearFactors": [],
+          "setupGrade": null
+        },
+        {
+          "sym": "TVGN",
+          "hod": 107,
+          "hodExact": 107.07,
+          "news": [],
+          "tag": "NO-NEWS",
+          "name": "Tevogen Inc. Common Stock",
+          "sector": "Technology",
+          "country": "US",
+          "floatM": 717.81,
+          "floatTier": "Mega Thick",
+          "floatSrc": "AE",
+          "fp": null,
+          "marketCap": "$31M",
+          "riskBadges": [],
+          "sections": [
+            {
+              "title": "Why it ran",
+              "emoji": null,
+              "bullets": [
+                "No direct catalyst — sector/sympathy driven"
+              ],
+              "prose": null
+            }
+          ],
+          "reasons": [
+            "No direct catalyst — sector/sympathy driven"
+          ],
+          "insights": [],
+          "jmtNotes": [],
+          "tldr": [],
+          "prevClose": 1.84,
+          "open": 1.87,
+          "gapPct": 1.63,
+          "time": "regular session",
+          "session": "morning",
+          "high": 3.81,
+          "hodTimeExact": "10:55 AM ET",
+          "close": 1.68,
+          "fade": 55,
+          "fadeExact": 55.91,
+          "vwap": 2.8809,
+          "vsVwap": "below",
+          "pmHigh": 1.99,
+          "volRaw": "12.1M",
+          "volDollar": 34763982,
+          "relVol": 18.0,
+          "avgVolM": 0.7,
+          "ssr": false,
+          "reverseSplit": null,
+          "newsHeadlines": [],
+          "newsItems": [],
+          "newsStatus": "none",
+          "themes": [],
+          "themeStatus": "nonews",
+          "exchange": "XNAS",
+          "tvSymbol": "NASDAQ:TVGN",
+          "newsSummary": null,
+          "bullFactors": [],
+          "bearFactors": [],
+          "setupGrade": null
+        },
+        {
+          "sym": "VRAX",
+          "hod": 106,
+          "hodExact": 106.52,
+          "news": [
+            "Form 6-K"
+          ],
+          "tag": "COMPLIANCE",
+          "name": "Virax Biolabs Group Limited Ordinary Shares",
+          "sector": "Technology",
+          "country": "US",
+          "floatM": 717.81,
+          "floatTier": "Mega Thick",
+          "floatSrc": "AE",
+          "fp": null,
+          "marketCap": "$31M",
+          "riskBadges": [],
+          "sections": [
+            {
+              "title": "Why it ran",
+              "emoji": null,
+              "bullets": [
+                "No direct catalyst — sector/sympathy driven"
+              ],
+              "prose": null
+            }
+          ],
+          "reasons": [
+            "No direct catalyst — sector/sympathy driven"
+          ],
+          "insights": [],
+          "jmtNotes": [],
+          "tldr": [],
+          "prevClose": 0.339,
+          "open": 0.335,
+          "gapPct": -1.18,
+          "time": "regular session",
+          "session": "after-hours",
+          "high": 0.7001,
+          "hodTimeExact": "06:06 PM ET",
+          "close": 0.55,
+          "fade": 21,
+          "fadeExact": 21.44,
+          "vwap": 0.5777,
+          "vsVwap": "below",
+          "pmHigh": 0.35,
+          "volRaw": "91.5M",
+          "volDollar": 52883002,
+          "relVol": 18.2,
+          "avgVolM": 5.0,
+          "ssr": false,
+          "reverseSplit": null,
+          "newsHeadlines": [
+            "Form 6-K"
+          ],
+          "newsItems": [
+            {
+              "title": "Form 6-K",
+              "url": "https://www.sec.gov/Archives/edgar/data/1885827/000119312526504435/6-k_12.19.26_eagm_result.htm",
+              "publisher": "SEC EDGAR",
+              "published_utc": "2026-12-21T21:00:00Z",
+              "source_type": "SEC",
+              "form": "6-K",
+              "rel": "after"
+            }
+          ],
+          "newsStatus": "ok",
+          "themes": [],
+          "themeStatus": "none",
+          "exchange": "XNAS",
+          "tvSymbol": "NASDAQ:VRAX",
+          "newsSummary": null,
+          "bullFactors": [],
+          "bearFactors": [],
+          "setupGrade": null
+        },
+        {
+          "sym": "AMOD",
+          "hod": 105,
+          "hodExact": 105.37,
+          "news": [
+            "Form 8-K"
+          ],
+          "tag": "SYMPATHY",
+          "name": "Alpha Modus Holdings, Inc. Class A Common Stock",
+          "sector": "Technology",
+          "country": "US",
+          "floatM": 717.81,
+          "floatTier": "Mega Thick",
+          "floatSrc": "AE",
+          "fp": null,
+          "marketCap": "$31M",
+          "riskBadges": [],
+          "sections": [
+            {
+              "title": "Why it ran",
+              "emoji": null,
+              "bullets": [
+                "No direct catalyst — sector/sympathy driven"
+              ],
+              "prose": null
+            }
+          ],
+          "reasons": [
+            "No direct catalyst — sector/sympathy driven"
+          ],
+          "insights": [],
+          "jmtNotes": [],
+          "tldr": [],
+          "prevClose": 0.0577,
+          "open": 0.1045,
+          "gapPct": 81.11,
+          "time": "regular session",
+          "session": "after-hours",
+          "high": 0.1185,
+          "hodTimeExact": "10:45 PM ET",
+          "close": 0.0899,
+          "fade": 24,
+          "fadeExact": 24.14,
+          "vwap": 0.0988,
+          "vsVwap": "below",
+          "pmHigh": null,
+          "volRaw": "929.2M",
+          "volDollar": 91808100,
+          "relVol": 8.4,
+          "avgVolM": 111.0,
+          "ssr": false,
+          "reverseSplit": null,
+          "newsHeadlines": [
+            "Form 8-K"
+          ],
+          "newsItems": [
+            {
+              "title": "Form 8-K",
+              "url": "https://www.sec.gov/Archives/edgar/data/1862463/000149315226057540/form8-k.htm",
+              "publisher": "SEC EDGAR",
+              "published_utc": "2026-12-21T21:00:00Z",
+              "source_type": "SEC",
+              "form": "8-K",
+              "rel": "after"
+            }
+          ],
+          "newsStatus": "ok",
+          "themes": [],
+          "themeStatus": "none",
+          "exchange": "XNAS",
+          "tvSymbol": "NASDAQ:AMOD",
+          "newsSummary": null,
+          "bullFactors": [],
+          "bearFactors": [],
+          "setupGrade": null
+        },
+        {
+          "sym": "JAGX",
+          "hod": 100,
+          "hodExact": 100.19,
+          "news": [
+            "Form 8-K",
+            "Jaguar Health Announces Closing of Private Placement Priced at 42% Premium to Market as Company Continues Focus on Planned 2027 NDA Filing"
+          ],
+          "tag": "OFFERING",
+          "name": "Jaguar Health, Inc.",
+          "sector": "Technology",
+          "country": "US",
+          "floatM": 717.81,
+          "floatTier": "Mega Thick",
+          "floatSrc": "AE",
+          "fp": null,
+          "marketCap": "$31M",
+          "riskBadges": [],
+          "sections": [
+            {
+              "title": "Why it ran",
+              "emoji": null,
+              "bullets": [
+                "No direct catalyst — sector/sympathy driven"
+              ],
+              "prose": null
+            }
+          ],
+          "reasons": [
+            "No direct catalyst — sector/sympathy driven"
+          ],
+          "insights": [],
+          "jmtNotes": [],
+          "tldr": [],
+          "prevClose": 5.36,
+          "open": 5.76,
+          "gapPct": 7.46,
+          "time": "regular session",
+          "session": "morning",
+          "high": 10.73,
+          "hodTimeExact": "11:26 AM ET",
+          "close": 7.07,
+          "fade": 34,
+          "fadeExact": 34.11,
+          "vwap": 8.5303,
+          "vsVwap": "below",
+          "pmHigh": 5.38,
+          "volRaw": "3.2M",
+          "volDollar": 27485207,
+          "relVol": 2.3,
+          "avgVolM": 1.4,
+          "ssr": false,
+          "reverseSplit": "25:1",
+          "newsHeadlines": [
+            "Form 8-K",
+            "Jaguar Health Announces Closing of Private Placement Priced at 42% Premium to Market as Company Continues Focus on Planned 2027 NDA Filing"
+          ],
+          "newsItems": [
+            {
+              "title": "Form 8-K",
+              "url": "https://www.sec.gov/Archives/edgar/data/1585608/000119312526504459/d186163d8k.htm",
+              "publisher": "SEC EDGAR",
+              "published_utc": "2026-12-21T21:00:00Z",
+              "source_type": "SEC",
+              "form": "8-K",
+              "rel": "after"
+            },
+            {
+              "title": "Jaguar Health Announces Closing of Private Placement Priced at 42% Premium to Market as Company Continues Focus on Planned 2027 NDA Filing",
+              "url": "https://www.stocktitan.net/news/JAGX/jaguar-health-announces-closing-of-private-placement-priced-at-42-4hkl1lxbv1ht.html",
+              "publisher": "StockTitan",
+              "published_utc": "2026-12-21T13:30:00Z",
+              "source_type": "PR",
+              "rel": "before"
+            }
+          ],
+          "newsStatus": "ok",
+          "themes": [
+            {
+              "theme": "Biotech-FDA",
+              "confidence": 0.7,
+              "uncertain": false
+            }
+          ],
+          "themeStatus": "ok",
+          "exchange": "XNAS",
+          "tvSymbol": "NASDAQ:JAGX",
+          "newsSummary": null,
+          "bullFactors": [],
+          "bearFactors": [],
+          "setupGrade": null
+        },
+        {
+          "sym": "CSAI",
+          "hod": 97,
+          "hodExact": 97.16,
+          "news": [
+            "Form 8-K",
+            "Cloudastructure to Acquire Independently Evaluated Helium Portfolio to Supply Critical Technology End Markets Including Semiconductor Manufacturing, AI, Space and Medical Technologies"
+          ],
+          "tag": "ACQUISITION",
+          "name": "Cloudastructure, Inc. Class A Common Stock",
+          "sector": "Technology",
+          "country": "US",
+          "floatM": 717.81,
+          "floatTier": "Mega Thick",
+          "floatSrc": "AE",
+          "fp": null,
+          "marketCap": "$31M",
+          "riskBadges": [],
+          "sections": [
+            {
+              "title": "Why it ran",
+              "emoji": null,
+              "bullets": [
+                "No direct catalyst — sector/sympathy driven"
+              ],
+              "prose": null
+            }
+          ],
+          "reasons": [
+            "No direct catalyst — sector/sympathy driven"
+          ],
+          "insights": [],
+          "jmtNotes": [],
+          "tldr": [],
+          "prevClose": 0.9992,
+          "open": 1.07,
+          "gapPct": 7.09,
+          "time": "regular session",
+          "session": "afternoon",
+          "high": 1.97,
+          "hodTimeExact": "12:22 PM ET",
+          "close": 1.49,
+          "fade": 24,
+          "fadeExact": 24.37,
+          "vwap": 1.6161,
+          "vsVwap": "below",
+          "pmHigh": 1.05,
+          "volRaw": "24.8M",
+          "volDollar": 40054032,
+          "relVol": 2.8,
+          "avgVolM": 8.9,
+          "ssr": false,
+          "reverseSplit": null,
+          "newsHeadlines": [
+            "Form 8-K",
+            "Cloudastructure to Acquire Independently Evaluated Helium Portfolio to Supply Critical Technology End Markets Including Semiconductor Manufacturing, AI, Space and Medical Technologies"
+          ],
+          "newsItems": [
+            {
+              "title": "Form 8-K",
+              "url": "https://www.sec.gov/Archives/edgar/data/1709628/000168316826009567/cloud_8k.htm",
+              "publisher": "SEC EDGAR",
+              "published_utc": "2026-12-16T21:00:00Z",
+              "source_type": "SEC",
+              "form": "8-K",
+              "rel": "before"
+            },
+            {
+              "title": "Cloudastructure to Acquire Independently Evaluated Helium Portfolio to Supply Critical Technology End Markets Including Semiconductor Manufacturing, AI, Space and Medical Technologies",
+              "url": "https://www.stocktitan.net/news/CSAI/cloudastructure-to-acquire-independently-evaluated-helium-portfolio-q9c04cf7q5uv.html",
+              "publisher": "StockTitan",
+              "published_utc": "2026-12-16T15:30:00Z",
+              "source_type": "PR",
+              "rel": "before"
+            }
+          ],
+          "newsStatus": "ok",
+          "themes": [
+            {
+              "theme": "Semiconductor",
+              "confidence": 0.85,
+              "uncertain": false
+            },
+            {
+              "theme": "AI",
+              "confidence": 0.7,
+              "uncertain": false
+            },
+            {
+              "theme": "Space",
+              "confidence": 0.55,
+              "uncertain": true
+            }
+          ],
+          "themeStatus": "ok",
+          "exchange": "XNAS",
+          "tvSymbol": "NASDAQ:CSAI",
+          "newsSummary": null,
+          "bullFactors": [],
+          "bearFactors": [],
+          "setupGrade": null
+        }
+      ],
+      "hod": 182,
+      "fade": 32,
+      "hodTime": "premarket",
+      "theme": "Active Tape",
+      "note": "DOGZ led +182.56% (25% fade). 0/10 held <20% fade. news: DOGZ — \"Dogness Unveils Wireless AI Pet Feeders at the 2026 Master Concept Solution Day in Shenzhen, Advancing Smart Pet Care Applications\".",
+      "aiSummary": null
+    },
     {
       "date": "2026-12-18",
       "runners": [
