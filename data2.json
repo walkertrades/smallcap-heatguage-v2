@@ -1,7 +1,7 @@
 {
   "schema": "heat-gauge.v1",
-  "exportedAt": "2026-12-27T18:01:33.614583Z",
-  "count": 10498,
+  "exportedAt": "2026-12-27T18:05:22.651777Z",
+  "count": 10508,
   "thresholds": {
     "hodHot": 150,
     "hodNeutralLo": 100,
@@ -9,6 +9,840 @@
     "fadeCold": 40
   },
   "entries": [
+    {
+      "date": "2026-12-18",
+      "runners": [
+        {
+          "sym": "JUNS",
+          "hod": 358,
+          "hodExact": 358.54,
+          "news": [
+            "Form 8-K",
+            "Jupiter Neurosciences Announces Acquisition of Vibes Therapeutics and Concurrent Oversubscribed $80 Million Private Placement to Advance VBX-101 in Multiple High-Value Autoimmune Conditions"
+          ],
+          "tag": "ACQUISITION",
+          "name": "Jupiter Neurosciences, Inc. Common Stock",
+          "sector": "Technology",
+          "country": "US",
+          "floatM": 717.81,
+          "floatTier": "Mega Thick",
+          "floatSrc": "AE",
+          "fp": null,
+          "marketCap": "$31M",
+          "riskBadges": [],
+          "sections": [
+            {
+              "title": "Why it ran",
+              "emoji": null,
+              "bullets": [
+                "Material news catalyst from credible publisher",
+                "Clean capital structure — no active ATM/shelf/ITM warrants"
+              ],
+              "prose": null
+            }
+          ],
+          "reasons": [
+            "Material news catalyst from credible publisher",
+            "Clean capital structure — no active ATM/shelf/ITM warrants"
+          ],
+          "insights": [],
+          "jmtNotes": [],
+          "tldr": [],
+          "prevClose": 1.001,
+          "open": 3.29,
+          "gapPct": 228.67,
+          "time": "regular session",
+          "session": "afternoon",
+          "high": 4.59,
+          "hodTimeExact": "12:49 PM ET",
+          "close": 3.2,
+          "fade": 30,
+          "fadeExact": 30.28,
+          "vwap": 3.5847,
+          "vsVwap": "below",
+          "pmHigh": null,
+          "volRaw": "118.9M",
+          "volDollar": 426146713,
+          "relVol": 14.9,
+          "avgVolM": 8.0,
+          "ssr": false,
+          "reverseSplit": null,
+          "newsHeadlines": [
+            "Form 8-K",
+            "Jupiter Neurosciences Announces Acquisition of Vibes Therapeutics and Concurrent Oversubscribed $80 Million Private Placement to Advance VBX-101 in Multiple High-Value Autoimmune Conditions"
+          ],
+          "newsItems": [
+            {
+              "title": "Form 8-K",
+              "url": "https://www.sec.gov/Archives/edgar/data/1679628/000149315226057454/form8-k.htm",
+              "publisher": "SEC EDGAR",
+              "published_utc": "2026-12-18T21:00:00Z",
+              "source_type": "SEC",
+              "form": "8-K",
+              "rel": "after"
+            },
+            {
+              "title": "Jupiter Neurosciences Announces Acquisition of Vibes Therapeutics and Concurrent Oversubscribed $80 Million Private Placement to Advance VBX-101 in Multiple High-Value Autoimmune Conditions",
+              "url": "https://www.stocktitan.net/news/JUNS/jupiter-neurosciences-announces-acquisition-of-vibes-therapeutics-rmcv2hskb1lf.html",
+              "publisher": "StockTitan",
+              "published_utc": "2026-12-18T13:00:00Z",
+              "source_type": "PR",
+              "rel": "before"
+            }
+          ],
+          "newsStatus": "ok",
+          "themes": [
+            {
+              "theme": "Biotech-Clinical",
+              "confidence": 0.9,
+              "uncertain": false
+            },
+            {
+              "theme": "Medical Device",
+              "confidence": 0.6,
+              "uncertain": false
+            }
+          ],
+          "themeStatus": "ok",
+          "exchange": "XNAS",
+          "tvSymbol": "NASDAQ:JUNS",
+          "newsSummary": null,
+          "bullFactors": [],
+          "bearFactors": [],
+          "setupGrade": null
+        },
+        {
+          "sym": "BDRX",
+          "hod": 211,
+          "hodExact": 211.7,
+          "news": [
+            "ADR Ratio Change",
+            "Form 6-K",
+            "Biodexa Provides Update on   Preparations for Phase 1 trial of MTX240 in GIST"
+          ],
+          "tag": "PHASE-1",
+          "name": "Biodexa Pharmaceuticals plc American Depositary Shs",
+          "sector": "Technology",
+          "country": "US",
+          "floatM": 717.81,
+          "floatTier": "Mega Thick",
+          "floatSrc": "AE",
+          "fp": null,
+          "marketCap": "$31M",
+          "riskBadges": [],
+          "sections": [
+            {
+              "title": "Why it ran",
+              "emoji": null,
+              "bullets": [
+                "Material news catalyst from credible publisher",
+                "Clean capital structure — no active ATM/shelf/ITM warrants"
+              ],
+              "prose": null
+            }
+          ],
+          "reasons": [
+            "Material news catalyst from credible publisher",
+            "Clean capital structure — no active ATM/shelf/ITM warrants"
+          ],
+          "insights": [],
+          "jmtNotes": [],
+          "tldr": [],
+          "prevClose": 0.9817,
+          "open": 1.645,
+          "gapPct": 67.57,
+          "time": "regular session",
+          "session": "after-hours",
+          "high": 3.06,
+          "hodTimeExact": "10:00 PM ET",
+          "close": 2.27,
+          "fade": 25,
+          "fadeExact": 25.82,
+          "vwap": 2.3411,
+          "vsVwap": "below",
+          "pmHigh": null,
+          "volRaw": "45.1M",
+          "volDollar": 105672989,
+          "relVol": 14.8,
+          "avgVolM": 3.0,
+          "ssr": false,
+          "reverseSplit": null,
+          "newsHeadlines": [
+            "ADR Ratio Change",
+            "Form 6-K",
+            "Biodexa Provides Update on   Preparations for Phase 1 trial of MTX240 in GIST"
+          ],
+          "newsItems": [
+            {
+              "title": "ADR Ratio Change",
+              "url": "https://www.stocktitan.net/news/BDRX/adr-ratio-q8p2ozw6gydu.html",
+              "publisher": "StockTitan",
+              "published_utc": "2026-12-17T21:48:00Z",
+              "source_type": "PR",
+              "rel": "before"
+            },
+            {
+              "title": "Form 6-K",
+              "url": "https://www.sec.gov/Archives/edgar/data/1643918/000121465926015591/o12162636k.htm",
+              "publisher": "SEC EDGAR",
+              "published_utc": "2026-12-17T21:00:00Z",
+              "source_type": "SEC",
+              "form": "6-K",
+              "rel": "before"
+            },
+            {
+              "title": "Biodexa Provides Update on   Preparations for Phase 1 trial of MTX240 in GIST",
+              "url": "https://www.stocktitan.net/news/BDRX/biodexa-provides-update-on-preparations-for-phase-1-trial-of-mtx240-2bk7zmzcqjvp.html",
+              "publisher": "StockTitan",
+              "published_utc": "2026-12-14T13:30:00Z",
+              "source_type": "PR",
+              "rel": "before"
+            }
+          ],
+          "newsStatus": "ok",
+          "themes": [
+            {
+              "theme": "Biotech-Clinical",
+              "confidence": 0.95,
+              "uncertain": false
+            }
+          ],
+          "themeStatus": "ok",
+          "exchange": "XNAS",
+          "tvSymbol": "NASDAQ:BDRX",
+          "newsSummary": null,
+          "bullFactors": [],
+          "bearFactors": [],
+          "setupGrade": null
+        },
+        {
+          "sym": "BGLC",
+          "hod": 150,
+          "hodExact": 150.04,
+          "news": [],
+          "tag": "NO-NEWS",
+          "name": "BioNexus Gene Lab Corp Common stock",
+          "sector": "Technology",
+          "country": "US",
+          "floatM": 717.81,
+          "floatTier": "Mega Thick",
+          "floatSrc": "AE",
+          "fp": null,
+          "marketCap": "$31M",
+          "riskBadges": [],
+          "sections": [
+            {
+              "title": "Why it ran",
+              "emoji": null,
+              "bullets": [
+                "No direct catalyst — sector/sympathy driven"
+              ],
+              "prose": null
+            }
+          ],
+          "reasons": [
+            "No direct catalyst — sector/sympathy driven"
+          ],
+          "insights": [],
+          "jmtNotes": [],
+          "tldr": [],
+          "prevClose": 0.5795,
+          "open": 0.622,
+          "gapPct": 7.33,
+          "time": "regular session",
+          "session": "afternoon",
+          "high": 1.449,
+          "hodTimeExact": "01:28 PM ET",
+          "close": 1.14,
+          "fade": 21,
+          "fadeExact": 21.33,
+          "vwap": 1.11,
+          "vsVwap": "above",
+          "pmHigh": 0.78,
+          "volRaw": "103.6M",
+          "volDollar": 114947907,
+          "relVol": 12.4,
+          "avgVolM": 8.3,
+          "ssr": false,
+          "reverseSplit": null,
+          "newsHeadlines": [],
+          "newsItems": [],
+          "newsStatus": "none",
+          "themes": [],
+          "themeStatus": "nonews",
+          "exchange": "XNAS",
+          "tvSymbol": "NASDAQ:BGLC",
+          "newsSummary": null,
+          "bullFactors": [],
+          "bearFactors": [],
+          "setupGrade": null
+        },
+        {
+          "sym": "OMSW",
+          "hod": 131,
+          "hodExact": 131.16,
+          "news": [],
+          "tag": "NO-NEWS",
+          "name": "Ohmyswift Limited Class A Ordinary Shares",
+          "sector": "Technology",
+          "country": "US",
+          "floatM": 717.81,
+          "floatTier": "Mega Thick",
+          "floatSrc": "AE",
+          "fp": null,
+          "marketCap": "$31M",
+          "riskBadges": [],
+          "sections": [
+            {
+              "title": "Why it ran",
+              "emoji": null,
+              "bullets": [
+                "No direct catalyst — sector/sympathy driven"
+              ],
+              "prose": null
+            }
+          ],
+          "reasons": [
+            "No direct catalyst — sector/sympathy driven"
+          ],
+          "insights": [],
+          "jmtNotes": [],
+          "tldr": [],
+          "prevClose": 0.5234,
+          "open": 1.06,
+          "gapPct": 102.52,
+          "time": "regular session",
+          "session": "morning",
+          "high": 1.2099,
+          "hodTimeExact": "09:59 AM ET",
+          "close": 0.5778,
+          "fade": 52,
+          "fadeExact": 52.24,
+          "vwap": 0.9516,
+          "vsVwap": "below",
+          "pmHigh": 1.1,
+          "volRaw": "284.2M",
+          "volDollar": 270427221,
+          "relVol": 7.8,
+          "avgVolM": 36.4,
+          "ssr": false,
+          "reverseSplit": null,
+          "newsHeadlines": [],
+          "newsItems": [],
+          "newsStatus": "none",
+          "themes": [],
+          "themeStatus": "nonews",
+          "exchange": "XNAS",
+          "tvSymbol": "NASDAQ:OMSW",
+          "newsSummary": null,
+          "bullFactors": [],
+          "bearFactors": [],
+          "setupGrade": null
+        },
+        {
+          "sym": "TKLF",
+          "hod": 82,
+          "hodExact": 82.07,
+          "news": [
+            "Form 6-K",
+            "Tokyo Lifestyle Co., Ltd. Reports First Six Months of Fiscal Year 2027 Financial Results",
+            "Tokyo Lifestyle Co., Ltd. to Report First Six Months of Fiscal Year 2027 Financial Results on Friday, December 18, 2026"
+          ],
+          "tag": "EARNINGS",
+          "name": "Tokyo Lifestyle Co., Ltd. American Depositary Shares",
+          "sector": "Technology",
+          "country": "US",
+          "floatM": 717.81,
+          "floatTier": "Mega Thick",
+          "floatSrc": "AE",
+          "fp": null,
+          "marketCap": "$31M",
+          "riskBadges": [],
+          "sections": [
+            {
+              "title": "Why it ran",
+              "emoji": null,
+              "bullets": [
+                "No direct catalyst — sector/sympathy driven"
+              ],
+              "prose": null
+            }
+          ],
+          "reasons": [
+            "No direct catalyst — sector/sympathy driven"
+          ],
+          "insights": [],
+          "jmtNotes": [],
+          "tldr": [],
+          "prevClose": 1.45,
+          "open": 2.44,
+          "gapPct": 68.28,
+          "time": "premarket",
+          "session": "premarket",
+          "high": 2.64,
+          "hodTimeExact": "08:20 AM ET",
+          "close": 2.2,
+          "fade": 16,
+          "fadeExact": 16.67,
+          "vwap": 2.3259,
+          "vsVwap": "below",
+          "pmHigh": 3.08,
+          "volRaw": "54.2M",
+          "volDollar": 126012847,
+          "relVol": 19.9,
+          "avgVolM": 2.7,
+          "ssr": false,
+          "reverseSplit": null,
+          "newsHeadlines": [
+            "Form 6-K",
+            "Tokyo Lifestyle Co., Ltd. Reports First Six Months of Fiscal Year 2027 Financial Results",
+            "Tokyo Lifestyle Co., Ltd. to Report First Six Months of Fiscal Year 2027 Financial Results on Friday, December 18, 2026"
+          ],
+          "newsItems": [
+            {
+              "title": "Form 6-K",
+              "url": "https://www.sec.gov/Archives/edgar/data/1836242/000121390026130690/ea0315444-6k_tokyo.htm",
+              "publisher": "SEC EDGAR",
+              "published_utc": "2026-12-18T21:00:00Z",
+              "source_type": "SEC",
+              "form": "6-K",
+              "rel": "after"
+            },
+            {
+              "title": "Tokyo Lifestyle Co., Ltd. Reports First Six Months of Fiscal Year 2027 Financial Results",
+              "url": "https://www.stocktitan.net/news/TKLF/tokyo-lifestyle-co-ltd-reports-first-six-months-of-fiscal-year-2027-76n20c4l5k2y.html",
+              "publisher": "StockTitan",
+              "published_utc": "2026-12-18T11:00:00Z",
+              "source_type": "PR",
+              "rel": "before"
+            },
+            {
+              "title": "Tokyo Lifestyle Co., Ltd. to Report First Six Months of Fiscal Year 2027 Financial Results on Friday, December 18, 2026",
+              "url": "https://www.stocktitan.net/news/TKLF/tokyo-lifestyle-co-ltd-to-report-first-six-months-of-fiscal-year-soo2bdy4l9g7.html",
+              "publisher": "StockTitan",
+              "published_utc": "2026-12-15T13:00:00Z",
+              "source_type": "PR",
+              "rel": "before"
+            }
+          ],
+          "newsStatus": "ok",
+          "themes": [],
+          "themeStatus": "none",
+          "exchange": "XNAS",
+          "tvSymbol": "NASDAQ:TKLF",
+          "newsSummary": null,
+          "bullFactors": [],
+          "bearFactors": [],
+          "setupGrade": null
+        },
+        {
+          "sym": "EUDA",
+          "hod": 72,
+          "hodExact": 72.29,
+          "news": [],
+          "tag": "NO-NEWS",
+          "name": "EUDA Health Holdings Limited Class A Ordinary Shares",
+          "sector": "Technology",
+          "country": "US",
+          "floatM": 717.81,
+          "floatTier": "Mega Thick",
+          "floatSrc": "AE",
+          "fp": null,
+          "marketCap": "$31M",
+          "riskBadges": [],
+          "sections": [
+            {
+              "title": "Why it ran",
+              "emoji": null,
+              "bullets": [
+                "No direct catalyst — sector/sympathy driven"
+              ],
+              "prose": null
+            }
+          ],
+          "reasons": [
+            "No direct catalyst — sector/sympathy driven"
+          ],
+          "insights": [],
+          "jmtNotes": [],
+          "tldr": [],
+          "prevClose": 2.31,
+          "open": 2.33,
+          "gapPct": 0.87,
+          "time": "regular session",
+          "session": "after-hours",
+          "high": 3.98,
+          "hodTimeExact": "06:53 PM ET",
+          "close": 3.91,
+          "fade": 1,
+          "fadeExact": 1.76,
+          "vwap": 3.4623,
+          "vsVwap": "above",
+          "pmHigh": 2.44,
+          "volRaw": "767K",
+          "volDollar": 2654874,
+          "relVol": 3.3,
+          "avgVolM": 0.2,
+          "ssr": false,
+          "reverseSplit": null,
+          "newsHeadlines": [],
+          "newsItems": [],
+          "newsStatus": "none",
+          "themes": [],
+          "themeStatus": "nonews",
+          "exchange": "XNAS",
+          "tvSymbol": "NASDAQ:EUDA",
+          "newsSummary": null,
+          "bullFactors": [],
+          "bearFactors": [],
+          "setupGrade": null
+        },
+        {
+          "sym": "CABO",
+          "hod": 72,
+          "hodExact": 72.11,
+          "news": [
+            "Form 8-K"
+          ],
+          "tag": "NO-NEWS",
+          "name": "CABLE ONE INC",
+          "sector": "Technology",
+          "country": "US",
+          "floatM": 717.81,
+          "floatTier": "Mega Thick",
+          "floatSrc": "AE",
+          "fp": null,
+          "marketCap": "$31M",
+          "riskBadges": [],
+          "sections": [
+            {
+              "title": "Why it ran",
+              "emoji": null,
+              "bullets": [
+                "No direct catalyst — sector/sympathy driven"
+              ],
+              "prose": null
+            }
+          ],
+          "reasons": [
+            "No direct catalyst — sector/sympathy driven"
+          ],
+          "insights": [],
+          "jmtNotes": [],
+          "tldr": [],
+          "prevClose": 2.51,
+          "open": 2.64,
+          "gapPct": 5.18,
+          "time": "regular session",
+          "session": "after-hours",
+          "high": 4.32,
+          "hodTimeExact": "04:34 PM ET",
+          "close": 3.78,
+          "fade": 12,
+          "fadeExact": 12.5,
+          "vwap": 3.7719,
+          "vsVwap": "above",
+          "pmHigh": 2.62,
+          "volRaw": "8.3M",
+          "volDollar": 31483570,
+          "relVol": 1.9,
+          "avgVolM": 4.3,
+          "ssr": false,
+          "reverseSplit": null,
+          "newsHeadlines": [
+            "Form 8-K"
+          ],
+          "newsItems": [
+            {
+              "title": "Form 8-K",
+              "url": "https://www.sec.gov/Archives/edgar/data/1632127/000095015726001341/form8-k.htm",
+              "publisher": "SEC EDGAR",
+              "published_utc": "2026-12-11T21:00:00Z",
+              "source_type": "SEC",
+              "form": "8-K",
+              "rel": "before"
+            }
+          ],
+          "newsStatus": "ok",
+          "themes": [],
+          "themeStatus": "none",
+          "exchange": "OTC Link",
+          "tvSymbol": null,
+          "newsSummary": null,
+          "bullFactors": [],
+          "bearFactors": [],
+          "setupGrade": null
+        },
+        {
+          "sym": "LIS",
+          "hod": 66,
+          "hodExact": 66.11,
+          "news": [
+            "Form 8-K",
+            "LIS Technologies Announces Closing of its Initial Public Offering",
+            "424B4 offering"
+          ],
+          "tag": "OFFERING",
+          "name": "LIS Technologies Inc. Common Stock",
+          "sector": "Technology",
+          "country": "US",
+          "floatM": 717.81,
+          "floatTier": "Mega Thick",
+          "floatSrc": "AE",
+          "fp": null,
+          "marketCap": "$31M",
+          "riskBadges": [],
+          "sections": [
+            {
+              "title": "Why it ran",
+              "emoji": null,
+              "bullets": [
+                "No direct catalyst — sector/sympathy driven"
+              ],
+              "prose": null
+            }
+          ],
+          "reasons": [
+            "No direct catalyst — sector/sympathy driven"
+          ],
+          "insights": [],
+          "jmtNotes": [],
+          "tldr": [],
+          "prevClose": 9.03,
+          "open": 9.72,
+          "gapPct": 7.64,
+          "time": "regular session",
+          "session": "afternoon",
+          "high": 15,
+          "hodTimeExact": "03:27 PM ET",
+          "close": 13.98,
+          "fade": 6,
+          "fadeExact": 6.8,
+          "vwap": 12.7191,
+          "vsVwap": "above",
+          "pmHigh": 10.38,
+          "volRaw": "1.6M",
+          "volDollar": 20193250,
+          "relVol": 1.3,
+          "avgVolM": 1.3,
+          "ssr": false,
+          "reverseSplit": null,
+          "newsHeadlines": [
+            "Form 8-K",
+            "LIS Technologies Announces Closing of its Initial Public Offering",
+            "424B4 offering"
+          ],
+          "newsItems": [
+            {
+              "title": "Form 8-K",
+              "url": "https://www.sec.gov/Archives/edgar/data/1973276/000149315226057491/form8-k.htm",
+              "publisher": "SEC EDGAR",
+              "published_utc": "2026-12-18T21:00:00Z",
+              "source_type": "SEC",
+              "form": "8-K",
+              "rel": "after"
+            },
+            {
+              "title": "LIS Technologies Announces Closing of its Initial Public Offering",
+              "url": "https://www.stocktitan.net/news/LIS/lis-technologies-announces-closing-of-its-initial-public-ilqo3uu08ft3.html",
+              "publisher": "StockTitan",
+              "published_utc": "2026-12-17T21:00:00Z",
+              "source_type": "PR",
+              "rel": "before"
+            },
+            {
+              "title": "424B4 offering",
+              "url": "https://www.sec.gov/Archives/edgar/data/1973276/000149315226057152/form424b4.htm",
+              "publisher": "SEC EDGAR",
+              "published_utc": "2026-12-17T21:00:00Z",
+              "source_type": "SEC",
+              "form": "424B4",
+              "rel": "before"
+            }
+          ],
+          "newsStatus": "ok",
+          "themes": [],
+          "themeStatus": "none",
+          "exchange": "XNAS",
+          "tvSymbol": "NASDAQ:LIS",
+          "newsSummary": null,
+          "bullFactors": [],
+          "bearFactors": [],
+          "setupGrade": null
+        },
+        {
+          "sym": "CGTL",
+          "hod": 62,
+          "hodExact": 62.85,
+          "news": [],
+          "tag": "NO-NEWS",
+          "name": "Creative Global Technology Holdings Limited Class A Ordinary Shares",
+          "sector": "Technology",
+          "country": "US",
+          "floatM": 717.81,
+          "floatTier": "Mega Thick",
+          "floatSrc": "AE",
+          "fp": null,
+          "marketCap": "$31M",
+          "riskBadges": [],
+          "sections": [
+            {
+              "title": "Why it ran",
+              "emoji": null,
+              "bullets": [
+                "No direct catalyst — sector/sympathy driven"
+              ],
+              "prose": null
+            }
+          ],
+          "reasons": [
+            "No direct catalyst — sector/sympathy driven"
+          ],
+          "insights": [],
+          "jmtNotes": [],
+          "tldr": [],
+          "prevClose": 1.46,
+          "open": 1.92,
+          "gapPct": 31.51,
+          "time": "premarket",
+          "session": "premarket",
+          "high": 2.3776,
+          "hodTimeExact": "05:19 AM ET",
+          "close": 2.08,
+          "fade": 12,
+          "fadeExact": 12.52,
+          "vwap": 2.109,
+          "vsVwap": "below",
+          "pmHigh": 2.88,
+          "volRaw": "12.5M",
+          "volDollar": 26310943,
+          "relVol": 9.7,
+          "avgVolM": 1.3,
+          "ssr": false,
+          "reverseSplit": null,
+          "newsHeadlines": [],
+          "newsItems": [],
+          "newsStatus": "none",
+          "themes": [],
+          "themeStatus": "nonews",
+          "exchange": "XNAS",
+          "tvSymbol": "NASDAQ:CGTL",
+          "newsSummary": null,
+          "bullFactors": [],
+          "bearFactors": [],
+          "setupGrade": null
+        },
+        {
+          "sym": "NWCL",
+          "hod": 61,
+          "hodExact": 61.36,
+          "news": [
+            "424B3 offering",
+            "Form 6-K",
+            "newcleo Launches World’s Most Powerful Advanced Reactor Demo, Paving the Way for Commercialization"
+          ],
+          "tag": "OFFERING",
+          "name": "newcleo plc Ordinary shares",
+          "sector": "Technology",
+          "country": "US",
+          "floatM": 717.81,
+          "floatTier": "Mega Thick",
+          "floatSrc": "AE",
+          "fp": null,
+          "marketCap": "$31M",
+          "riskBadges": [],
+          "sections": [
+            {
+              "title": "Why it ran",
+              "emoji": null,
+              "bullets": [
+                "No direct catalyst — sector/sympathy driven"
+              ],
+              "prose": null
+            }
+          ],
+          "reasons": [
+            "No direct catalyst — sector/sympathy driven"
+          ],
+          "insights": [],
+          "jmtNotes": [],
+          "tldr": [],
+          "prevClose": 2.2,
+          "open": 2.37,
+          "gapPct": 7.73,
+          "time": "regular session",
+          "session": "after-hours",
+          "high": 3.55,
+          "hodTimeExact": "08:25 PM ET",
+          "close": 3.55,
+          "fade": 0,
+          "fadeExact": 0.0,
+          "vwap": 3.1839,
+          "vsVwap": "above",
+          "pmHigh": 2.29,
+          "volRaw": "3.0M",
+          "volDollar": 9638684,
+          "relVol": 3.9,
+          "avgVolM": 0.8,
+          "ssr": false,
+          "reverseSplit": null,
+          "newsHeadlines": [
+            "424B3 offering",
+            "Form 6-K",
+            "newcleo Launches World’s Most Powerful Advanced Reactor Demo, Paving the Way for Commercialization"
+          ],
+          "newsItems": [
+            {
+              "title": "424B3 offering",
+              "url": "https://www.sec.gov/Archives/edgar/data/2131813/000095010326019486/dp258859_424b3.htm",
+              "publisher": "SEC EDGAR",
+              "published_utc": "2026-12-18T21:00:00Z",
+              "source_type": "SEC",
+              "form": "424B3",
+              "rel": "after"
+            },
+            {
+              "title": "Form 6-K",
+              "url": "https://www.sec.gov/Archives/edgar/data/2131813/000095010326019485/dp258633_6k.htm",
+              "publisher": "SEC EDGAR",
+              "published_utc": "2026-12-18T21:00:00Z",
+              "source_type": "SEC",
+              "form": "6-K",
+              "rel": "after"
+            },
+            {
+              "title": "newcleo Launches World’s Most Powerful Advanced Reactor Demo, Paving the Way for Commercialization",
+              "url": "https://www.stocktitan.net/news/NWCL/newcleo-launches-world-s-most-powerful-advanced-reactor-demo-paving-svak0kuq7rm2.html",
+              "publisher": "StockTitan",
+              "published_utc": "2026-12-16T13:00:00Z",
+              "source_type": "PR",
+              "rel": "before"
+            }
+          ],
+          "newsStatus": "ok",
+          "themes": [
+            {
+              "theme": "Nuclear/Uranium",
+              "confidence": 0.95,
+              "uncertain": false
+            }
+          ],
+          "themeStatus": "ok",
+          "exchange": "XNAS",
+          "tvSymbol": "NASDAQ:NWCL",
+          "newsSummary": null,
+          "bullFactors": [],
+          "bearFactors": [],
+          "setupGrade": null
+        }
+      ],
+      "hod": 358,
+      "fade": 18,
+      "hodTime": "regular session",
+      "theme": "Active Tape",
+      "note": "JUNS led +358.54% (30% fade). 6/10 held <20% fade. news: JUNS — \"Form 8-K\".",
+      "aiSummary": null
+    },
     {
       "date": "2026-12-17",
       "runners": [
