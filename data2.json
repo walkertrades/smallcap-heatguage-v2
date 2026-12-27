@@ -1,7 +1,7 @@
 {
   "schema": "heat-gauge.v1",
-  "exportedAt": "2026-12-27T17:56:58.963784Z",
-  "count": 10488,
+  "exportedAt": "2026-12-27T18:01:33.614583Z",
+  "count": 10498,
   "thresholds": {
     "hodHot": 150,
     "hodNeutralLo": 100,
@@ -9,6 +9,912 @@
     "fadeCold": 40
   },
   "entries": [
+    {
+      "date": "2026-12-17",
+      "runners": [
+        {
+          "sym": "WIMI",
+          "hod": 777,
+          "hodExact": 777.19,
+          "news": [
+            "WIMI Announces Development of Quantum i Theory to Advance Commercial Research into Quantum and Consciousness Science"
+          ],
+          "tag": "NO-NEWS",
+          "name": "WiMi Hologram Cloud Inc. Class B Ordinary Shares",
+          "sector": "Technology",
+          "country": "US",
+          "floatM": 717.81,
+          "floatTier": "Mega Thick",
+          "floatSrc": "AE",
+          "fp": null,
+          "marketCap": "$31M",
+          "riskBadges": [],
+          "sections": [
+            {
+              "title": "Why it ran",
+              "emoji": null,
+              "bullets": [
+                "No direct catalyst — sector/sympathy driven"
+              ],
+              "prose": null
+            }
+          ],
+          "reasons": [
+            "No direct catalyst — sector/sympathy driven"
+          ],
+          "insights": [],
+          "jmtNotes": [],
+          "tldr": [],
+          "prevClose": 0.399,
+          "open": 1.44,
+          "gapPct": 260.9,
+          "time": "regular session",
+          "session": "afternoon",
+          "high": 3.5,
+          "hodTimeExact": "03:36 PM ET",
+          "close": 2.29,
+          "fade": 34,
+          "fadeExact": 34.57,
+          "vwap": 1.6657,
+          "vsVwap": "above",
+          "pmHigh": 2.8,
+          "volRaw": "215.2M",
+          "volDollar": 358384351,
+          "relVol": 19.6,
+          "avgVolM": 11.0,
+          "ssr": false,
+          "reverseSplit": null,
+          "newsHeadlines": [
+            "WIMI Announces Development of Quantum i Theory to Advance Commercial Research into Quantum and Consciousness Science"
+          ],
+          "newsItems": [
+            {
+              "title": "WIMI Announces Development of Quantum i Theory to Advance Commercial Research into Quantum and Consciousness Science",
+              "url": "https://www.stocktitan.net/news/WIMI/wimi-announces-development-of-quantum-i-theory-to-advance-commercial-g484cnnskzd8.html",
+              "publisher": "StockTitan",
+              "published_utc": "2026-12-17T13:59:00Z",
+              "source_type": "PR",
+              "rel": "after"
+            }
+          ],
+          "newsStatus": "ok",
+          "themes": [
+            {
+              "theme": "Quantum",
+              "confidence": 0.6,
+              "uncertain": false
+            }
+          ],
+          "themeStatus": "ok",
+          "exchange": "XNAS",
+          "tvSymbol": "NASDAQ:WIMI",
+          "newsSummary": null,
+          "bullFactors": [],
+          "bearFactors": [],
+          "setupGrade": null
+        },
+        {
+          "sym": "OPTT",
+          "hod": 196,
+          "hodExact": 196.84,
+          "news": [
+            "Ocean Power Technologies Advances Strategic Alternatives Process"
+          ],
+          "tag": "ACQUISITION",
+          "name": "Ocean Power Technologies, Inc.",
+          "sector": "Technology",
+          "country": "US",
+          "floatM": 717.81,
+          "floatTier": "Mega Thick",
+          "floatSrc": "AE",
+          "fp": null,
+          "marketCap": "$31M",
+          "riskBadges": [],
+          "sections": [
+            {
+              "title": "Why it ran",
+              "emoji": null,
+              "bullets": [
+                "No direct catalyst — sector/sympathy driven"
+              ],
+              "prose": null
+            }
+          ],
+          "reasons": [
+            "No direct catalyst — sector/sympathy driven"
+          ],
+          "insights": [],
+          "jmtNotes": [],
+          "tldr": [],
+          "prevClose": 0.215,
+          "open": 0.2459,
+          "gapPct": 14.37,
+          "time": "regular session",
+          "session": "morning",
+          "high": 0.6382,
+          "hodTimeExact": "11:17 AM ET",
+          "close": 0.2574,
+          "fade": 59,
+          "fadeExact": 59.67,
+          "vwap": 0.4375,
+          "vsVwap": "below",
+          "pmHigh": 0.2396,
+          "volRaw": "209.4M",
+          "volDollar": 91603505,
+          "relVol": 14.3,
+          "avgVolM": 14.7,
+          "ssr": false,
+          "reverseSplit": "6.6:1",
+          "newsHeadlines": [
+            "Ocean Power Technologies Advances Strategic Alternatives Process"
+          ],
+          "newsItems": [
+            {
+              "title": "Ocean Power Technologies Advances Strategic Alternatives Process",
+              "url": "https://www.stocktitan.net/news/OPTT/ocean-power-technologies-advances-strategic-alternatives-kt9v4pbggwq3.html",
+              "publisher": "StockTitan",
+              "published_utc": "2026-12-15T21:30:00Z",
+              "source_type": "PR",
+              "rel": "before"
+            }
+          ],
+          "newsStatus": "ok",
+          "themes": [],
+          "themeStatus": "none",
+          "exchange": "XASE",
+          "tvSymbol": "AMEX:OPTT",
+          "newsSummary": null,
+          "bullFactors": [],
+          "bearFactors": [],
+          "setupGrade": null
+        },
+        {
+          "sym": "SMJF",
+          "hod": 174,
+          "hodExact": 174.32,
+          "news": [
+            "Form 6-K"
+          ],
+          "tag": "COMPLIANCE",
+          "name": "SMJ International Holdings Inc.",
+          "sector": "Technology",
+          "country": "US",
+          "floatM": 717.81,
+          "floatTier": "Mega Thick",
+          "floatSrc": "AE",
+          "fp": null,
+          "marketCap": "$31M",
+          "riskBadges": [],
+          "sections": [
+            {
+              "title": "Why it ran",
+              "emoji": null,
+              "bullets": [
+                "No direct catalyst — sector/sympathy driven"
+              ],
+              "prose": null
+            }
+          ],
+          "reasons": [
+            "No direct catalyst — sector/sympathy driven"
+          ],
+          "insights": [],
+          "jmtNotes": [],
+          "tldr": [],
+          "prevClose": 0.2811,
+          "open": 0.273,
+          "gapPct": -2.88,
+          "time": "regular session",
+          "session": "after-hours",
+          "high": 0.7711,
+          "hodTimeExact": "04:51 PM ET",
+          "close": 0.638,
+          "fade": 17,
+          "fadeExact": 17.26,
+          "vwap": 0.6315,
+          "vsVwap": "above",
+          "pmHigh": 0.61,
+          "volRaw": "10.7M",
+          "volDollar": 6757930,
+          "relVol": 16.5,
+          "avgVolM": 0.6,
+          "ssr": false,
+          "reverseSplit": null,
+          "newsHeadlines": [
+            "Form 6-K"
+          ],
+          "newsItems": [
+            {
+              "title": "Form 6-K",
+              "url": "https://www.sec.gov/Archives/edgar/data/2070954/000121390026129773/ea0315385-6k_smjinter.htm",
+              "publisher": "SEC EDGAR",
+              "published_utc": "2026-12-15T21:00:00Z",
+              "source_type": "SEC",
+              "form": "6-K",
+              "rel": "before"
+            }
+          ],
+          "newsStatus": "ok",
+          "themes": [],
+          "themeStatus": "none",
+          "exchange": "XASE",
+          "tvSymbol": "AMEX:SMJF",
+          "newsSummary": null,
+          "bullFactors": [],
+          "bearFactors": [],
+          "setupGrade": null
+        },
+        {
+          "sym": "VBIO",
+          "hod": 133,
+          "hodExact": 133.49,
+          "news": [
+            "Valion Bio Accelerates Pure-Play Biologics Transformation with Nearly $20 Million in Projected Annualized Cost Savings, Strengthened Balance Sheet and New Financial Leadership",
+            "Form 8-K",
+            "Valion Bio and LarmorBio Achieve Key Engineering Milestone Toward Real-Time Cell Viability Monitoring in Biologics Manufacturing"
+          ],
+          "tag": "ACQUISITION",
+          "name": "Valion Bio, Inc. Common Stock",
+          "sector": "Technology",
+          "country": "US",
+          "floatM": 717.81,
+          "floatTier": "Mega Thick",
+          "floatSrc": "AE",
+          "fp": null,
+          "marketCap": "$31M",
+          "riskBadges": [],
+          "sections": [
+            {
+              "title": "Why it ran",
+              "emoji": null,
+              "bullets": [
+                "No direct catalyst — sector/sympathy driven"
+              ],
+              "prose": null
+            }
+          ],
+          "reasons": [
+            "No direct catalyst — sector/sympathy driven"
+          ],
+          "insights": [],
+          "jmtNotes": [],
+          "tldr": [],
+          "prevClose": 0.9979,
+          "open": 1.12,
+          "gapPct": 12.24,
+          "time": "regular session",
+          "session": "after-hours",
+          "high": 2.33,
+          "hodTimeExact": "04:22 PM ET",
+          "close": 1.8,
+          "fade": 22,
+          "fadeExact": 22.75,
+          "vwap": 1.8385,
+          "vsVwap": "below",
+          "pmHigh": 1.2499,
+          "volRaw": "54.7M",
+          "volDollar": 100528419,
+          "relVol": 16.8,
+          "avgVolM": 3.3,
+          "ssr": false,
+          "reverseSplit": "4:1",
+          "newsHeadlines": [
+            "Valion Bio Accelerates Pure-Play Biologics Transformation with Nearly $20 Million in Projected Annualized Cost Savings, Strengthened Balance Sheet and New Financial Leadership",
+            "Form 8-K",
+            "Valion Bio and LarmorBio Achieve Key Engineering Milestone Toward Real-Time Cell Viability Monitoring in Biologics Manufacturing"
+          ],
+          "newsItems": [
+            {
+              "title": "Valion Bio Accelerates Pure-Play Biologics Transformation with Nearly $20 Million in Projected Annualized Cost Savings, Strengthened Balance Sheet and New Financial Leadership",
+              "url": "https://www.stocktitan.net/news/VBIO/valion-bio-accelerates-pure-play-biologics-transformation-with-wmcnv8mhabvh.html",
+              "publisher": "StockTitan",
+              "published_utc": "2026-12-17T13:05:00Z",
+              "source_type": "PR",
+              "rel": "after"
+            },
+            {
+              "title": "Form 8-K",
+              "url": "https://www.sec.gov/Archives/edgar/data/1787740/000168316826009536/valion_8k.htm",
+              "publisher": "SEC EDGAR",
+              "published_utc": "2026-12-15T21:00:00Z",
+              "source_type": "SEC",
+              "form": "8-K",
+              "rel": "before"
+            },
+            {
+              "title": "Valion Bio and LarmorBio Achieve Key Engineering Milestone Toward Real-Time Cell Viability Monitoring in Biologics Manufacturing",
+              "url": "https://www.stocktitan.net/news/VBIO/valion-bio-and-larmor-bio-achieve-key-engineering-milestone-toward-8kztsc9x71pw.html",
+              "publisher": "StockTitan",
+              "published_utc": "2026-12-15T13:00:00Z",
+              "source_type": "PR",
+              "rel": "before"
+            }
+          ],
+          "newsStatus": "ok",
+          "themes": [
+            {
+              "theme": "Biotech-Clinical",
+              "confidence": 0.85,
+              "uncertain": false
+            },
+            {
+              "theme": "Medical Device",
+              "confidence": 0.6,
+              "uncertain": false
+            }
+          ],
+          "themeStatus": "ok",
+          "exchange": "XNAS",
+          "tvSymbol": "NASDAQ:VBIO",
+          "newsSummary": null,
+          "bullFactors": [],
+          "bearFactors": [],
+          "setupGrade": null
+        },
+        {
+          "sym": "IMCC",
+          "hod": 118,
+          "hodExact": 118.71,
+          "news": [
+            "IM Cannabis Pays Approximately US$3.27 Million in Shares, Pre-Funded Warrants and 12% Seller Loan for 51% of Space Defense Innovations; IM Cannabis to Provide EUR 2.3 Million Line of Credit",
+            "Form 6-K",
+            "IM Cannabis Enters Licensing Agreement with StickIt Technologies Inc. for Patented Plant-Extract Delivery Technology"
+          ],
+          "tag": "ACQUISITION",
+          "name": "IM Cannabis Corp. Common Shares",
+          "sector": "Technology",
+          "country": "US",
+          "floatM": 717.81,
+          "floatTier": "Mega Thick",
+          "floatSrc": "AE",
+          "fp": null,
+          "marketCap": "$31M",
+          "riskBadges": [],
+          "sections": [
+            {
+              "title": "Why it ran",
+              "emoji": null,
+              "bullets": [
+                "No direct catalyst — sector/sympathy driven"
+              ],
+              "prose": null
+            }
+          ],
+          "reasons": [
+            "No direct catalyst — sector/sympathy driven"
+          ],
+          "insights": [],
+          "jmtNotes": [],
+          "tldr": [],
+          "prevClose": 0.3656,
+          "open": 0.6005,
+          "gapPct": 64.25,
+          "time": "premarket",
+          "session": "premarket",
+          "high": 0.7996,
+          "hodTimeExact": "09:05 AM ET",
+          "close": 0.5413,
+          "fade": 32,
+          "fadeExact": 32.3,
+          "vwap": 0.6142,
+          "vsVwap": "below",
+          "pmHigh": 0.81,
+          "volRaw": "154.2M",
+          "volDollar": 94715054,
+          "relVol": 11.3,
+          "avgVolM": 13.6,
+          "ssr": false,
+          "reverseSplit": "3:1",
+          "newsHeadlines": [
+            "IM Cannabis Pays Approximately US$3.27 Million in Shares, Pre-Funded Warrants and 12% Seller Loan for 51% of Space Defense Innovations; IM Cannabis to Provide EUR 2.3 Million Line of Credit",
+            "Form 6-K",
+            "IM Cannabis Enters Licensing Agreement with StickIt Technologies Inc. for Patented Plant-Extract Delivery Technology"
+          ],
+          "newsItems": [
+            {
+              "title": "IM Cannabis Pays Approximately US$3.27 Million in Shares, Pre-Funded Warrants and 12% Seller Loan for 51% of Space Defense Innovations; IM Cannabis to Provide EUR 2.3 Million Line of Credit",
+              "url": "https://www.stocktitan.net/news/IMCC/im-cannabis-pays-approximately-us-3-27-million-in-shares-pre-funded-so809dnkjwvb.html",
+              "publisher": "StockTitan",
+              "published_utc": "2026-12-17T21:26:00Z",
+              "source_type": "PR",
+              "rel": "after"
+            },
+            {
+              "title": "Form 6-K",
+              "url": "https://www.sec.gov/Archives/edgar/data/1792030/000117891326005778/zk2636660.htm",
+              "publisher": "SEC EDGAR",
+              "published_utc": "2026-12-17T21:00:00Z",
+              "source_type": "SEC",
+              "form": "6-K",
+              "rel": "after"
+            },
+            {
+              "title": "IM Cannabis Enters Licensing Agreement with StickIt Technologies Inc. for Patented Plant-Extract Delivery Technology",
+              "url": "https://www.stocktitan.net/news/IMCC/im-cannabis-enters-licensing-agreement-with-stick-it-technologies-nq6inxt2fh4k.html",
+              "publisher": "StockTitan",
+              "published_utc": "2026-12-17T12:07:00Z",
+              "source_type": "PR",
+              "rel": "before"
+            }
+          ],
+          "newsStatus": "ok",
+          "themes": [
+            {
+              "theme": "Defense",
+              "confidence": 0.85,
+              "uncertain": false
+            },
+            {
+              "theme": "Cannabis",
+              "confidence": 0.75,
+              "uncertain": false
+            }
+          ],
+          "themeStatus": "ok",
+          "exchange": "XNAS",
+          "tvSymbol": "NASDAQ:IMCC",
+          "newsSummary": null,
+          "bullFactors": [],
+          "bearFactors": [],
+          "setupGrade": null
+        },
+        {
+          "sym": "EUDA",
+          "hod": 112,
+          "hodExact": 112.12,
+          "news": [],
+          "tag": "NO-NEWS",
+          "name": "EUDA Health Holdings Limited Class A Ordinary Shares",
+          "sector": "Technology",
+          "country": "US",
+          "floatM": 717.81,
+          "floatTier": "Mega Thick",
+          "floatSrc": "AE",
+          "fp": null,
+          "marketCap": "$31M",
+          "riskBadges": [],
+          "sections": [
+            {
+              "title": "Why it ran",
+              "emoji": null,
+              "bullets": [
+                "No direct catalyst — sector/sympathy driven"
+              ],
+              "prose": null
+            }
+          ],
+          "reasons": [
+            "No direct catalyst — sector/sympathy driven"
+          ],
+          "insights": [],
+          "jmtNotes": [],
+          "tldr": [],
+          "prevClose": 1.65,
+          "open": 1.8,
+          "gapPct": 9.09,
+          "time": "regular session",
+          "session": "morning",
+          "high": 3.5,
+          "hodTimeExact": "11:04 AM ET",
+          "close": 2.31,
+          "fade": 34,
+          "fadeExact": 34.0,
+          "vwap": 2.4677,
+          "vsVwap": "below",
+          "pmHigh": 1.64,
+          "volRaw": "2.4M",
+          "volDollar": 6001321,
+          "relVol": 11.9,
+          "avgVolM": 0.2,
+          "ssr": false,
+          "reverseSplit": null,
+          "newsHeadlines": [],
+          "newsItems": [],
+          "newsStatus": "none",
+          "themes": [],
+          "themeStatus": "nonews",
+          "exchange": "XNAS",
+          "tvSymbol": "NASDAQ:EUDA",
+          "newsSummary": null,
+          "bullFactors": [],
+          "bearFactors": [],
+          "setupGrade": null
+        },
+        {
+          "sym": "BNKK",
+          "hod": 90,
+          "hodExact": 90.43,
+          "news": [
+            "Bonk, Inc. Announces $95.8 Million Federal Jury Verdict Against FSD Pharma and FSD Biosciences for Trade Secret Misappropriation",
+            "Form 8-K"
+          ],
+          "tag": "CONTRACT",
+          "name": "Bonk, Inc. Common Stock",
+          "sector": "Technology",
+          "country": "US",
+          "floatM": 717.81,
+          "floatTier": "Mega Thick",
+          "floatSrc": "AE",
+          "fp": null,
+          "marketCap": "$31M",
+          "riskBadges": [],
+          "sections": [
+            {
+              "title": "Why it ran",
+              "emoji": null,
+              "bullets": [
+                "No direct catalyst — sector/sympathy driven"
+              ],
+              "prose": null
+            }
+          ],
+          "reasons": [
+            "No direct catalyst — sector/sympathy driven"
+          ],
+          "insights": [],
+          "jmtNotes": [],
+          "tldr": [],
+          "prevClose": 0.7772,
+          "open": 0.8485,
+          "gapPct": 9.17,
+          "time": "regular session",
+          "session": "after-hours",
+          "high": 1.48,
+          "hodTimeExact": "04:18 PM ET",
+          "close": 1.34,
+          "fade": 9,
+          "fadeExact": 9.46,
+          "vwap": 1.0575,
+          "vsVwap": "above",
+          "pmHigh": 0.88,
+          "volRaw": "52.0M",
+          "volDollar": 54942077,
+          "relVol": 19.2,
+          "avgVolM": 2.7,
+          "ssr": false,
+          "reverseSplit": null,
+          "newsHeadlines": [
+            "Bonk, Inc. Announces $95.8 Million Federal Jury Verdict Against FSD Pharma and FSD Biosciences for Trade Secret Misappropriation",
+            "Form 8-K"
+          ],
+          "newsItems": [
+            {
+              "title": "Bonk, Inc. Announces $95.8 Million Federal Jury Verdict Against FSD Pharma and FSD Biosciences for Trade Secret Misappropriation",
+              "url": "https://www.stocktitan.net/news/BNKK/bonk-inc-announces-95-8-million-federal-jury-verdict-against-fsd-ec78t0fxm82c.html",
+              "publisher": "StockTitan",
+              "published_utc": "2026-12-17T13:30:00Z",
+              "source_type": "PR",
+              "rel": "after"
+            },
+            {
+              "title": "Form 8-K",
+              "url": "https://www.sec.gov/Archives/edgar/data/1760903/000149315226056621/form8-k.htm",
+              "publisher": "SEC EDGAR",
+              "published_utc": "2026-12-14T21:00:00Z",
+              "source_type": "SEC",
+              "form": "8-K",
+              "rel": "before"
+            }
+          ],
+          "newsStatus": "ok",
+          "themes": [],
+          "themeStatus": "none",
+          "exchange": "XNAS",
+          "tvSymbol": "NASDAQ:BNKK",
+          "newsSummary": null,
+          "bullFactors": [],
+          "bearFactors": [],
+          "setupGrade": null
+        },
+        {
+          "sym": "OCC",
+          "hod": 76,
+          "hodExact": 76.89,
+          "news": [
+            "Form 10-K",
+            "OPTICAL CABLE CORPORATION REPORTS FOURTH QUARTER AND FISCAL YEAR 2026 FINANCIAL RESULTS",
+            "OPTICAL CABLE CORPORATION SCHEDULES CONFERENCE CALL TO DISCUSS FOURTH QUARTER AND FISCAL YEAR 2026 RESULTS"
+          ],
+          "tag": "EARNINGS",
+          "name": "Optical Cable Corp.",
+          "sector": "Technology",
+          "country": "US",
+          "floatM": 717.81,
+          "floatTier": "Mega Thick",
+          "floatSrc": "AE",
+          "fp": null,
+          "marketCap": "$31M",
+          "riskBadges": [],
+          "sections": [
+            {
+              "title": "Why it ran",
+              "emoji": null,
+              "bullets": [
+                "No direct catalyst — sector/sympathy driven"
+              ],
+              "prose": null
+            }
+          ],
+          "reasons": [
+            "No direct catalyst — sector/sympathy driven"
+          ],
+          "insights": [],
+          "jmtNotes": [],
+          "tldr": [],
+          "prevClose": 8.05,
+          "open": 10.84,
+          "gapPct": 34.66,
+          "time": "regular session",
+          "session": "afternoon",
+          "high": 14.24,
+          "hodTimeExact": "12:21 PM ET",
+          "close": 12.86,
+          "fade": 9,
+          "fadeExact": 9.69,
+          "vwap": 12.8271,
+          "vsVwap": "above",
+          "pmHigh": 11.75,
+          "volRaw": "8.7M",
+          "volDollar": 111473707,
+          "relVol": 15.4,
+          "avgVolM": 0.6,
+          "ssr": false,
+          "reverseSplit": null,
+          "newsHeadlines": [
+            "Form 10-K",
+            "OPTICAL CABLE CORPORATION REPORTS FOURTH QUARTER AND FISCAL YEAR 2026 FINANCIAL RESULTS",
+            "OPTICAL CABLE CORPORATION SCHEDULES CONFERENCE CALL TO DISCUSS FOURTH QUARTER AND FISCAL YEAR 2026 RESULTS"
+          ],
+          "newsItems": [
+            {
+              "title": "Form 10-K",
+              "url": "https://www.sec.gov/Archives/edgar/data/1000230/000143774926040129/occ20261031_10k.htm",
+              "publisher": "SEC EDGAR",
+              "published_utc": "2026-12-17T21:00:00Z",
+              "source_type": "SEC",
+              "form": "10-K",
+              "rel": "after"
+            },
+            {
+              "title": "OPTICAL CABLE CORPORATION REPORTS FOURTH QUARTER AND FISCAL YEAR 2026 FINANCIAL RESULTS",
+              "url": "https://www.stocktitan.net/news/OCC/optical-cable-corporation-reports-fourth-quarter-and-fiscal-year-oawwv2me8pp2.html",
+              "publisher": "StockTitan",
+              "published_utc": "2026-12-17T13:00:00Z",
+              "source_type": "PR",
+              "rel": "before"
+            },
+            {
+              "title": "OPTICAL CABLE CORPORATION SCHEDULES CONFERENCE CALL TO DISCUSS FOURTH QUARTER AND FISCAL YEAR 2026 RESULTS",
+              "url": "https://www.stocktitan.net/news/OCC/optical-cable-corporation-schedules-conference-call-to-discuss-wwtd2902ccx0.html",
+              "publisher": "StockTitan",
+              "published_utc": "2026-12-15T21:15:00Z",
+              "source_type": "PR",
+              "rel": "before"
+            }
+          ],
+          "newsStatus": "ok",
+          "themes": [],
+          "themeStatus": "none",
+          "exchange": "XNAS",
+          "tvSymbol": "NASDAQ:OCC",
+          "newsSummary": null,
+          "bullFactors": [],
+          "bearFactors": [],
+          "setupGrade": null
+        },
+        {
+          "sym": "MLGO",
+          "hod": 75,
+          "hodExact": 75.31,
+          "news": [
+            "WIMI Announces Development of Quantum i Theory to Advance Commercial Research into Quantum and Consciousness Science"
+          ],
+          "tag": "SYMPATHY",
+          "name": "MicroAlgo, Inc. Ordinary Shares",
+          "sector": "Technology",
+          "country": "US",
+          "floatM": 717.81,
+          "floatTier": "Mega Thick",
+          "floatSrc": "AE",
+          "fp": null,
+          "marketCap": "$31M",
+          "riskBadges": [],
+          "sections": [
+            {
+              "title": "Why it ran",
+              "emoji": null,
+              "bullets": [
+                "No direct catalyst — sector/sympathy driven"
+              ],
+              "prose": null
+            }
+          ],
+          "reasons": [
+            "No direct catalyst — sector/sympathy driven"
+          ],
+          "insights": [],
+          "jmtNotes": [],
+          "tldr": [],
+          "prevClose": 1.4831,
+          "open": 1.74,
+          "gapPct": 17.32,
+          "time": "regular session",
+          "session": "afternoon",
+          "high": 2.6,
+          "hodTimeExact": "03:43 PM ET",
+          "close": 2.43,
+          "fade": 6,
+          "fadeExact": 6.54,
+          "vwap": 2.2893,
+          "vsVwap": "above",
+          "pmHigh": 1.9089,
+          "volRaw": "7.7M",
+          "volDollar": 17629002,
+          "relVol": 17.9,
+          "avgVolM": 0.4,
+          "ssr": false,
+          "reverseSplit": null,
+          "newsHeadlines": [
+            "WIMI Announces Development of Quantum i Theory to Advance Commercial Research into Quantum and Consciousness Science"
+          ],
+          "newsItems": [
+            {
+              "title": "WIMI Announces Development of Quantum i Theory to Advance Commercial Research into Quantum and Consciousness Science",
+              "url": "https://www.stocktitan.net/news/WIMI/wimi-announces-development-of-quantum-i-theory-to-advance-commercial-g484cnnskzd8.html",
+              "publisher": "StockTitan",
+              "published_utc": "2026-12-17T13:59:00Z",
+              "source_type": "PR",
+              "rel": "after"
+            }
+          ],
+          "newsStatus": "ok",
+          "themes": [
+            {
+              "theme": "Quantum",
+              "confidence": 0.75,
+              "uncertain": false
+            },
+            {
+              "theme": "AI",
+              "confidence": 0.35,
+              "uncertain": true
+            }
+          ],
+          "themeStatus": "ok",
+          "exchange": "XNAS",
+          "tvSymbol": "NASDAQ:MLGO",
+          "newsSummary": null,
+          "bullFactors": [],
+          "bearFactors": [],
+          "setupGrade": null
+        },
+        {
+          "sym": "DFNS",
+          "hod": 71,
+          "hodExact": 71.43,
+          "news": [
+            "424B3 offering",
+            "T3 Defense Delivers Mobile Ground Control Station Van for UAV Operations to Leading Israeli Defense Prime Contractor",
+            "Polar Power and T3 Defense Join Forces to Target U.S. Department of War FORTRESS Energy Resilience Opportunity",
+            "T3 Defense Delivers Rapid-Deployment Mobile Aircraft Maintenance Trailer to the Israeli Air Force"
+          ],
+          "tag": "OFFERING",
+          "name": "T3 Defense Inc. Common Stock",
+          "sector": "Technology",
+          "country": "US",
+          "floatM": 717.81,
+          "floatTier": "Mega Thick",
+          "floatSrc": "AE",
+          "fp": null,
+          "marketCap": "$31M",
+          "riskBadges": [],
+          "sections": [
+            {
+              "title": "Why it ran",
+              "emoji": null,
+              "bullets": [
+                "Material news catalyst from credible publisher",
+                "Clean capital structure — no active ATM/shelf/ITM warrants"
+              ],
+              "prose": null
+            }
+          ],
+          "reasons": [
+            "Material news catalyst from credible publisher",
+            "Clean capital structure — no active ATM/shelf/ITM warrants"
+          ],
+          "insights": [],
+          "jmtNotes": [],
+          "tldr": [],
+          "prevClose": 0.63,
+          "open": 0.6349,
+          "gapPct": 0.78,
+          "time": "regular session",
+          "session": "morning",
+          "high": 1.08,
+          "hodTimeExact": "11:24 AM ET",
+          "close": 0.6567,
+          "fade": 39,
+          "fadeExact": 39.19,
+          "vwap": 0.8069,
+          "vsVwap": "below",
+          "pmHigh": 0.6738,
+          "volRaw": "25.9M",
+          "volDollar": 20896891,
+          "relVol": 6.0,
+          "avgVolM": 4.3,
+          "ssr": false,
+          "reverseSplit": null,
+          "newsHeadlines": [
+            "424B3 offering",
+            "T3 Defense Delivers Mobile Ground Control Station Van for UAV Operations to Leading Israeli Defense Prime Contractor",
+            "Polar Power and T3 Defense Join Forces to Target U.S. Department of War FORTRESS Energy Resilience Opportunity",
+            "T3 Defense Delivers Rapid-Deployment Mobile Aircraft Maintenance Trailer to the Israeli Air Force"
+          ],
+          "newsItems": [
+            {
+              "title": "424B3 offering",
+              "url": "https://www.sec.gov/Archives/edgar/data/1787518/000118518526006125/dfnspp424b3121626.htm",
+              "publisher": "SEC EDGAR",
+              "published_utc": "2026-12-17T21:00:00Z",
+              "source_type": "SEC",
+              "form": "424B3",
+              "rel": "after"
+            },
+            {
+              "title": "T3 Defense Delivers Mobile Ground Control Station Van for UAV Operations to Leading Israeli Defense Prime Contractor",
+              "url": "https://www.stocktitan.net/news/DFNS/t3-defense-delivers-mobile-ground-control-station-van-for-uav-xutchbpe9pzx.html",
+              "publisher": "StockTitan",
+              "published_utc": "2026-12-17T14:10:00Z",
+              "source_type": "PR",
+              "rel": "before"
+            },
+            {
+              "title": "Polar Power and T3 Defense Join Forces to Target U.S. Department of War FORTRESS Energy Resilience Opportunity",
+              "url": "https://www.stocktitan.net/news/DFNS/polar-power-and-t3-defense-join-forces-to-target-u-s-department-of-uzpginyu9m33.html",
+              "publisher": "StockTitan",
+              "published_utc": "2026-12-15T14:26:00Z",
+              "source_type": "PR",
+              "rel": "before"
+            },
+            {
+              "title": "T3 Defense Delivers Rapid-Deployment Mobile Aircraft Maintenance Trailer to the Israeli Air Force",
+              "url": "https://www.stocktitan.net/news/DFNS/t3-defense-delivers-rapid-deployment-mobile-aircraft-maintenance-tpub7k0147bg.html",
+              "publisher": "StockTitan",
+              "published_utc": "2026-12-14T14:20:00Z",
+              "source_type": "PR",
+              "rel": "before"
+            }
+          ],
+          "newsStatus": "ok",
+          "themes": [
+            {
+              "theme": "Defense",
+              "confidence": 0.95,
+              "uncertain": false
+            },
+            {
+              "theme": "Drone/UAV",
+              "confidence": 0.9,
+              "uncertain": false
+            }
+          ],
+          "themeStatus": "ok",
+          "exchange": "XNAS",
+          "tvSymbol": "NASDAQ:DFNS",
+          "newsSummary": null,
+          "bullFactors": [],
+          "bearFactors": [],
+          "setupGrade": null
+        }
+      ],
+      "hod": 777,
+      "fade": 26,
+      "hodTime": "regular session",
+      "theme": "Hot Tape",
+      "note": "WIMI led +777.19% (34% fade). 4/10 held <20% fade. news: WIMI — \"WIMI Announces Development of Quantum i Theory to Advance Commercial Research into Quantum and Consciousness Science\".",
+      "aiSummary": null
+    },
     {
       "date": "2026-12-16",
       "runners": [
