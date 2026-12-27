@@ -1,7 +1,7 @@
 {
   "schema": "heat-gauge.v1",
-  "exportedAt": "2026-12-27T18:09:14.056111Z",
-  "count": 10518,
+  "exportedAt": "2026-12-27T18:13:26.429591Z",
+  "count": 10528,
   "thresholds": {
     "hodHot": 150,
     "hodNeutralLo": 100,
@@ -9,6 +9,992 @@
     "fadeCold": 40
   },
   "entries": [
+    {
+      "date": "2026-12-22",
+      "runners": [
+        {
+          "sym": "PMAX",
+          "hod": 162,
+          "hodExact": 162.73,
+          "news": [
+            "Preserving the American Story: Powell Max Announces American Heritage Initiative to Reopen the Remington Museum in a New and Larger Venue",
+            "Remington: From an American Icon to an American Opportunity",
+            "Powell Max Completes 1-for-4 Share Consolidation; Class A Shares Begin Split-Adjusted Trading Today",
+            "POWELL MAX LIMITED ANNOUNCES 1-FOR-4 SHARE CONSOLIDATION EFFECTIVE December 17, 2026"
+          ],
+          "tag": "OFFERING",
+          "name": "Powell Max Limited Class A Ordinary Shares",
+          "sector": "Technology",
+          "country": "US",
+          "floatM": 717.81,
+          "floatTier": "Mega Thick",
+          "floatSrc": "AE",
+          "fp": null,
+          "marketCap": "$31M",
+          "riskBadges": [],
+          "sections": [
+            {
+              "title": "Why it ran",
+              "emoji": null,
+              "bullets": [
+                "No direct catalyst — sector/sympathy driven"
+              ],
+              "prose": null
+            }
+          ],
+          "reasons": [
+            "No direct catalyst — sector/sympathy driven"
+          ],
+          "insights": [],
+          "jmtNotes": [],
+          "tldr": [],
+          "prevClose": 1.1,
+          "open": 2.045,
+          "gapPct": 85.91,
+          "time": "regular session",
+          "session": "morning",
+          "high": 2.89,
+          "hodTimeExact": "10:45 AM ET",
+          "close": 1.09,
+          "fade": 62,
+          "fadeExact": 62.28,
+          "vwap": 1.995,
+          "vsVwap": "below",
+          "pmHigh": 1.19,
+          "volRaw": "97.6M",
+          "volDollar": 194767589,
+          "relVol": 18.7,
+          "avgVolM": 5.2,
+          "ssr": false,
+          "reverseSplit": "4:1",
+          "newsHeadlines": [
+            "Preserving the American Story: Powell Max Announces American Heritage Initiative to Reopen the Remington Museum in a New and Larger Venue",
+            "Remington: From an American Icon to an American Opportunity",
+            "Powell Max Completes 1-for-4 Share Consolidation; Class A Shares Begin Split-Adjusted Trading Today",
+            "POWELL MAX LIMITED ANNOUNCES 1-FOR-4 SHARE CONSOLIDATION EFFECTIVE December 17, 2026"
+          ],
+          "newsItems": [
+            {
+              "title": "Preserving the American Story: Powell Max Announces American Heritage Initiative to Reopen the Remington Museum in a New and Larger Venue",
+              "url": "https://www.stocktitan.net/news/PMAX/preserving-the-american-story-powell-max-announces-american-heritage-sa0mjzhrinjb.html",
+              "publisher": "StockTitan",
+              "published_utc": "2026-12-23T13:30:00Z",
+              "source_type": "PR",
+              "rel": "after"
+            },
+            {
+              "title": "Remington: From an American Icon to an American Opportunity",
+              "url": "https://www.stocktitan.net/news/PMAX/remington-from-an-american-icon-to-an-american-55vbdvsluc0p.html",
+              "publisher": "StockTitan",
+              "published_utc": "2026-12-22T13:30:00Z",
+              "source_type": "PR",
+              "rel": "before"
+            },
+            {
+              "title": "Powell Max Completes 1-for-4 Share Consolidation; Class A Shares Begin Split-Adjusted Trading Today",
+              "url": "https://www.stocktitan.net/news/PMAX/powell-max-completes-1-for-4-share-consolidation-class-a-shares-uh5654htnnhl.html",
+              "publisher": "StockTitan",
+              "published_utc": "2026-12-17T13:30:00Z",
+              "source_type": "PR",
+              "rel": "before"
+            },
+            {
+              "title": "POWELL MAX LIMITED ANNOUNCES 1-FOR-4 SHARE CONSOLIDATION EFFECTIVE December 17, 2026",
+              "url": "https://www.stocktitan.net/news/PMAX/powell-max-limited-announces-1-for-4-share-consolidation-effective-6hfscilj6ste.html",
+              "publisher": "StockTitan",
+              "published_utc": "2026-12-15T15:00:00Z",
+              "source_type": "PR",
+              "rel": "before"
+            }
+          ],
+          "newsStatus": "ok",
+          "themes": [],
+          "themeStatus": "none",
+          "exchange": "XNAS",
+          "tvSymbol": "NASDAQ:PMAX",
+          "newsSummary": null,
+          "bullFactors": [],
+          "bearFactors": [],
+          "setupGrade": null
+        },
+        {
+          "sym": "HAIN",
+          "hod": 143,
+          "hodExact": 143.4,
+          "news": [
+            "Form 8-K"
+          ],
+          "tag": "SYMPATHY",
+          "name": "Hain Celestial Group Inc",
+          "sector": "Technology",
+          "country": "US",
+          "floatM": 717.81,
+          "floatTier": "Mega Thick",
+          "floatSrc": "AE",
+          "fp": null,
+          "marketCap": "$31M",
+          "riskBadges": [],
+          "sections": [
+            {
+              "title": "Why it ran",
+              "emoji": null,
+              "bullets": [
+                "No direct catalyst — sector/sympathy driven"
+              ],
+              "prose": null
+            }
+          ],
+          "reasons": [
+            "No direct catalyst — sector/sympathy driven"
+          ],
+          "insights": [],
+          "jmtNotes": [],
+          "tldr": [],
+          "prevClose": 0.0682,
+          "open": 0.0793,
+          "gapPct": 16.28,
+          "time": "regular session",
+          "session": "morning",
+          "high": 0.166,
+          "hodTimeExact": "10:02 AM ET",
+          "close": 0.1143,
+          "fade": 31,
+          "fadeExact": 31.14,
+          "vwap": 0.1253,
+          "vsVwap": "below",
+          "pmHigh": 0.0919,
+          "volRaw": "487.8M",
+          "volDollar": 61118342,
+          "relVol": 12.8,
+          "avgVolM": 38.1,
+          "ssr": false,
+          "reverseSplit": null,
+          "newsHeadlines": [
+            "Form 8-K"
+          ],
+          "newsItems": [
+            {
+              "title": "Form 8-K",
+              "url": "https://www.sec.gov/Archives/edgar/data/910406/000119312526506169/hain-20261217.htm",
+              "publisher": "SEC EDGAR",
+              "published_utc": "2026-12-22T21:00:00Z",
+              "source_type": "SEC",
+              "form": "8-K",
+              "rel": "after"
+            }
+          ],
+          "newsStatus": "ok",
+          "themes": [],
+          "themeStatus": "none",
+          "exchange": "XNAS",
+          "tvSymbol": "NASDAQ:HAIN",
+          "newsSummary": null,
+          "bullFactors": [],
+          "bearFactors": [],
+          "setupGrade": null
+        },
+        {
+          "sym": "CPHI",
+          "hod": 110,
+          "hodExact": 110.24,
+          "news": [],
+          "tag": "NO-NEWS",
+          "name": "China Pharma Holdings, Inc.",
+          "sector": "Technology",
+          "country": "US",
+          "floatM": 717.81,
+          "floatTier": "Mega Thick",
+          "floatSrc": "AE",
+          "fp": null,
+          "marketCap": "$31M",
+          "riskBadges": [],
+          "sections": [
+            {
+              "title": "Why it ran",
+              "emoji": null,
+              "bullets": [
+                "No direct catalyst — sector/sympathy driven"
+              ],
+              "prose": null
+            }
+          ],
+          "reasons": [
+            "No direct catalyst — sector/sympathy driven"
+          ],
+          "insights": [],
+          "jmtNotes": [],
+          "tldr": [],
+          "prevClose": 0.4482,
+          "open": 0.4803,
+          "gapPct": 7.16,
+          "time": "regular session",
+          "session": "after-hours",
+          "high": 0.9423,
+          "hodTimeExact": "10:00 PM ET",
+          "close": 0.7245,
+          "fade": 23,
+          "fadeExact": 23.11,
+          "vwap": 0.7594,
+          "vsVwap": "below",
+          "pmHigh": null,
+          "volRaw": "187.6M",
+          "volDollar": 142488098,
+          "relVol": 19.8,
+          "avgVolM": 9.5,
+          "ssr": false,
+          "reverseSplit": null,
+          "newsHeadlines": [],
+          "newsItems": [],
+          "newsStatus": "none",
+          "themes": [],
+          "themeStatus": "nonews",
+          "exchange": "XASE",
+          "tvSymbol": "AMEX:CPHI",
+          "newsSummary": null,
+          "bullFactors": [],
+          "bearFactors": [],
+          "setupGrade": null
+        },
+        {
+          "sym": "FLD",
+          "hod": 90,
+          "hodExact": 90.25,
+          "news": [
+            "Fold Holdings, Inc. Announces 1-for-25 Reverse Stock Split",
+            "424B3 offering",
+            "Form 8-K"
+          ],
+          "tag": "OFFERING",
+          "name": "Fold Holdings, Inc. Class A Common Stock",
+          "sector": "Technology",
+          "country": "US",
+          "floatM": 717.81,
+          "floatTier": "Mega Thick",
+          "floatSrc": "AE",
+          "fp": null,
+          "marketCap": "$31M",
+          "riskBadges": [],
+          "sections": [
+            {
+              "title": "Why it ran",
+              "emoji": null,
+              "bullets": [
+                "No direct catalyst — sector/sympathy driven"
+              ],
+              "prose": null
+            }
+          ],
+          "reasons": [
+            "No direct catalyst — sector/sympathy driven"
+          ],
+          "insights": [],
+          "jmtNotes": [],
+          "tldr": [],
+          "prevClose": 0.1733,
+          "open": 0.21,
+          "gapPct": 21.18,
+          "time": "regular session",
+          "session": "after-hours",
+          "high": 0.3297,
+          "hodTimeExact": "10:00 PM ET",
+          "close": 0.265,
+          "fade": 19,
+          "fadeExact": 19.62,
+          "vwap": 0.2502,
+          "vsVwap": "above",
+          "pmHigh": null,
+          "volRaw": "104.7M",
+          "volDollar": 26194928,
+          "relVol": 231.8,
+          "avgVolM": 0.5,
+          "ssr": false,
+          "reverseSplit": null,
+          "newsHeadlines": [
+            "Fold Holdings, Inc. Announces 1-for-25 Reverse Stock Split",
+            "424B3 offering",
+            "Form 8-K"
+          ],
+          "newsItems": [
+            {
+              "title": "Fold Holdings, Inc. Announces 1-for-25 Reverse Stock Split",
+              "url": "https://www.stocktitan.net/news/FLD/fold-holdings-inc-announces-1-for-25-reverse-stock-pbpsdrrr1nft.html",
+              "publisher": "StockTitan",
+              "published_utc": "2026-12-18T21:00:00Z",
+              "source_type": "PR",
+              "rel": "before"
+            },
+            {
+              "title": "424B3 offering",
+              "url": "https://www.sec.gov/Archives/edgar/data/1889123/000119312526503203/424b3_no._4_cef.htm",
+              "publisher": "SEC EDGAR",
+              "published_utc": "2026-12-18T21:00:00Z",
+              "source_type": "SEC",
+              "form": "424B3",
+              "rel": "before"
+            },
+            {
+              "title": "Form 8-K",
+              "url": "https://www.sec.gov/Archives/edgar/data/1889123/000119312526503187/fld-20261218.htm",
+              "publisher": "SEC EDGAR",
+              "published_utc": "2026-12-18T21:00:00Z",
+              "source_type": "SEC",
+              "form": "8-K",
+              "rel": "before"
+            }
+          ],
+          "newsStatus": "ok",
+          "themes": [],
+          "themeStatus": "none",
+          "exchange": "XNAS",
+          "tvSymbol": "NASDAQ:FLD",
+          "newsSummary": null,
+          "bullFactors": [],
+          "bearFactors": [],
+          "setupGrade": null
+        },
+        {
+          "sym": "RUBI",
+          "hod": 90,
+          "hodExact": 90.18,
+          "news": [
+            "Form 6-K",
+            "Rubico Inc. Announces Agreed Terms for the Refinancing of one of its Suezmax Vessels, Resulting in a Gross Equity Release of Approximately $11.9 Million",
+            "Rubico Inc. Announces Moratorium on New Equity Offerings",
+            "424B3 offering",
+            "Rubico Inc. Announces Agreed Terms for EUR 28.0 Million Financing of its Newbuilding Megayacht, Fully Funding the Yacht’s Remaining Capital Expenditures",
+            "Rubico Inc. Announces Fiscal Year and Fourth Quarter 2026 Adjusted EBITDA Estimates of Approximately $10.0 to $10.4 Million and $3.7 to $4.1 Million"
+          ],
+          "tag": "OFFERING",
+          "name": "Rubico Inc. Common Stock",
+          "sector": "Technology",
+          "country": "US",
+          "floatM": 717.81,
+          "floatTier": "Mega Thick",
+          "floatSrc": "AE",
+          "fp": null,
+          "marketCap": "$31M",
+          "riskBadges": [],
+          "sections": [
+            {
+              "title": "Why it ran",
+              "emoji": null,
+              "bullets": [
+                "No direct catalyst — sector/sympathy driven"
+              ],
+              "prose": null
+            }
+          ],
+          "reasons": [
+            "No direct catalyst — sector/sympathy driven"
+          ],
+          "insights": [],
+          "jmtNotes": [],
+          "tldr": [],
+          "prevClose": 1.63,
+          "open": 1.6,
+          "gapPct": -1.84,
+          "time": "regular session",
+          "session": "morning",
+          "high": 3.1,
+          "hodTimeExact": "11:03 AM ET",
+          "close": 1.2,
+          "fade": 61,
+          "fadeExact": 61.29,
+          "vwap": 2,
+          "vsVwap": "below",
+          "pmHigh": 1.69,
+          "volRaw": "7.4M",
+          "volDollar": 14873338,
+          "relVol": 12.4,
+          "avgVolM": 0.6,
+          "ssr": false,
+          "reverseSplit": "84.9:1",
+          "newsHeadlines": [
+            "Form 6-K",
+            "Rubico Inc. Announces Agreed Terms for the Refinancing of one of its Suezmax Vessels, Resulting in a Gross Equity Release of Approximately $11.9 Million",
+            "Rubico Inc. Announces Moratorium on New Equity Offerings",
+            "424B3 offering",
+            "Rubico Inc. Announces Agreed Terms for EUR 28.0 Million Financing of its Newbuilding Megayacht, Fully Funding the Yacht’s Remaining Capital Expenditures",
+            "Rubico Inc. Announces Fiscal Year and Fourth Quarter 2026 Adjusted EBITDA Estimates of Approximately $10.0 to $10.4 Million and $3.7 to $4.1 Million"
+          ],
+          "newsItems": [
+            {
+              "title": "Form 6-K",
+              "url": "https://www.sec.gov/Archives/edgar/data/1943421/000117184326008232/f6k_122226.htm",
+              "publisher": "SEC EDGAR",
+              "published_utc": "2026-12-22T21:00:00Z",
+              "source_type": "SEC",
+              "form": "6-K",
+              "rel": "after"
+            },
+            {
+              "title": "Rubico Inc. Announces Agreed Terms for the Refinancing of one of its Suezmax Vessels, Resulting in a Gross Equity Release of Approximately $11.9 Million",
+              "url": "https://www.stocktitan.net/news/RUBI/rubico-inc-announces-agreed-terms-for-the-refinancing-of-one-of-its-3hkdvcg5sjxj.html",
+              "publisher": "StockTitan",
+              "published_utc": "2026-12-22T16:05:00Z",
+              "source_type": "PR",
+              "rel": "after"
+            },
+            {
+              "title": "Rubico Inc. Announces Moratorium on New Equity Offerings",
+              "url": "https://www.stocktitan.net/news/RUBI/rubico-inc-announces-moratorium-on-new-equity-732rtq93x2nd.html",
+              "publisher": "StockTitan",
+              "published_utc": "2026-12-22T14:45:00Z",
+              "source_type": "PR",
+              "rel": "before"
+            },
+            {
+              "title": "424B3 offering",
+              "url": "https://www.sec.gov/Archives/edgar/data/1943421/000117184326008172/f424b3_121826.htm",
+              "publisher": "SEC EDGAR",
+              "published_utc": "2026-12-18T21:00:00Z",
+              "source_type": "SEC",
+              "form": "424B3",
+              "rel": "before"
+            },
+            {
+              "title": "Rubico Inc. Announces Agreed Terms for EUR 28.0 Million Financing of its Newbuilding Megayacht, Fully Funding the Yacht’s Remaining Capital Expenditures",
+              "url": "https://www.stocktitan.net/news/RUBI/rubico-inc-announces-agreed-terms-for-eur-28-0-million-financing-of-h9q4xlb3an6e.html",
+              "publisher": "StockTitan",
+              "published_utc": "2026-12-17T18:09:00Z",
+              "source_type": "PR",
+              "rel": "before"
+            },
+            {
+              "title": "Rubico Inc. Announces Fiscal Year and Fourth Quarter 2026 Adjusted EBITDA Estimates of Approximately $10.0 to $10.4 Million and $3.7 to $4.1 Million",
+              "url": "https://www.stocktitan.net/news/RUBI/rubico-inc-announces-fiscal-year-and-fourth-quarter-2026-adjusted-7fwhfhlls6wm.html",
+              "publisher": "StockTitan",
+              "published_utc": "2026-12-16T19:45:00Z",
+              "source_type": "PR",
+              "rel": "before"
+            }
+          ],
+          "newsStatus": "ok",
+          "themes": [
+            {
+              "theme": "Shipping",
+              "confidence": 0.95,
+              "uncertain": false
+            }
+          ],
+          "themeStatus": "ok",
+          "exchange": "XNAS",
+          "tvSymbol": "NASDAQ:RUBI",
+          "newsSummary": null,
+          "bullFactors": [],
+          "bearFactors": [],
+          "setupGrade": null
+        },
+        {
+          "sym": "CELU",
+          "hod": 77,
+          "hodExact": 77.76,
+          "news": [
+            "Celularity Expands Vesalius Partnership with cenplacel-L Distribution Agreement",
+            "Form 10-Q"
+          ],
+          "tag": "CONTRACT",
+          "name": "Celularity Inc. Class A Common Stock",
+          "sector": "Technology",
+          "country": "US",
+          "floatM": 717.81,
+          "floatTier": "Mega Thick",
+          "floatSrc": "AE",
+          "fp": null,
+          "marketCap": "$31M",
+          "riskBadges": [],
+          "sections": [
+            {
+              "title": "Why it ran",
+              "emoji": null,
+              "bullets": [
+                "Material news catalyst from credible publisher",
+                "Clean capital structure — no active ATM/shelf/ITM warrants"
+              ],
+              "prose": null
+            }
+          ],
+          "reasons": [
+            "Material news catalyst from credible publisher",
+            "Clean capital structure — no active ATM/shelf/ITM warrants"
+          ],
+          "insights": [],
+          "jmtNotes": [],
+          "tldr": [],
+          "prevClose": 0.505,
+          "open": 0.505,
+          "gapPct": 0.0,
+          "time": "regular session",
+          "session": "after-hours",
+          "high": 0.8977,
+          "hodTimeExact": "04:18 PM ET",
+          "close": 0.733,
+          "fade": 18,
+          "fadeExact": 18.35,
+          "vwap": 0.7868,
+          "vsVwap": "below",
+          "pmHigh": 0.505,
+          "volRaw": "7.8M",
+          "volDollar": 6106700,
+          "relVol": 15.0,
+          "avgVolM": 0.5,
+          "ssr": false,
+          "reverseSplit": null,
+          "newsHeadlines": [
+            "Celularity Expands Vesalius Partnership with cenplacel-L Distribution Agreement",
+            "Form 10-Q"
+          ],
+          "newsItems": [
+            {
+              "title": "Celularity Expands Vesalius Partnership with cenplacel-L Distribution Agreement",
+              "url": "https://www.stocktitan.net/news/CELU/celularity-expands-vesalius-partnership-with-cenplacel-l-48secc0kq0ey.html",
+              "publisher": "StockTitan",
+              "published_utc": "2026-12-22T14:15:00Z",
+              "source_type": "PR",
+              "rel": "after"
+            },
+            {
+              "title": "Form 10-Q",
+              "url": "https://www.sec.gov/Archives/edgar/data/1752828/000149315226057659/form10-q.htm",
+              "publisher": "SEC EDGAR",
+              "published_utc": "2026-12-21T21:00:00Z",
+              "source_type": "SEC",
+              "form": "10-Q",
+              "rel": "before"
+            }
+          ],
+          "newsStatus": "ok",
+          "themes": [
+            {
+              "theme": "Medical Device",
+              "confidence": 0.85,
+              "uncertain": false
+            },
+            {
+              "theme": "Biotech-Clinical",
+              "confidence": 0.7,
+              "uncertain": false
+            }
+          ],
+          "themeStatus": "ok",
+          "exchange": "XNAS",
+          "tvSymbol": "NASDAQ:CELU",
+          "newsSummary": null,
+          "bullFactors": [],
+          "bearFactors": [],
+          "setupGrade": null
+        },
+        {
+          "sym": "JUNS",
+          "hod": 77,
+          "hodExact": 77.67,
+          "news": [
+            "Form 8-K",
+            "Jupiter Neurosciences Announces Acquisition of Vibes Therapeutics and Concurrent Oversubscribed $80 Million Private Placement to Advance VBX-101 in Multiple High-Value Autoimmune Conditions"
+          ],
+          "tag": "ACQUISITION",
+          "name": "Jupiter Neurosciences, Inc. Common Stock",
+          "sector": "Technology",
+          "country": "US",
+          "floatM": 717.81,
+          "floatTier": "Mega Thick",
+          "floatSrc": "AE",
+          "fp": null,
+          "marketCap": "$31M",
+          "riskBadges": [],
+          "sections": [
+            {
+              "title": "Why it ran",
+              "emoji": null,
+              "bullets": [
+                "Material news catalyst from credible publisher",
+                "Clean capital structure — no active ATM/shelf/ITM warrants"
+              ],
+              "prose": null
+            }
+          ],
+          "reasons": [
+            "Material news catalyst from credible publisher",
+            "Clean capital structure — no active ATM/shelf/ITM warrants"
+          ],
+          "insights": [],
+          "jmtNotes": [],
+          "tldr": [],
+          "prevClose": 2.15,
+          "open": 2.09,
+          "gapPct": -2.79,
+          "time": "regular session",
+          "session": "morning",
+          "high": 3.82,
+          "hodTimeExact": "10:58 AM ET",
+          "close": 2.84,
+          "fade": 25,
+          "fadeExact": 25.65,
+          "vwap": 3.2,
+          "vsVwap": "below",
+          "pmHigh": 2.07,
+          "volRaw": "41.4M",
+          "volDollar": 132381251,
+          "relVol": 4.0,
+          "avgVolM": 10.5,
+          "ssr": false,
+          "reverseSplit": null,
+          "newsHeadlines": [
+            "Form 8-K",
+            "Jupiter Neurosciences Announces Acquisition of Vibes Therapeutics and Concurrent Oversubscribed $80 Million Private Placement to Advance VBX-101 in Multiple High-Value Autoimmune Conditions"
+          ],
+          "newsItems": [
+            {
+              "title": "Form 8-K",
+              "url": "https://www.sec.gov/Archives/edgar/data/1679628/000149315226057454/form8-k.htm",
+              "publisher": "SEC EDGAR",
+              "published_utc": "2026-12-18T21:00:00Z",
+              "source_type": "SEC",
+              "form": "8-K",
+              "rel": "before"
+            },
+            {
+              "title": "Jupiter Neurosciences Announces Acquisition of Vibes Therapeutics and Concurrent Oversubscribed $80 Million Private Placement to Advance VBX-101 in Multiple High-Value Autoimmune Conditions",
+              "url": "https://www.stocktitan.net/news/JUNS/jupiter-neurosciences-announces-acquisition-of-vibes-therapeutics-rmcv2hskb1lf.html",
+              "publisher": "StockTitan",
+              "published_utc": "2026-12-18T13:00:00Z",
+              "source_type": "PR",
+              "rel": "before"
+            }
+          ],
+          "newsStatus": "ok",
+          "themes": [
+            {
+              "theme": "Biotech-Clinical",
+              "confidence": 0.85,
+              "uncertain": false
+            }
+          ],
+          "themeStatus": "ok",
+          "exchange": "XNAS",
+          "tvSymbol": "NASDAQ:JUNS",
+          "newsSummary": null,
+          "bullFactors": [],
+          "bearFactors": [],
+          "setupGrade": null
+        },
+        {
+          "sym": "VBIO",
+          "hod": 64,
+          "hodExact": 64.14,
+          "news": [
+            "Form 8-K",
+            "Valion Bio Advances Divestiture of Velocity Bioworks CDMO Unit; Schedules January 2027 On-Site Due Diligence with Strategic Acquirer",
+            "Valion Bio Accelerates Pure-Play Biologics Transformation with Nearly $20 Million in Projected Annualized Cost Savings, Strengthened Balance Sheet and New Financial Leadership",
+            "Valion Bio and LarmorBio Achieve Key Engineering Milestone Toward Real-Time Cell Viability Monitoring in Biologics Manufacturing"
+          ],
+          "tag": "ACQUISITION",
+          "name": "Valion Bio, Inc. Common Stock",
+          "sector": "Technology",
+          "country": "US",
+          "floatM": 717.81,
+          "floatTier": "Mega Thick",
+          "floatSrc": "AE",
+          "fp": null,
+          "marketCap": "$31M",
+          "riskBadges": [],
+          "sections": [
+            {
+              "title": "Why it ran",
+              "emoji": null,
+              "bullets": [
+                "No direct catalyst — sector/sympathy driven"
+              ],
+              "prose": null
+            }
+          ],
+          "reasons": [
+            "No direct catalyst — sector/sympathy driven"
+          ],
+          "insights": [],
+          "jmtNotes": [],
+          "tldr": [],
+          "prevClose": 1.45,
+          "open": 2.27,
+          "gapPct": 56.55,
+          "time": "regular session",
+          "session": "after-hours",
+          "high": 2.38,
+          "hodTimeExact": "10:00 PM ET",
+          "close": 2.23,
+          "fade": 6,
+          "fadeExact": 6.3,
+          "vwap": 2.1266,
+          "vsVwap": "above",
+          "pmHigh": null,
+          "volRaw": "42.9M",
+          "volDollar": 91154325,
+          "relVol": 7.2,
+          "avgVolM": 6.0,
+          "ssr": false,
+          "reverseSplit": "4:1",
+          "newsHeadlines": [
+            "Form 8-K",
+            "Valion Bio Advances Divestiture of Velocity Bioworks CDMO Unit; Schedules January 2027 On-Site Due Diligence with Strategic Acquirer",
+            "Valion Bio Accelerates Pure-Play Biologics Transformation with Nearly $20 Million in Projected Annualized Cost Savings, Strengthened Balance Sheet and New Financial Leadership",
+            "Valion Bio and LarmorBio Achieve Key Engineering Milestone Toward Real-Time Cell Viability Monitoring in Biologics Manufacturing"
+          ],
+          "newsItems": [
+            {
+              "title": "Form 8-K",
+              "url": "https://www.sec.gov/Archives/edgar/data/1787740/000168316826009736/valion_8k.htm",
+              "publisher": "SEC EDGAR",
+              "published_utc": "2026-12-22T21:00:00Z",
+              "source_type": "SEC",
+              "form": "8-K",
+              "rel": "after"
+            },
+            {
+              "title": "Valion Bio Advances Divestiture of Velocity Bioworks CDMO Unit; Schedules January 2027 On-Site Due Diligence with Strategic Acquirer",
+              "url": "https://www.stocktitan.net/news/VBIO/valion-bio-advances-divestiture-of-velocity-bioworks-cdmo-unit-efxpkcj5084o.html",
+              "publisher": "StockTitan",
+              "published_utc": "2026-12-21T12:45:00Z",
+              "source_type": "PR",
+              "rel": "before"
+            },
+            {
+              "title": "Valion Bio Accelerates Pure-Play Biologics Transformation with Nearly $20 Million in Projected Annualized Cost Savings, Strengthened Balance Sheet and New Financial Leadership",
+              "url": "https://www.stocktitan.net/news/VBIO/valion-bio-accelerates-pure-play-biologics-transformation-with-wmcnv8mhabvh.html",
+              "publisher": "StockTitan",
+              "published_utc": "2026-12-17T13:05:00Z",
+              "source_type": "PR",
+              "rel": "before"
+            },
+            {
+              "title": "Valion Bio and LarmorBio Achieve Key Engineering Milestone Toward Real-Time Cell Viability Monitoring in Biologics Manufacturing",
+              "url": "https://www.stocktitan.net/news/VBIO/valion-bio-and-larmor-bio-achieve-key-engineering-milestone-toward-8kztsc9x71pw.html",
+              "publisher": "StockTitan",
+              "published_utc": "2026-12-15T13:00:00Z",
+              "source_type": "PR",
+              "rel": "before"
+            }
+          ],
+          "newsStatus": "ok",
+          "themes": [
+            {
+              "theme": "Biotech-Clinical",
+              "confidence": 0.85,
+              "uncertain": false
+            },
+            {
+              "theme": "Medical Device",
+              "confidence": 0.6,
+              "uncertain": false
+            }
+          ],
+          "themeStatus": "ok",
+          "exchange": "XNAS",
+          "tvSymbol": "NASDAQ:VBIO",
+          "newsSummary": null,
+          "bullFactors": [],
+          "bearFactors": [],
+          "setupGrade": null
+        },
+        {
+          "sym": "AIMD",
+          "hod": 53,
+          "hodExact": 53.56,
+          "news": [
+            "Ainos' Licensing Partner to Deploy AI to Explore New Therapeutic Opportunities for VELDONA(R) Using Decades of Clinical Data"
+          ],
+          "tag": "CONTRACT",
+          "name": "Ainos, Inc. Common Stock",
+          "sector": "Technology",
+          "country": "US",
+          "floatM": 717.81,
+          "floatTier": "Mega Thick",
+          "floatSrc": "AE",
+          "fp": null,
+          "marketCap": "$31M",
+          "riskBadges": [],
+          "sections": [
+            {
+              "title": "Why it ran",
+              "emoji": null,
+              "bullets": [
+                "Material news catalyst from credible publisher",
+                "Clean capital structure — no active ATM/shelf/ITM warrants"
+              ],
+              "prose": null
+            }
+          ],
+          "reasons": [
+            "Material news catalyst from credible publisher",
+            "Clean capital structure — no active ATM/shelf/ITM warrants"
+          ],
+          "insights": [],
+          "jmtNotes": [],
+          "tldr": [],
+          "prevClose": 0.5861,
+          "open": 0.6468,
+          "gapPct": 10.35,
+          "time": "premarket",
+          "session": "premarket",
+          "high": 0.9,
+          "hodTimeExact": "04:18 AM ET",
+          "close": 0.7936,
+          "fade": 11,
+          "fadeExact": 11.82,
+          "vwap": 0.7599,
+          "vsVwap": "above",
+          "pmHigh": 1.13,
+          "volRaw": "28.8M",
+          "volDollar": 21855690,
+          "relVol": 18.6,
+          "avgVolM": 1.5,
+          "ssr": false,
+          "reverseSplit": null,
+          "newsHeadlines": [
+            "Ainos' Licensing Partner to Deploy AI to Explore New Therapeutic Opportunities for VELDONA(R) Using Decades of Clinical Data"
+          ],
+          "newsItems": [
+            {
+              "title": "Ainos' Licensing Partner to Deploy AI to Explore New Therapeutic Opportunities for VELDONA(R) Using Decades of Clinical Data",
+              "url": "https://www.stocktitan.net/news/AIMD/ainos-licensing-partner-to-deploy-ai-to-explore-new-therapeutic-8z51c539lz27.html",
+              "publisher": "StockTitan",
+              "published_utc": "2026-12-22T03:48:00Z",
+              "source_type": "PR",
+              "rel": "before"
+            }
+          ],
+          "newsStatus": "ok",
+          "themes": [
+            {
+              "theme": "AI",
+              "confidence": 0.85,
+              "uncertain": false
+            },
+            {
+              "theme": "Biotech-Clinical",
+              "confidence": 0.75,
+              "uncertain": false
+            }
+          ],
+          "themeStatus": "ok",
+          "exchange": "XNAS",
+          "tvSymbol": "NASDAQ:AIMD",
+          "newsSummary": null,
+          "bullFactors": [],
+          "bearFactors": [],
+          "setupGrade": null
+        },
+        {
+          "sym": "DAVA",
+          "hod": 51,
+          "hodExact": 51.26,
+          "news": [
+            "Form 6-K",
+            "Endava Secures Lender Commitments to Extend Revolving Credit Facility and Provides Business Updates",
+            "Endava and Geely Strengthen Strategic Partnership to Support Increased Global Sales"
+          ],
+          "tag": "CONTRACT",
+          "name": "Endava plc American Depositary Shares (each representing one Class A Ordinary Share)",
+          "sector": "Technology",
+          "country": "US",
+          "floatM": 717.81,
+          "floatTier": "Mega Thick",
+          "floatSrc": "AE",
+          "fp": null,
+          "marketCap": "$31M",
+          "riskBadges": [],
+          "sections": [
+            {
+              "title": "Why it ran",
+              "emoji": null,
+              "bullets": [
+                "Material news catalyst from credible publisher",
+                "Clean capital structure — no active ATM/shelf/ITM warrants"
+              ],
+              "prose": null
+            }
+          ],
+          "reasons": [
+            "Material news catalyst from credible publisher",
+            "Clean capital structure — no active ATM/shelf/ITM warrants"
+          ],
+          "insights": [],
+          "jmtNotes": [],
+          "tldr": [],
+          "prevClose": 1.19,
+          "open": 1.25,
+          "gapPct": 5.04,
+          "time": "regular session",
+          "session": "morning",
+          "high": 1.8,
+          "hodTimeExact": "11:40 AM ET",
+          "close": 1.6,
+          "fade": 11,
+          "fadeExact": 11.11,
+          "vwap": 1.6325,
+          "vsVwap": "below",
+          "pmHigh": 1.3,
+          "volRaw": "6.0M",
+          "volDollar": 9820635,
+          "relVol": 7.2,
+          "avgVolM": 0.8,
+          "ssr": false,
+          "reverseSplit": null,
+          "newsHeadlines": [
+            "Form 6-K",
+            "Endava Secures Lender Commitments to Extend Revolving Credit Facility and Provides Business Updates",
+            "Endava and Geely Strengthen Strategic Partnership to Support Increased Global Sales"
+          ],
+          "newsItems": [
+            {
+              "title": "Form 6-K",
+              "url": "https://www.sec.gov/Archives/edgar/data/1656081/000119312526506141/d67726d6k.htm",
+              "publisher": "SEC EDGAR",
+              "published_utc": "2026-12-22T21:00:00Z",
+              "source_type": "SEC",
+              "form": "6-K",
+              "rel": "after"
+            },
+            {
+              "title": "Endava Secures Lender Commitments to Extend Revolving Credit Facility and Provides Business Updates",
+              "url": "https://www.stocktitan.net/news/DAVA/endava-secures-lender-commitments-to-extend-revolving-credit-jd9nwrs8n447.html",
+              "publisher": "StockTitan",
+              "published_utc": "2026-12-22T12:17:00Z",
+              "source_type": "PR",
+              "rel": "before"
+            },
+            {
+              "title": "Endava and Geely Strengthen Strategic Partnership to Support Increased Global Sales",
+              "url": "https://www.stocktitan.net/news/DAVA/endava-and-geely-strengthen-strategic-partnership-to-support-vb43kfo1r4vn.html",
+              "publisher": "StockTitan",
+              "published_utc": "2026-12-15T12:00:00Z",
+              "source_type": "PR",
+              "rel": "before"
+            }
+          ],
+          "newsStatus": "ok",
+          "themes": [
+            {
+              "theme": "Microsoft",
+              "confidence": 0.65,
+              "uncertain": false
+            }
+          ],
+          "themeStatus": "ok",
+          "exchange": "XNYS",
+          "tvSymbol": "NYSE:DAVA",
+          "newsSummary": null,
+          "bullFactors": [],
+          "bearFactors": [],
+          "setupGrade": null
+        }
+      ],
+      "hod": 162,
+      "fade": 27,
+      "hodTime": "regular session",
+      "theme": "Choppy Mixed",
+      "note": "PMAX led +162.73% (62% fade). 5/10 held <20% fade. news: PMAX — \"Preserving the American Story: Powell Max Announces American Heritage Initiative to Reopen the Remington Museum in a New and Larger Venue\".",
+      "aiSummary": null
+    },
     {
       "date": "2026-12-21",
       "runners": [
