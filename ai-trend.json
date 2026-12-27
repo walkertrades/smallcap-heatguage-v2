@@ -58,6 +58,17 @@
    ],
    "source": "FirstPrint",
    "asOf": "2026-12-14"
+  },
+  "2026-12-23": {
+   "supply": "EHGO cannot sell today: its shelf has no room under the float-based cap and its $5M registration is still pending. HTCR can sell on a $25M equity line but has about 3 months of cash; RETO can sell on its shelf and equity line.",
+   "watch": "RETO did a 1-for-50 reverse split on Dec 21 and is over Nasdaq's 1-for-250 two-year limit, so a bid under $1 goes straight to a delisting ruling. EHGO has a $5M registration pending since June and the least overhead supply.",
+   "tickers": [
+    "EHGO",
+    "HTCR",
+    "RETO"
+   ],
+   "source": "FirstPrint",
+   "asOf": "2026-12-27"
   }
  }
 }
