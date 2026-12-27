@@ -1,7 +1,7 @@
 {
   "schema": "heat-gauge.v1",
-  "exportedAt": "2026-12-14T21:18:19.871230Z",
-  "count": 10468,
+  "exportedAt": "2026-12-27T16:42:51.710968Z",
+  "count": 10478,
   "thresholds": {
     "hodHot": 150,
     "hodNeutralLo": 100,
@@ -9,6 +9,831 @@
     "fadeCold": 40
   },
   "entries": [
+    {
+      "date": "2026-12-15",
+      "runners": [
+        {
+          "sym": "NWGL",
+          "hod": 353,
+          "hodExact": 353.27,
+          "news": [],
+          "tag": "NO-NEWS",
+          "name": "CL Workshop Group Limited American Depositary Shares",
+          "sector": "Technology",
+          "country": "US",
+          "floatM": 717.81,
+          "floatTier": "Mega Thick",
+          "floatSrc": "AE",
+          "fp": null,
+          "marketCap": "$31M",
+          "riskBadges": [],
+          "sections": [
+            {
+              "title": "Why it ran",
+              "emoji": null,
+              "bullets": [
+                "No direct catalyst — sector/sympathy driven"
+              ],
+              "prose": null
+            }
+          ],
+          "reasons": [
+            "No direct catalyst — sector/sympathy driven"
+          ],
+          "insights": [],
+          "jmtNotes": [],
+          "tldr": [],
+          "prevClose": 2.14,
+          "open": 2.89,
+          "gapPct": 35.05,
+          "time": "regular session",
+          "session": "afternoon",
+          "high": 9.7,
+          "hodTimeExact": "03:19 PM ET",
+          "close": 5.18,
+          "fade": 46,
+          "fadeExact": 46.6,
+          "vwap": 5.7799,
+          "vsVwap": "below",
+          "pmHigh": 2.46,
+          "volRaw": "53.2M",
+          "volDollar": 307550329,
+          "relVol": 19.3,
+          "avgVolM": 2.8,
+          "ssr": false,
+          "reverseSplit": null,
+          "newsHeadlines": [],
+          "newsItems": [],
+          "newsStatus": "none",
+          "themes": [],
+          "themeStatus": "nonews",
+          "exchange": "XNAS",
+          "tvSymbol": "NASDAQ:NWGL",
+          "newsSummary": null,
+          "bullFactors": [],
+          "bearFactors": [],
+          "setupGrade": null
+        },
+        {
+          "sym": "BZAI",
+          "hod": 293,
+          "hodExact": 293.49,
+          "news": [
+            "Blaize Delivers 20,000 Xplorer X600M Accelerators in the Fourth Quarter of 2026",
+            "Blaize X600M M.2 AI Accelerator Approved into U.S. Army UAS Marketplace Provisional Phase",
+            "Blaize Launches Blaize Shift, a Company-Wide Program to Strengthen Operations and Build the Foundation for Sustainable Growth in Edge AI"
+          ],
+          "tag": "CONTRACT",
+          "name": "Blaize Holdings, Inc. Common Stock",
+          "sector": "Technology",
+          "country": "US",
+          "floatM": 717.81,
+          "floatTier": "Mega Thick",
+          "floatSrc": "AE",
+          "fp": null,
+          "marketCap": "$31M",
+          "riskBadges": [],
+          "sections": [
+            {
+              "title": "Why it ran",
+              "emoji": null,
+              "bullets": [
+                "Material news catalyst from credible publisher",
+                "Clean capital structure — no active ATM/shelf/ITM warrants"
+              ],
+              "prose": null
+            }
+          ],
+          "reasons": [
+            "Material news catalyst from credible publisher",
+            "Clean capital structure — no active ATM/shelf/ITM warrants"
+          ],
+          "insights": [],
+          "jmtNotes": [],
+          "tldr": [],
+          "prevClose": 0.0829,
+          "open": 0.1778,
+          "gapPct": 114.48,
+          "time": "premarket",
+          "session": "premarket",
+          "high": 0.3262,
+          "hodTimeExact": "12:34 AM ET",
+          "close": 0.2122,
+          "fade": 34,
+          "fadeExact": 34.95,
+          "vwap": 0.249,
+          "vsVwap": "below",
+          "pmHigh": 0.3692,
+          "volRaw": "1031.9M",
+          "volDollar": 256940061,
+          "relVol": 19.1,
+          "avgVolM": 54.1,
+          "ssr": false,
+          "reverseSplit": null,
+          "newsHeadlines": [
+            "Blaize Delivers 20,000 Xplorer X600M Accelerators in the Fourth Quarter of 2026",
+            "Blaize X600M M.2 AI Accelerator Approved into U.S. Army UAS Marketplace Provisional Phase",
+            "Blaize Launches Blaize Shift, a Company-Wide Program to Strengthen Operations and Build the Foundation for Sustainable Growth in Edge AI"
+          ],
+          "newsItems": [
+            {
+              "title": "Blaize Delivers 20,000 Xplorer X600M Accelerators in the Fourth Quarter of 2026",
+              "url": "https://www.stocktitan.net/news/BZAI/blaize-delivers-20-000-xplorer-x600m-accelerators-in-the-fourth-qzqaz712crby.html",
+              "publisher": "StockTitan",
+              "published_utc": "2026-12-16T13:00:00Z",
+              "source_type": "PR",
+              "rel": "after"
+            },
+            {
+              "title": "Blaize X600M M.2 AI Accelerator Approved into U.S. Army UAS Marketplace Provisional Phase",
+              "url": "https://www.stocktitan.net/news/BZAI/blaize-x600m-m-2-ai-accelerator-approved-into-u-s-army-uas-tfxfhcw6ygll.html",
+              "publisher": "StockTitan",
+              "published_utc": "2026-12-15T13:00:00Z",
+              "source_type": "PR",
+              "rel": "before"
+            },
+            {
+              "title": "Blaize Launches Blaize Shift, a Company-Wide Program to Strengthen Operations and Build the Foundation for Sustainable Growth in Edge AI",
+              "url": "https://www.stocktitan.net/news/BZAI/blaize-launches-blaize-shift-a-company-wide-program-to-strengthen-f5szqo9lrsd9.html",
+              "publisher": "StockTitan",
+              "published_utc": "2026-12-08T11:00:00Z",
+              "source_type": "PR",
+              "rel": "before"
+            }
+          ],
+          "newsStatus": "ok",
+          "themes": [
+            {
+              "theme": "AI",
+              "confidence": 0.95,
+              "uncertain": false
+            },
+            {
+              "theme": "Defense",
+              "confidence": 0.85,
+              "uncertain": false
+            },
+            {
+              "theme": "Drone/UAV",
+              "confidence": 0.8,
+              "uncertain": false
+            }
+          ],
+          "themeStatus": "ok",
+          "exchange": "XNAS",
+          "tvSymbol": "NASDAQ:BZAI",
+          "newsSummary": null,
+          "bullFactors": [],
+          "bearFactors": [],
+          "setupGrade": null
+        },
+        {
+          "sym": "PPCB",
+          "hod": 234,
+          "hodExact": 234.88,
+          "news": [],
+          "tag": "NO-NEWS",
+          "name": "Propanc Biopharma, Inc. Common Stock",
+          "sector": "Technology",
+          "country": "US",
+          "floatM": 717.81,
+          "floatTier": "Mega Thick",
+          "floatSrc": "AE",
+          "fp": null,
+          "marketCap": "$31M",
+          "riskBadges": [],
+          "sections": [
+            {
+              "title": "Why it ran",
+              "emoji": null,
+              "bullets": [
+                "No direct catalyst — sector/sympathy driven"
+              ],
+              "prose": null
+            }
+          ],
+          "reasons": [
+            "No direct catalyst — sector/sympathy driven"
+          ],
+          "insights": [],
+          "jmtNotes": [],
+          "tldr": [],
+          "prevClose": 1.8693,
+          "open": 2.545,
+          "gapPct": 36.15,
+          "time": "premarket",
+          "session": "premarket",
+          "high": 6.2599,
+          "hodTimeExact": "06:44 AM ET",
+          "close": 3.66,
+          "fade": 41,
+          "fadeExact": 41.53,
+          "vwap": 4.1365,
+          "vsVwap": "below",
+          "pmHigh": 3.16,
+          "volRaw": "78.3M",
+          "volDollar": 323920831,
+          "relVol": 19.1,
+          "avgVolM": 4.1,
+          "ssr": false,
+          "reverseSplit": null,
+          "newsHeadlines": [],
+          "newsItems": [],
+          "newsStatus": "none",
+          "themes": [],
+          "themeStatus": "nonews",
+          "exchange": "XNAS",
+          "tvSymbol": "NASDAQ:PPCB",
+          "newsSummary": null,
+          "bullFactors": [],
+          "bearFactors": [],
+          "setupGrade": null
+        },
+        {
+          "sym": "ZBAO",
+          "hod": 176,
+          "hodExact": 176.92,
+          "news": [
+            "Form 6-K"
+          ],
+          "tag": "COMPLIANCE",
+          "name": "Zhibao Technology Inc. Class A Ordinary Shares",
+          "sector": "Technology",
+          "country": "US",
+          "floatM": 717.81,
+          "floatTier": "Mega Thick",
+          "floatSrc": "AE",
+          "fp": null,
+          "marketCap": "$31M",
+          "riskBadges": [],
+          "sections": [
+            {
+              "title": "Why it ran",
+              "emoji": null,
+              "bullets": [
+                "No direct catalyst — sector/sympathy driven"
+              ],
+              "prose": null
+            }
+          ],
+          "reasons": [
+            "No direct catalyst — sector/sympathy driven"
+          ],
+          "insights": [],
+          "jmtNotes": [],
+          "tldr": [],
+          "prevClose": 0.0962,
+          "open": 0.0993,
+          "gapPct": 3.22,
+          "time": "regular session",
+          "session": "afternoon",
+          "high": 0.2664,
+          "hodTimeExact": "12:29 PM ET",
+          "close": 0.1486,
+          "fade": 44,
+          "fadeExact": 44.22,
+          "vwap": 0.1763,
+          "vsVwap": "below",
+          "pmHigh": 5.457,
+          "volRaw": "206.8M",
+          "volDollar": 36464929,
+          "relVol": 249.7,
+          "avgVolM": 0.8,
+          "ssr": false,
+          "reverseSplit": null,
+          "newsHeadlines": [
+            "Form 6-K"
+          ],
+          "newsItems": [
+            {
+              "title": "Form 6-K",
+              "url": "https://www.sec.gov/Archives/edgar/data/1966750/000121390026129081/ea0315044-6k_zhibao.htm",
+              "publisher": "SEC EDGAR",
+              "published_utc": "2026-12-14T21:00:00Z",
+              "source_type": "SEC",
+              "form": "6-K",
+              "rel": "before"
+            }
+          ],
+          "newsStatus": "ok",
+          "themes": [],
+          "themeStatus": "none",
+          "exchange": "XNAS",
+          "tvSymbol": "NASDAQ:ZBAO",
+          "newsSummary": null,
+          "bullFactors": [],
+          "bearFactors": [],
+          "setupGrade": null
+        },
+        {
+          "sym": "AUUD",
+          "hod": 173,
+          "hodExact": 173.22,
+          "news": [
+            "Auddia Announces Pricing of $1.7 Million Public Offering",
+            "Auddia Announces LT350 Texas Ranch Agreement Creating New Model for AI Infrastructure That Preserves Agricultural Land",
+            "S-1/A"
+          ],
+          "tag": "OFFERING",
+          "name": "Auddia Inc. Common Stock",
+          "sector": "Technology",
+          "country": "US",
+          "floatM": 717.81,
+          "floatTier": "Mega Thick",
+          "floatSrc": "AE",
+          "fp": null,
+          "marketCap": "$31M",
+          "riskBadges": [],
+          "sections": [
+            {
+              "title": "Why it ran",
+              "emoji": null,
+              "bullets": [
+                "No direct catalyst — sector/sympathy driven"
+              ],
+              "prose": null
+            }
+          ],
+          "reasons": [
+            "No direct catalyst — sector/sympathy driven"
+          ],
+          "insights": [],
+          "jmtNotes": [],
+          "tldr": [],
+          "prevClose": 1.27,
+          "open": 2.93,
+          "gapPct": 130.71,
+          "time": "premarket",
+          "session": "premarket",
+          "high": 3.4699,
+          "hodTimeExact": "08:28 AM ET",
+          "close": 1.92,
+          "fade": 44,
+          "fadeExact": 44.67,
+          "vwap": 2.656,
+          "vsVwap": "below",
+          "pmHigh": 3.63,
+          "volRaw": "67.7M",
+          "volDollar": 179887887,
+          "relVol": 19.8,
+          "avgVolM": 3.4,
+          "ssr": false,
+          "reverseSplit": "13.9:1",
+          "newsHeadlines": [
+            "Auddia Announces Pricing of $1.7 Million Public Offering",
+            "Auddia Announces LT350 Texas Ranch Agreement Creating New Model for AI Infrastructure That Preserves Agricultural Land",
+            "S-1/A"
+          ],
+          "newsItems": [
+            {
+              "title": "Auddia Announces Pricing of $1.7 Million Public Offering",
+              "url": "https://www.stocktitan.net/news/AUUD/auddia-announces-pricing-of-1-7-million-public-xwc99ymffis8.html",
+              "publisher": "StockTitan",
+              "published_utc": "2026-12-16T13:02:00Z",
+              "source_type": "PR",
+              "rel": "after"
+            },
+            {
+              "title": "Auddia Announces LT350 Texas Ranch Agreement Creating New Model for AI Infrastructure That Preserves Agricultural Land",
+              "url": "https://www.stocktitan.net/news/AUUD/auddia-announces-lt350-texas-ranch-agreement-creating-new-model-for-c609jg2q2x2o.html",
+              "publisher": "StockTitan",
+              "published_utc": "2026-12-15T12:00:00Z",
+              "source_type": "PR",
+              "rel": "before"
+            },
+            {
+              "title": "S-1/A",
+              "url": "https://www.sec.gov/Archives/edgar/data/1554818/000168316826009456/auddia_s1a1.htm",
+              "publisher": "SEC EDGAR",
+              "published_utc": "2026-12-11T21:00:00Z",
+              "source_type": "SEC",
+              "form": "S-1/A",
+              "rel": "before"
+            }
+          ],
+          "newsStatus": "ok",
+          "themes": [
+            {
+              "theme": "AI",
+              "confidence": 0.75,
+              "uncertain": false
+            },
+            {
+              "theme": "Agriculture",
+              "confidence": 0.7,
+              "uncertain": false
+            },
+            {
+              "theme": "Data Center",
+              "confidence": 0.6,
+              "uncertain": false
+            }
+          ],
+          "themeStatus": "ok",
+          "exchange": "XNAS",
+          "tvSymbol": "NASDAQ:AUUD",
+          "newsSummary": null,
+          "bullFactors": [],
+          "bearFactors": [],
+          "setupGrade": null
+        },
+        {
+          "sym": "HAIN",
+          "hod": 154,
+          "hodExact": 154.26,
+          "news": [],
+          "tag": "NO-NEWS",
+          "name": "Hain Celestial Group Inc",
+          "sector": "Technology",
+          "country": "US",
+          "floatM": 717.81,
+          "floatTier": "Mega Thick",
+          "floatSrc": "AE",
+          "fp": null,
+          "marketCap": "$31M",
+          "riskBadges": [],
+          "sections": [
+            {
+              "title": "Why it ran",
+              "emoji": null,
+              "bullets": [
+                "No direct catalyst — sector/sympathy driven"
+              ],
+              "prose": null
+            }
+          ],
+          "reasons": [
+            "No direct catalyst — sector/sympathy driven"
+          ],
+          "insights": [],
+          "jmtNotes": [],
+          "tldr": [],
+          "prevClose": 0.0645,
+          "open": 0.065,
+          "gapPct": 0.78,
+          "time": "regular session",
+          "session": "after-hours",
+          "high": 0.164,
+          "hodTimeExact": "04:38 PM ET",
+          "close": 0.117,
+          "fade": 28,
+          "fadeExact": 28.66,
+          "vwap": 0.1206,
+          "vsVwap": "below",
+          "pmHigh": 0.1121,
+          "volRaw": "175.6M",
+          "volDollar": 21182938,
+          "relVol": 14.8,
+          "avgVolM": 11.9,
+          "ssr": false,
+          "reverseSplit": null,
+          "newsHeadlines": [],
+          "newsItems": [],
+          "newsStatus": "none",
+          "themes": [],
+          "themeStatus": "nonews",
+          "exchange": "XNAS",
+          "tvSymbol": "NASDAQ:HAIN",
+          "newsSummary": null,
+          "bullFactors": [],
+          "bearFactors": [],
+          "setupGrade": null
+        },
+        {
+          "sym": "CGTL",
+          "hod": 142,
+          "hodExact": 142.72,
+          "news": [],
+          "tag": "NO-NEWS",
+          "name": "Creative Global Technology Holdings Limited Class A Ordinary Shares",
+          "sector": "Technology",
+          "country": "US",
+          "floatM": 717.81,
+          "floatTier": "Mega Thick",
+          "floatSrc": "AE",
+          "fp": null,
+          "marketCap": "$31M",
+          "riskBadges": [],
+          "sections": [
+            {
+              "title": "Why it ran",
+              "emoji": null,
+              "bullets": [
+                "No direct catalyst — sector/sympathy driven"
+              ],
+              "prose": null
+            }
+          ],
+          "reasons": [
+            "No direct catalyst — sector/sympathy driven"
+          ],
+          "insights": [],
+          "jmtNotes": [],
+          "tldr": [],
+          "prevClose": 2.13,
+          "open": 2.21,
+          "gapPct": 3.76,
+          "time": "regular session",
+          "session": "morning",
+          "high": 5.17,
+          "hodTimeExact": "11:11 AM ET",
+          "close": 1.97,
+          "fade": 61,
+          "fadeExact": 61.9,
+          "vwap": 3.7823,
+          "vsVwap": "below",
+          "pmHigh": null,
+          "volRaw": "13.0M",
+          "volDollar": 49085993,
+          "relVol": 19.8,
+          "avgVolM": 0.7,
+          "ssr": false,
+          "reverseSplit": null,
+          "newsHeadlines": [],
+          "newsItems": [],
+          "newsStatus": "none",
+          "themes": [],
+          "themeStatus": "nonews",
+          "exchange": "XNAS",
+          "tvSymbol": "NASDAQ:CGTL",
+          "newsSummary": null,
+          "bullFactors": [],
+          "bearFactors": [],
+          "setupGrade": null
+        },
+        {
+          "sym": "EJH",
+          "hod": 110,
+          "hodExact": 110.53,
+          "news": [
+            "Form 6-K"
+          ],
+          "tag": "COMPLIANCE",
+          "name": "E-Home Household Service Holdings Limited Ordinary Shares",
+          "sector": "Technology",
+          "country": "US",
+          "floatM": 717.81,
+          "floatTier": "Mega Thick",
+          "floatSrc": "AE",
+          "fp": null,
+          "marketCap": "$31M",
+          "riskBadges": [],
+          "sections": [
+            {
+              "title": "Why it ran",
+              "emoji": null,
+              "bullets": [
+                "No direct catalyst — sector/sympathy driven"
+              ],
+              "prose": null
+            }
+          ],
+          "reasons": [
+            "No direct catalyst — sector/sympathy driven"
+          ],
+          "insights": [],
+          "jmtNotes": [],
+          "tldr": [],
+          "prevClose": 0.95,
+          "open": 1.095,
+          "gapPct": 15.26,
+          "time": "regular session",
+          "session": "morning",
+          "high": 2,
+          "hodTimeExact": "10:43 AM ET",
+          "close": 0.8686,
+          "fade": 56,
+          "fadeExact": 56.57,
+          "vwap": 1.1953,
+          "vsVwap": "below",
+          "pmHigh": null,
+          "volRaw": "3.9M",
+          "volDollar": 4657220,
+          "relVol": 18.1,
+          "avgVolM": 0.2,
+          "ssr": false,
+          "reverseSplit": null,
+          "newsHeadlines": [
+            "Form 6-K"
+          ],
+          "newsItems": [
+            {
+              "title": "Form 6-K",
+              "url": "https://www.sec.gov/Archives/edgar/data/1769768/000121390026129741/ea0315294-01.htm",
+              "publisher": "SEC EDGAR",
+              "published_utc": "2026-12-15T21:00:00Z",
+              "source_type": "SEC",
+              "form": "6-K",
+              "rel": "after"
+            }
+          ],
+          "newsStatus": "ok",
+          "themes": [],
+          "themeStatus": "none",
+          "exchange": "XNAS",
+          "tvSymbol": "NASDAQ:EJH",
+          "newsSummary": null,
+          "bullFactors": [],
+          "bearFactors": [],
+          "setupGrade": null
+        },
+        {
+          "sym": "YAAS",
+          "hod": 108,
+          "hodExact": 108.86,
+          "news": [
+            "Form 6-K"
+          ],
+          "tag": "COMPLIANCE",
+          "name": "Youxin Technology Ltd Class A Ordinary shares",
+          "sector": "Technology",
+          "country": "US",
+          "floatM": 717.81,
+          "floatTier": "Mega Thick",
+          "floatSrc": "AE",
+          "fp": null,
+          "marketCap": "$31M",
+          "riskBadges": [],
+          "sections": [
+            {
+              "title": "Why it ran",
+              "emoji": null,
+              "bullets": [
+                "No direct catalyst — sector/sympathy driven"
+              ],
+              "prose": null
+            }
+          ],
+          "reasons": [
+            "No direct catalyst — sector/sympathy driven"
+          ],
+          "insights": [],
+          "jmtNotes": [],
+          "tldr": [],
+          "prevClose": 2.37,
+          "open": 1.73,
+          "gapPct": -27.0,
+          "time": "regular session",
+          "session": "morning",
+          "high": 4.9499,
+          "hodTimeExact": "11:17 AM ET",
+          "close": 3.9,
+          "fade": 21,
+          "fadeExact": 21.21,
+          "vwap": 3.3356,
+          "vsVwap": "above",
+          "pmHigh": 2.37,
+          "volRaw": "29.6M",
+          "volDollar": 98818488,
+          "relVol": 7.8,
+          "avgVolM": 3.8,
+          "ssr": false,
+          "reverseSplit": "6:1",
+          "newsHeadlines": [
+            "Form 6-K"
+          ],
+          "newsItems": [
+            {
+              "title": "Form 6-K",
+              "url": "https://www.sec.gov/Archives/edgar/data/1964946/000149315226056456/form6-k.htm",
+              "publisher": "SEC EDGAR",
+              "published_utc": "2026-12-11T21:00:00Z",
+              "source_type": "SEC",
+              "form": "6-K",
+              "rel": "before"
+            }
+          ],
+          "newsStatus": "ok",
+          "themes": [],
+          "themeStatus": "none",
+          "exchange": "XNAS",
+          "tvSymbol": "NASDAQ:YAAS",
+          "newsSummary": null,
+          "bullFactors": [],
+          "bearFactors": [],
+          "setupGrade": null
+        },
+        {
+          "sym": "SPWH",
+          "hod": 105,
+          "hodExact": 105.4,
+          "news": [
+            "Sportsman’s Warehouse to Unite with Great American Outdoors Group to Better Serve Sportsmen and Women",
+            "Form 8-K",
+            "Sportsman’s Warehouse Holdings, Inc. Announces Third Quarter 2026 Financial Results",
+            "Form 10-Q"
+          ],
+          "tag": "ACQUISITION",
+          "name": "Sportsman's Warehouse Holdings, Inc.",
+          "sector": "Technology",
+          "country": "US",
+          "floatM": 717.81,
+          "floatTier": "Mega Thick",
+          "floatSrc": "AE",
+          "fp": null,
+          "marketCap": "$31M",
+          "riskBadges": [],
+          "sections": [
+            {
+              "title": "Why it ran",
+              "emoji": null,
+              "bullets": [
+                "No direct catalyst — sector/sympathy driven"
+              ],
+              "prose": null
+            }
+          ],
+          "reasons": [
+            "No direct catalyst — sector/sympathy driven"
+          ],
+          "insights": [],
+          "jmtNotes": [],
+          "tldr": [],
+          "prevClose": 1.39,
+          "open": 2.82,
+          "gapPct": 102.88,
+          "time": "regular session",
+          "session": "after-hours",
+          "high": 2.855,
+          "hodTimeExact": "10:00 PM ET",
+          "close": 2.68,
+          "fade": 6,
+          "fadeExact": 6.13,
+          "vwap": 2.7423,
+          "vsVwap": "below",
+          "pmHigh": null,
+          "volRaw": "19.0M",
+          "volDollar": 52210748,
+          "relVol": 11.5,
+          "avgVolM": 1.6,
+          "ssr": false,
+          "reverseSplit": null,
+          "newsHeadlines": [
+            "Sportsman’s Warehouse to Unite with Great American Outdoors Group to Better Serve Sportsmen and Women",
+            "Form 8-K",
+            "Sportsman’s Warehouse Holdings, Inc. Announces Third Quarter 2026 Financial Results",
+            "Form 10-Q"
+          ],
+          "newsItems": [
+            {
+              "title": "Sportsman’s Warehouse to Unite with Great American Outdoors Group to Better Serve Sportsmen and Women",
+              "url": "https://www.stocktitan.net/news/SPWH/sportsman-s-warehouse-to-unite-with-great-american-outdoors-group-to-vd1ye09m8qv1.html",
+              "publisher": "StockTitan",
+              "published_utc": "2026-12-14T21:50:00Z",
+              "source_type": "PR",
+              "rel": "before"
+            },
+            {
+              "title": "Form 8-K",
+              "url": "https://www.sec.gov/Archives/edgar/data/1132105/000119312526496229/d181705d8k.htm",
+              "publisher": "SEC EDGAR",
+              "published_utc": "2026-12-14T21:00:00Z",
+              "source_type": "SEC",
+              "form": "8-K",
+              "rel": "before"
+            },
+            {
+              "title": "Sportsman’s Warehouse Holdings, Inc. Announces Third Quarter 2026 Financial Results",
+              "url": "https://www.stocktitan.net/news/SPWH/sportsman-s-warehouse-holdings-inc-announces-third-quarter-2026-dafrni5v3ud0.html",
+              "publisher": "StockTitan",
+              "published_utc": "2026-12-09T21:05:00Z",
+              "source_type": "PR",
+              "rel": "before"
+            },
+            {
+              "title": "Form 10-Q",
+              "url": "https://www.sec.gov/Archives/edgar/data/1132105/000119312526492085/spwh-20261031.htm",
+              "publisher": "SEC EDGAR",
+              "published_utc": "2026-12-09T21:00:00Z",
+              "source_type": "SEC",
+              "form": "10-Q",
+              "rel": "before"
+            }
+          ],
+          "newsStatus": "ok",
+          "themes": [
+            {
+              "theme": "Logistics",
+              "confidence": 0.6,
+              "uncertain": false
+            }
+          ],
+          "themeStatus": "ok",
+          "exchange": "XNAS",
+          "tvSymbol": "NASDAQ:SPWH",
+          "newsSummary": null,
+          "bullFactors": [],
+          "bearFactors": [],
+          "setupGrade": null
+        }
+      ],
+      "hod": 353,
+      "fade": 38,
+      "hodTime": "regular session",
+      "theme": "Hot Tape",
+      "note": "NWGL led +353.27% (46% fade). 1/10 held <20% fade. news: BZAI — \"Blaize Delivers 20,000 Xplorer X600M Accelerators in the Fourth Quarter of 2026\".",
+      "aiSummary": null
+    },
     {
       "date": "2026-12-14",
       "runners": [
