@@ -1,7 +1,7 @@
 {
   "schema": "heat-gauge.v1",
-  "exportedAt": "2026-12-27T18:20:31.863711Z",
-  "count": 10538,
+  "exportedAt": "2026-12-27T18:25:48.108732Z",
+  "count": 10548,
   "thresholds": {
     "hodHot": 150,
     "hodNeutralLo": 100,
@@ -9,6 +9,1176 @@
     "fadeCold": 40
   },
   "entries": [
+    {
+      "date": "2026-12-24",
+      "runners": [
+        {
+          "sym": "FOFO",
+          "hod": 330,
+          "hodExact": 330.19,
+          "news": [
+            "Form 6-K"
+          ],
+          "tag": "RETAIL PUMP",
+          "name": "Hang Feng Technology Innovation Co., Ltd. Class A Ordinary Shares",
+          "sector": "Financial Services",
+          "country": "HK",
+          "floatM": 3.87,
+          "floatTier": "Micro",
+          "floatSrc": "FP",
+          "fp": {
+            "hqCountry": "Hong Kong",
+            "hqCode": "HK",
+            "incCountry": null,
+            "incCode": null,
+            "shares": 7871000,
+            "sharesAsOf": "2026-10-06",
+            "float": 3871000,
+            "floatReliable": true,
+            "canSellNow": true,
+            "canSellHow": [
+              "atm",
+              "shelf"
+            ],
+            "canSellLine": null,
+            "otherDilution": null,
+            "pendingRegs": 0,
+            "dilutionRisk": "Medium",
+            "ratings": {
+              "offering": "Medium",
+              "overhead": "High",
+              "historical": "Low",
+              "cash": "Low"
+            },
+            "cashUsd": 6606369,
+            "netCashUsd": null,
+            "cashAsOf": "2026-06-30",
+            "runwayMonths": 44.9,
+            "splits": [],
+            "deficiencyNotice": null,
+            "page": null,
+            "built": "2026-12-27 00:46 ET"
+          },
+          "marketCap": "$1M",
+          "riskBadges": [
+            "Float 3.87M"
+          ],
+          "sections": [
+            {
+              "title": "Why it ran",
+              "emoji": null,
+              "bullets": [
+                "No filings or news catalyst — social-driven",
+                "Float 3.87M + RelVol 18.7x"
+              ],
+              "prose": null
+            }
+          ],
+          "reasons": [
+            "No filings or news catalyst — social-driven",
+            "Float 3.87M + RelVol 18.7x"
+          ],
+          "insights": [],
+          "jmtNotes": [],
+          "tldr": [],
+          "prevClose": 0.1527,
+          "open": 0.2704,
+          "gapPct": 77.08,
+          "time": "regular session",
+          "session": "morning",
+          "high": 0.6569,
+          "hodTimeExact": "10:45 AM ET",
+          "close": 0.1099,
+          "fade": 83,
+          "fadeExact": 83.27,
+          "vwap": 0.3986,
+          "vsVwap": "below",
+          "pmHigh": 0.2759,
+          "volRaw": "331.8M",
+          "volDollar": 132274189,
+          "relVol": 18.7,
+          "avgVolM": 17.8,
+          "ssr": false,
+          "reverseSplit": null,
+          "newsHeadlines": [
+            "Form 6-K"
+          ],
+          "newsItems": [
+            {
+              "title": "Form 6-K",
+              "url": "https://www.sec.gov/Archives/edgar/data/2060083/000121390026131049/ea0315455-6k_hangfeng.htm",
+              "publisher": "SEC EDGAR",
+              "published_utc": "2026-12-21T21:00:00Z",
+              "source_type": "SEC",
+              "form": "6-K",
+              "rel": "before"
+            }
+          ],
+          "newsStatus": "ok",
+          "themes": [],
+          "themeStatus": "none",
+          "exchange": "XNAS",
+          "tvSymbol": "NASDAQ:FOFO",
+          "newsSummary": null,
+          "bullFactors": [],
+          "bearFactors": [],
+          "setupGrade": null
+        },
+        {
+          "sym": "SGLY",
+          "hod": 207,
+          "hodExact": 207.49,
+          "news": [],
+          "tag": "NO-NEWS",
+          "name": "Compower Ltd. Common Stock",
+          "sector": "Industrials",
+          "country": "US",
+          "floatM": 0.29,
+          "floatTier": "Nano",
+          "floatSrc": "FP",
+          "fp": {
+            "hqCountry": "United States",
+            "hqCode": "US",
+            "incCountry": null,
+            "incCode": null,
+            "shares": 559987,
+            "sharesAsOf": "2026-11-16",
+            "float": 292472,
+            "floatReliable": true,
+            "canSellNow": false,
+            "canSellHow": [
+              "shelf"
+            ],
+            "canSellLine": null,
+            "otherDilution": null,
+            "pendingRegs": 0,
+            "dilutionRisk": "Medium",
+            "ratings": {
+              "offering": "Low",
+              "overhead": "High",
+              "historical": "High",
+              "cash": "Medium"
+            },
+            "cashUsd": 49300000,
+            "netCashUsd": 50751709,
+            "cashAsOf": "2026-09-30",
+            "runwayMonths": null,
+            "splits": [
+              {
+                "ratio": 10,
+                "direction": "reverse",
+                "effective": "2026-11-27"
+              },
+              {
+                "ratio": 14,
+                "direction": "reverse",
+                "effective": "2026-07-27"
+              },
+              {
+                "ratio": 10,
+                "direction": "reverse",
+                "effective": "2024-02-09"
+              },
+              {
+                "ratio": 5,
+                "direction": "reverse",
+                "effective": "2020-07-07"
+              }
+            ],
+            "deficiencyNotice": "2026-05-20",
+            "page": null,
+            "built": "2026-12-27 00:46 ET"
+          },
+          "marketCap": "$2M",
+          "riskBadges": [
+            "Float 0.29M"
+          ],
+          "sections": [
+            {
+              "title": "Why it ran",
+              "emoji": null,
+              "bullets": [
+                "No filings or news catalyst — social-driven",
+                "Float 0.29M + RelVol 19.6x"
+              ],
+              "prose": null
+            }
+          ],
+          "reasons": [
+            "No filings or news catalyst — social-driven",
+            "Float 0.29M + RelVol 19.6x"
+          ],
+          "insights": [],
+          "jmtNotes": [],
+          "tldr": [],
+          "prevClose": 1.87,
+          "open": 2,
+          "gapPct": 6.95,
+          "time": "regular session",
+          "session": "morning",
+          "high": 5.75,
+          "hodTimeExact": "11:53 AM ET",
+          "close": 4.24,
+          "fade": 26,
+          "fadeExact": 26.26,
+          "vwap": 4.5507,
+          "vsVwap": "below",
+          "pmHigh": 2.02,
+          "volRaw": "33.4M",
+          "volDollar": 151963655,
+          "relVol": 19.6,
+          "avgVolM": 1.7,
+          "ssr": false,
+          "reverseSplit": "10:1",
+          "newsHeadlines": [],
+          "newsItems": [],
+          "newsStatus": "none",
+          "themes": [],
+          "themeStatus": "nonews",
+          "exchange": "XNAS",
+          "tvSymbol": "NASDAQ:SGLY",
+          "newsSummary": null,
+          "bullFactors": [],
+          "bearFactors": [],
+          "setupGrade": null
+        },
+        {
+          "sym": "AXNX",
+          "hod": 188,
+          "hodExact": 188.73,
+          "news": [],
+          "tag": "NO-NEWS",
+          "name": "Axonex AI Group Limited Class A Ordinary Shares",
+          "sector": "Industrials",
+          "country": "HK",
+          "floatM": 5.31,
+          "floatTier": "Low",
+          "floatSrc": "FP",
+          "fp": {
+            "hqCountry": "Hong Kong",
+            "hqCode": "HK",
+            "incCountry": "British Virgin Islands",
+            "incCode": "VG",
+            "shares": 6357090,
+            "sharesAsOf": "2026-11-20",
+            "float": 5305893,
+            "floatReliable": true,
+            "canSellNow": true,
+            "canSellHow": [
+              "shelf",
+              "resale"
+            ],
+            "canSellLine": null,
+            "otherDilution": null,
+            "pendingRegs": 0,
+            "dilutionRisk": "Medium",
+            "ratings": {
+              "offering": "Medium",
+              "overhead": "Low",
+              "historical": "High",
+              "cash": "Low"
+            },
+            "cashUsd": 964142,
+            "netCashUsd": -1606789,
+            "cashAsOf": "2026-03-31",
+            "runwayMonths": 32.4,
+            "splits": [
+              {
+                "ratio": 2.5,
+                "direction": "reverse",
+                "effective": "2026-10-22"
+              },
+              {
+                "ratio": 10,
+                "direction": "reverse",
+                "effective": "2026-05-06"
+              }
+            ],
+            "deficiencyNotice": null,
+            "page": null,
+            "built": "2026-12-27 00:46 ET"
+          },
+          "marketCap": "$10M",
+          "riskBadges": [
+            "Float 5.31M"
+          ],
+          "sections": [
+            {
+              "title": "Why it ran",
+              "emoji": null,
+              "bullets": [
+                "No filings or news catalyst — social-driven",
+                "Float 5.31M + RelVol 19.6x"
+              ],
+              "prose": null
+            }
+          ],
+          "reasons": [
+            "No filings or news catalyst — social-driven",
+            "Float 5.31M + RelVol 19.6x"
+          ],
+          "insights": [],
+          "jmtNotes": [],
+          "tldr": [],
+          "prevClose": 0.9005,
+          "open": 1.03,
+          "gapPct": 14.38,
+          "time": "regular session",
+          "session": "morning",
+          "high": 2.6,
+          "hodTimeExact": "11:02 AM ET",
+          "close": 1.63,
+          "fade": 37,
+          "fadeExact": 37.31,
+          "vwap": 1.8563,
+          "vsVwap": "below",
+          "pmHigh": 1.05,
+          "volRaw": "27.6M",
+          "volDollar": 51314505,
+          "relVol": 19.6,
+          "avgVolM": 1.4,
+          "ssr": false,
+          "reverseSplit": null,
+          "newsHeadlines": [],
+          "newsItems": [],
+          "newsStatus": "none",
+          "themes": [
+            {
+              "theme": "China Rig",
+              "confidence": 0.85,
+              "uncertain": false
+            }
+          ],
+          "themeStatus": "ok",
+          "exchange": "XNAS",
+          "tvSymbol": "NASDAQ:AXNX",
+          "newsSummary": null,
+          "bullFactors": [],
+          "bearFactors": [],
+          "setupGrade": null
+        },
+        {
+          "sym": "WNW",
+          "hod": 164,
+          "hodExact": 164.07,
+          "news": [],
+          "tag": "NO-NEWS",
+          "name": "Meiwu Technology Company Limited Ordinary Shares",
+          "sector": "Consumer Cyclical",
+          "country": "CN",
+          "floatM": 26.83,
+          "floatTier": "Thick",
+          "floatSrc": "FP",
+          "fp": {
+            "hqCountry": "China",
+            "hqCode": "CN",
+            "incCountry": "British Virgin Islands",
+            "incCode": "VG",
+            "shares": 26830471,
+            "sharesAsOf": "2026-12-02",
+            "float": 26830471,
+            "floatReliable": true,
+            "canSellNow": true,
+            "canSellHow": [
+              "shelf"
+            ],
+            "canSellLine": null,
+            "otherDilution": null,
+            "pendingRegs": 0,
+            "dilutionRisk": "Medium",
+            "ratings": {
+              "offering": "High",
+              "overhead": "Low",
+              "historical": "High",
+              "cash": "Medium"
+            },
+            "cashUsd": 54009557,
+            "netCashUsd": 37051271,
+            "cashAsOf": "2026-06-30",
+            "runwayMonths": 12.8,
+            "splits": [
+              {
+                "ratio": 100,
+                "direction": "reverse",
+                "effective": "2026-04-06"
+              },
+              {
+                "ratio": 20,
+                "direction": "reverse",
+                "effective": "2025-04-01"
+              }
+            ],
+            "deficiencyNotice": null,
+            "page": null,
+            "built": "2026-12-27 00:46 ET"
+          },
+          "marketCap": "$28M",
+          "riskBadges": [],
+          "sections": [
+            {
+              "title": "Why it ran",
+              "emoji": null,
+              "bullets": [
+                "No direct catalyst — sector/sympathy driven"
+              ],
+              "prose": null
+            }
+          ],
+          "reasons": [
+            "No direct catalyst — sector/sympathy driven"
+          ],
+          "insights": [],
+          "jmtNotes": [],
+          "tldr": [],
+          "prevClose": 0.5756,
+          "open": 0.59,
+          "gapPct": 2.5,
+          "time": "regular session",
+          "session": "afternoon",
+          "high": 1.52,
+          "hodTimeExact": "12:39 PM ET",
+          "close": 1.05,
+          "fade": 30,
+          "fadeExact": 30.92,
+          "vwap": 1.1393,
+          "vsVwap": "below",
+          "pmHigh": 1.1303,
+          "volRaw": "99.8M",
+          "volDollar": 113733581,
+          "relVol": 17.3,
+          "avgVolM": 5.8,
+          "ssr": false,
+          "reverseSplit": null,
+          "newsHeadlines": [],
+          "newsItems": [],
+          "newsStatus": "none",
+          "themes": [
+            {
+              "theme": "China Rig",
+              "confidence": 0.85,
+              "uncertain": false
+            }
+          ],
+          "themeStatus": "ok",
+          "exchange": "XNAS",
+          "tvSymbol": "NASDAQ:WNW",
+          "newsSummary": null,
+          "bullFactors": [],
+          "bearFactors": [],
+          "setupGrade": null
+        },
+        {
+          "sym": "CLRB",
+          "hod": 155,
+          "hodExact": 155.36,
+          "news": [
+            "Cellectar Biosciences Reports Complete Response and Durable Survival in Heavily Pretreated Patient with Relapsed Primary Central Nervous System Lymphoma Treated with Iopofosine I 131"
+          ],
+          "tag": "PHASE-3",
+          "name": "Cellectar Biosciences INC NEW",
+          "sector": "Healthcare",
+          "country": "US",
+          "floatM": 9.18,
+          "floatTier": "Low",
+          "floatSrc": "FP",
+          "fp": {
+            "hqCountry": "United States",
+            "hqCode": "US",
+            "incCountry": "United States",
+            "incCode": "US",
+            "shares": 10039183,
+            "sharesAsOf": "2026-11-06",
+            "float": 9183686,
+            "floatReliable": true,
+            "canSellNow": true,
+            "canSellHow": [
+              "atm",
+              "shelf",
+              "resale"
+            ],
+            "canSellLine": null,
+            "otherDilution": null,
+            "pendingRegs": 0,
+            "dilutionRisk": "Medium",
+            "ratings": {
+              "offering": "Low",
+              "overhead": "High",
+              "historical": "High",
+              "cash": "Medium"
+            },
+            "cashUsd": 24582115,
+            "netCashUsd": 17436114,
+            "cashAsOf": "2026-09-30",
+            "runwayMonths": 6.1,
+            "splits": [
+              {
+                "ratio": 30,
+                "direction": "reverse",
+                "effective": "2025-06-24"
+              },
+              {
+                "ratio": 10,
+                "direction": "reverse",
+                "effective": "2022-07-21"
+              },
+              {
+                "ratio": 10,
+                "direction": "reverse",
+                "effective": "2018-07-16"
+              },
+              {
+                "ratio": 10,
+                "direction": "reverse",
+                "effective": "2016-03-04"
+              },
+              {
+                "ratio": 20,
+                "direction": "reverse",
+                "effective": "2014-06-13"
+              }
+            ],
+            "deficiencyNotice": null,
+            "page": null,
+            "built": "2026-12-27 00:46 ET"
+          },
+          "marketCap": "$12M",
+          "riskBadges": [
+            "Float 9.18M"
+          ],
+          "sections": [
+            {
+              "title": "Why it ran",
+              "emoji": null,
+              "bullets": [
+                "No filings or news catalyst — social-driven",
+                "Float 9.18M + RelVol 15.9x"
+              ],
+              "prose": null
+            }
+          ],
+          "reasons": [
+            "No filings or news catalyst — social-driven",
+            "Float 9.18M + RelVol 15.9x"
+          ],
+          "insights": [],
+          "jmtNotes": [],
+          "tldr": [],
+          "prevClose": 0.5835,
+          "open": 1.06,
+          "gapPct": 81.66,
+          "time": "regular session",
+          "session": "after-hours",
+          "high": 1.49,
+          "hodTimeExact": "10:00 PM ET",
+          "close": 1.2,
+          "fade": 19,
+          "fadeExact": 19.46,
+          "vwap": 1.1517,
+          "vsVwap": "above",
+          "pmHigh": null,
+          "volRaw": "150.1M",
+          "volDollar": 172873837,
+          "relVol": 15.9,
+          "avgVolM": 9.4,
+          "ssr": false,
+          "reverseSplit": null,
+          "newsHeadlines": [
+            "Cellectar Biosciences Reports Complete Response and Durable Survival in Heavily Pretreated Patient with Relapsed Primary Central Nervous System Lymphoma Treated with Iopofosine I 131"
+          ],
+          "newsItems": [
+            {
+              "title": "Cellectar Biosciences Reports Complete Response and Durable Survival in Heavily Pretreated Patient with Relapsed Primary Central Nervous System Lymphoma Treated with Iopofosine I 131",
+              "url": "https://www.stocktitan.net/news/CLRB/cellectar-biosciences-reports-complete-response-and-durable-survival-m9u2dmgfej63.html",
+              "publisher": "StockTitan",
+              "published_utc": "2026-12-23T13:00:00Z",
+              "source_type": "PR",
+              "rel": "before"
+            }
+          ],
+          "newsStatus": "ok",
+          "themes": [
+            {
+              "theme": "Biotech-Clinical",
+              "confidence": 0.95,
+              "uncertain": false
+            },
+            {
+              "theme": "Medical Device",
+              "confidence": 0.6,
+              "uncertain": false
+            }
+          ],
+          "themeStatus": "ok",
+          "exchange": "XNAS",
+          "tvSymbol": "NASDAQ:CLRB",
+          "newsSummary": null,
+          "bullFactors": [],
+          "bearFactors": [],
+          "setupGrade": null
+        },
+        {
+          "sym": "FBLG",
+          "hod": 130,
+          "hodExact": 130.0,
+          "news": [
+            "FibroBiologics 2026 Letter to Shareholders",
+            "Form 8-K",
+            "FibroBiologics Announces Recent $1.9 Million Raise as Company Continues Momentum and Advancements Ahead of Interim Clinical Data Readout"
+          ],
+          "tag": "OFFERING",
+          "name": "FibroBiologics, Inc. Common Stock",
+          "sector": "Technology",
+          "country": "US",
+          "floatM": 717.81,
+          "floatTier": "Mega Thick",
+          "floatSrc": "AE",
+          "fp": {
+            "hqCountry": "United States",
+            "hqCode": "US",
+            "incCountry": "United States",
+            "incCode": "US",
+            "shares": 13417488,
+            "sharesAsOf": "2026-12-25",
+            "float": 13098605,
+            "floatReliable": false,
+            "canSellNow": false,
+            "canSellHow": [
+              "atm",
+              "shelf",
+              "resale"
+            ],
+            "canSellLine": null,
+            "otherDilution": null,
+            "pendingRegs": 0,
+            "dilutionRisk": "High",
+            "ratings": {
+              "offering": "Low",
+              "overhead": "High",
+              "historical": "High",
+              "cash": "High"
+            },
+            "cashUsd": 1168000,
+            "netCashUsd": 101803,
+            "cashAsOf": "2026-09-30",
+            "runwayMonths": -1,
+            "splits": [
+              {
+                "ratio": 20,
+                "direction": "reverse",
+                "effective": "2026-03-30"
+              }
+            ],
+            "deficiencyNotice": "2026-01-02",
+            "page": null,
+            "built": "2026-12-27 00:46 ET"
+          },
+          "marketCap": "$0M",
+          "riskBadges": [],
+          "sections": [
+            {
+              "title": "Why it ran",
+              "emoji": null,
+              "bullets": [
+                "Material news catalyst from credible publisher",
+                "Clean capital structure — no active ATM/shelf/ITM warrants"
+              ],
+              "prose": null
+            }
+          ],
+          "reasons": [
+            "Material news catalyst from credible publisher",
+            "Clean capital structure — no active ATM/shelf/ITM warrants"
+          ],
+          "insights": [],
+          "jmtNotes": [],
+          "tldr": [],
+          "prevClose": 0.02,
+          "open": 0.042,
+          "gapPct": 110.0,
+          "time": "premarket",
+          "session": "premarket",
+          "high": 0.046,
+          "hodTimeExact": "05:02 AM ET",
+          "close": 0.0316,
+          "fade": 31,
+          "fadeExact": 31.3,
+          "vwap": 0.0348,
+          "vsVwap": "below",
+          "pmHigh": 0.0561,
+          "volRaw": "1020.3M",
+          "volDollar": 35507956,
+          "relVol": 10.9,
+          "avgVolM": 93.7,
+          "ssr": false,
+          "reverseSplit": null,
+          "newsHeadlines": [
+            "FibroBiologics 2026 Letter to Shareholders",
+            "Form 8-K",
+            "FibroBiologics Announces Recent $1.9 Million Raise as Company Continues Momentum and Advancements Ahead of Interim Clinical Data Readout"
+          ],
+          "newsItems": [
+            {
+              "title": "FibroBiologics 2026 Letter to Shareholders",
+              "url": "https://www.stocktitan.net/news/FBLG/fibro-biologics-2026-letter-to-u1y55bo7465k.html",
+              "publisher": "StockTitan",
+              "published_utc": "2026-12-21T13:30:00Z",
+              "source_type": "PR",
+              "rel": "before"
+            },
+            {
+              "title": "Form 8-K",
+              "url": "https://www.sec.gov/Archives/edgar/data/1958777/000119312526503201/fblg-20261217.htm",
+              "publisher": "SEC EDGAR",
+              "published_utc": "2026-12-18T21:00:00Z",
+              "source_type": "SEC",
+              "form": "8-K",
+              "rel": "before"
+            },
+            {
+              "title": "FibroBiologics Announces Recent $1.9 Million Raise as Company Continues Momentum and Advancements Ahead of Interim Clinical Data Readout",
+              "url": "https://www.stocktitan.net/news/FBLG/fibro-biologics-announces-recent-1-9-million-raise-as-company-ek2cktqisghi.html",
+              "publisher": "StockTitan",
+              "published_utc": "2026-12-17T21:30:00Z",
+              "source_type": "PR",
+              "rel": "before"
+            }
+          ],
+          "newsStatus": "ok",
+          "themes": [
+            {
+              "theme": "Biotech-Clinical",
+              "confidence": 0.85,
+              "uncertain": false
+            }
+          ],
+          "themeStatus": "ok",
+          "exchange": "XNAS",
+          "tvSymbol": "NASDAQ:FBLG",
+          "newsSummary": null,
+          "bullFactors": [],
+          "bearFactors": [],
+          "setupGrade": null
+        },
+        {
+          "sym": "XIFR",
+          "hod": 97,
+          "hodExact": 97.1,
+          "news": [
+            "XPLR Infrastructure to be acquired by Ares for $11.00 per common unit in cash"
+          ],
+          "tag": "ACQUISITION",
+          "name": "XPLR Infrastructure, LP",
+          "sector": "Utilities",
+          "country": "US",
+          "floatM": 93.52,
+          "floatTier": "Mega Thick",
+          "floatSrc": "FP",
+          "fp": {
+            "hqCountry": "United States",
+            "hqCode": "US",
+            "incCountry": null,
+            "incCode": null,
+            "shares": 94272795,
+            "sharesAsOf": "2026-09-30",
+            "float": 93521400,
+            "floatReliable": true,
+            "canSellNow": true,
+            "canSellHow": [
+              "atm",
+              "shelf"
+            ],
+            "canSellLine": null,
+            "otherDilution": null,
+            "pendingRegs": 0,
+            "dilutionRisk": "Medium",
+            "ratings": {
+              "offering": "High",
+              "overhead": "Medium",
+              "historical": "Low",
+              "cash": "Low"
+            },
+            "cashUsd": 505000000,
+            "netCashUsd": null,
+            "cashAsOf": "2026-09-30",
+            "runwayMonths": null,
+            "splits": [],
+            "deficiencyNotice": null,
+            "page": null,
+            "built": "2026-12-27 00:46 ET"
+          },
+          "marketCap": "$1.0B",
+          "riskBadges": [],
+          "sections": [
+            {
+              "title": "Why it ran",
+              "emoji": null,
+              "bullets": [
+                "No direct catalyst — sector/sympathy driven"
+              ],
+              "prose": null
+            }
+          ],
+          "reasons": [
+            "No direct catalyst — sector/sympathy driven"
+          ],
+          "insights": [],
+          "jmtNotes": [],
+          "tldr": [],
+          "prevClose": 5.51,
+          "open": 10.85,
+          "gapPct": 96.91,
+          "time": "regular session",
+          "session": "morning",
+          "high": 10.86,
+          "hodTimeExact": "10:11 AM ET",
+          "close": 10.78,
+          "fade": 0,
+          "fadeExact": 0.74,
+          "vwap": 10.8075,
+          "vsVwap": "below",
+          "pmHigh": 10.84,
+          "volRaw": "27.8M",
+          "volDollar": 300900859,
+          "relVol": 7.4,
+          "avgVolM": 3.8,
+          "ssr": false,
+          "reverseSplit": null,
+          "newsHeadlines": [
+            "XPLR Infrastructure to be acquired by Ares for $11.00 per common unit in cash"
+          ],
+          "newsItems": [
+            {
+              "title": "XPLR Infrastructure to be acquired by Ares for $11.00 per common unit in cash",
+              "url": "https://www.stocktitan.net/news/XIFR/xplr-infrastructure-to-be-acquired-by-ares-for-11-00-per-common-unit-fjf2jzvu25kc.html",
+              "publisher": "StockTitan",
+              "published_utc": "2026-12-24T12:30:00Z",
+              "source_type": "PR",
+              "rel": "before"
+            }
+          ],
+          "newsStatus": "ok",
+          "themes": [],
+          "themeStatus": "none",
+          "exchange": "XNYS",
+          "tvSymbol": "NYSE:XIFR",
+          "newsSummary": null,
+          "bullFactors": [],
+          "bearFactors": [],
+          "setupGrade": null
+        },
+        {
+          "sym": "TEAD",
+          "hod": 93,
+          "hodExact": 93.3,
+          "news": [],
+          "tag": "NO-NEWS",
+          "name": "Teads Holding Co. Common Stock",
+          "sector": "Technology",
+          "country": "US",
+          "floatM": 85.28,
+          "floatTier": "Mega Thick",
+          "floatSrc": "FP",
+          "fp": {
+            "hqCountry": "United States",
+            "hqCode": "US",
+            "incCountry": "United States",
+            "incCode": "US",
+            "shares": 98753042,
+            "sharesAsOf": "2026-10-31",
+            "float": 85281131,
+            "floatReliable": true,
+            "canSellNow": false,
+            "canSellHow": [],
+            "canSellLine": null,
+            "otherDilution": null,
+            "pendingRegs": 0,
+            "dilutionRisk": "Low",
+            "ratings": {
+              "offering": "Low",
+              "overhead": "Low",
+              "historical": "Medium",
+              "cash": "Medium"
+            },
+            "cashUsd": 92343000,
+            "netCashUsd": -621389333,
+            "cashAsOf": "2026-09-30",
+            "runwayMonths": 19.3,
+            "splits": [],
+            "deficiencyNotice": "2026-08-14",
+            "page": null,
+            "built": "2026-12-27 00:46 ET"
+          },
+          "marketCap": "$18M",
+          "riskBadges": [],
+          "sections": [
+            {
+              "title": "Why it ran",
+              "emoji": null,
+              "bullets": [
+                "No direct catalyst — sector/sympathy driven"
+              ],
+              "prose": null
+            }
+          ],
+          "reasons": [
+            "No direct catalyst — sector/sympathy driven"
+          ],
+          "insights": [],
+          "jmtNotes": [],
+          "tldr": [],
+          "prevClose": 0.1075,
+          "open": 0.1233,
+          "gapPct": 14.7,
+          "time": "regular session",
+          "session": "after-hours",
+          "high": 0.2078,
+          "hodTimeExact": "10:00 PM ET",
+          "close": 0.1831,
+          "fade": 11,
+          "fadeExact": 11.89,
+          "vwap": 0.1699,
+          "vsVwap": "above",
+          "pmHigh": null,
+          "volRaw": "379.9M",
+          "volDollar": 64538770,
+          "relVol": 19.6,
+          "avgVolM": 19.4,
+          "ssr": false,
+          "reverseSplit": null,
+          "newsHeadlines": [],
+          "newsItems": [],
+          "newsStatus": "none",
+          "themes": [],
+          "themeStatus": "nonews",
+          "exchange": "XNAS",
+          "tvSymbol": "NASDAQ:TEAD",
+          "newsSummary": null,
+          "bullFactors": [],
+          "bearFactors": [],
+          "setupGrade": null
+        },
+        {
+          "sym": "WTF",
+          "hod": 85,
+          "hodExact": 85.54,
+          "news": [
+            "Form 6-K"
+          ],
+          "tag": "SYMPATHY",
+          "name": "Waton Financial Limited Ordinary Shares",
+          "sector": "Unknown",
+          "country": "HK",
+          "floatM": 6.35,
+          "floatTier": "Low",
+          "floatSrc": "FP",
+          "fp": {
+            "hqCountry": "Hong Kong",
+            "hqCode": "HK",
+            "incCountry": "British Virgin Islands",
+            "incCode": "VG",
+            "shares": 48237472,
+            "sharesAsOf": "2026-12-23",
+            "float": 6348268,
+            "floatReliable": true,
+            "canSellNow": false,
+            "canSellHow": [],
+            "canSellLine": null,
+            "otherDilution": null,
+            "pendingRegs": 1,
+            "dilutionRisk": "Medium",
+            "ratings": {
+              "offering": "High",
+              "overhead": "Low",
+              "historical": "Low",
+              "cash": "Medium"
+            },
+            "cashUsd": 7429255,
+            "netCashUsd": 4988367,
+            "cashAsOf": "2026-09-30",
+            "runwayMonths": 9.7,
+            "splits": [],
+            "deficiencyNotice": null,
+            "page": null,
+            "built": "2026-12-27 00:46 ET"
+          },
+          "marketCap": "$30M",
+          "riskBadges": [
+            "Float 6.35M"
+          ],
+          "sections": [
+            {
+              "title": "Why it ran",
+              "emoji": null,
+              "bullets": [
+                "No filings or news catalyst — social-driven",
+                "Float 6.35M + RelVol 16.2x"
+              ],
+              "prose": null
+            }
+          ],
+          "reasons": [
+            "No filings or news catalyst — social-driven",
+            "Float 6.35M + RelVol 16.2x"
+          ],
+          "insights": [],
+          "jmtNotes": [],
+          "tldr": [],
+          "prevClose": 0.5276,
+          "open": 0.55,
+          "gapPct": 4.25,
+          "time": "regular session",
+          "session": "afternoon",
+          "high": 0.9789,
+          "hodTimeExact": "01:23 PM ET",
+          "close": 0.6202,
+          "fade": 36,
+          "fadeExact": 36.64,
+          "vwap": 0.7966,
+          "vsVwap": "below",
+          "pmHigh": 0.556,
+          "volRaw": "15.8M",
+          "volDollar": 12592264,
+          "relVol": 16.2,
+          "avgVolM": 1.0,
+          "ssr": false,
+          "reverseSplit": null,
+          "newsHeadlines": [
+            "Form 6-K"
+          ],
+          "newsItems": [
+            {
+              "title": "Form 6-K",
+              "url": "https://www.sec.gov/Archives/edgar/data/1987363/000114036126049306/ef20088407_6k.htm",
+              "publisher": "SEC EDGAR",
+              "published_utc": "2026-12-23T21:00:00Z",
+              "source_type": "SEC",
+              "form": "6-K",
+              "rel": "before"
+            }
+          ],
+          "newsStatus": "ok",
+          "themes": [
+            {
+              "theme": "China Rig",
+              "confidence": 0.85,
+              "uncertain": false
+            }
+          ],
+          "themeStatus": "ok",
+          "exchange": "XNAS",
+          "tvSymbol": "NASDAQ:WTF",
+          "newsSummary": null,
+          "bullFactors": [],
+          "bearFactors": [],
+          "setupGrade": null
+        },
+        {
+          "sym": "NUCL",
+          "hod": 69,
+          "hodExact": 69.46,
+          "news": [],
+          "tag": "NO-NEWS",
+          "name": "Eagle Nuclear Energy Corp. Common stock",
+          "sector": "Basic Materials",
+          "country": "US",
+          "floatM": 27.19,
+          "floatTier": "Thick",
+          "floatSrc": "FP",
+          "fp": {
+            "hqCountry": "United States",
+            "hqCode": "US",
+            "incCountry": "United States",
+            "incCode": "US",
+            "shares": 29683966,
+            "sharesAsOf": "2026-10-09",
+            "float": 27192083,
+            "floatReliable": true,
+            "canSellNow": false,
+            "canSellHow": [
+              "resale"
+            ],
+            "canSellLine": null,
+            "otherDilution": null,
+            "pendingRegs": 0,
+            "dilutionRisk": "Low",
+            "ratings": {
+              "offering": "Low",
+              "overhead": "High",
+              "historical": "Low",
+              "cash": "Low"
+            },
+            "cashUsd": 25466623,
+            "netCashUsd": 21647036,
+            "cashAsOf": "2026-08-31",
+            "runwayMonths": 27.3,
+            "splits": [],
+            "deficiencyNotice": null,
+            "page": null,
+            "built": "2026-12-27 00:46 ET"
+          },
+          "marketCap": "$105M",
+          "riskBadges": [],
+          "sections": [
+            {
+              "title": "Why it ran",
+              "emoji": null,
+              "bullets": [
+                "No direct catalyst — sector/sympathy driven"
+              ],
+              "prose": null
+            }
+          ],
+          "reasons": [
+            "No direct catalyst — sector/sympathy driven"
+          ],
+          "insights": [],
+          "jmtNotes": [],
+          "tldr": [],
+          "prevClose": 2.39,
+          "open": 2.38,
+          "gapPct": -0.42,
+          "time": "regular session",
+          "session": "afternoon",
+          "high": 4.05,
+          "hodTimeExact": "01:15 PM ET",
+          "close": 3.54,
+          "fade": 12,
+          "fadeExact": 12.59,
+          "vwap": 3.5563,
+          "vsVwap": "below",
+          "pmHigh": 2.39,
+          "volRaw": "8.1M",
+          "volDollar": 28776655,
+          "relVol": 9.4,
+          "avgVolM": 0.9,
+          "ssr": false,
+          "reverseSplit": null,
+          "newsHeadlines": [],
+          "newsItems": [],
+          "newsStatus": "none",
+          "themes": [
+            {
+              "theme": "Nuclear/Uranium",
+              "confidence": 0.85,
+              "uncertain": false
+            }
+          ],
+          "themeStatus": "ok",
+          "exchange": "XNAS",
+          "tvSymbol": "NASDAQ:NUCL",
+          "newsSummary": null,
+          "bullFactors": [],
+          "bearFactors": [],
+          "setupGrade": null
+        }
+      ],
+      "hod": 330,
+      "fade": 28,
+      "hodTime": "regular session",
+      "theme": "Hot Tape",
+      "note": "FOFO led +330.19% (83% fade). 4/10 held <20% fade. news: FOFO — \"Form 6-K\".",
+      "aiSummary": null
+    },
     {
       "date": "2026-12-23",
       "runners": [

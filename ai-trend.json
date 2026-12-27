@@ -69,6 +69,18 @@
    ],
    "source": "FirstPrint",
    "asOf": "2026-12-27"
+  },
+  "2026-12-24": {
+   "supply": "CLRB can sell on its ATM but has only about $78K of room, and its cash lasts into Q2 2027. SGLY cannot sell as its shelf has no room; FOFO has about $3.6M of ATM room and WNW up to about $186M on its shelf.",
+   "watch": "SGLY got a deficiency notice May 20, 2026 and reverse split 1-for-10 on Nov 27; FOFO has a split vote pending, 1-for-2 to 1-for-200. No registrations are pending; WNW has the least overhead supply.",
+   "tickers": [
+    "CLRB",
+    "SGLY",
+    "FOFO",
+    "WNW"
+   ],
+   "source": "FirstPrint",
+   "asOf": "2026-12-24"
   }
  }
 }
