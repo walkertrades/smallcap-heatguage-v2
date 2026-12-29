@@ -1,7 +1,7 @@
 {
   "schema": "heat-gauge.v1",
-  "exportedAt": "2026-12-27T18:25:48.108732Z",
-  "count": 10548,
+  "exportedAt": "2026-12-29T13:10:47.975596Z",
+  "count": 10558,
   "thresholds": {
     "hodHot": 150,
     "hodNeutralLo": 100,
@@ -9,6 +9,1231 @@
     "fadeCold": 40
   },
   "entries": [
+    {
+      "date": "2026-12-28",
+      "runners": [
+        {
+          "sym": "BDAI",
+          "hod": 164,
+          "hodExact": 164.39,
+          "news": [],
+          "tag": "NO-NEWS",
+          "name": "Biddance AI Systems, Inc. Class A Ordinary Share",
+          "sector": "Unknown",
+          "country": "CN",
+          "floatM": 0.8,
+          "floatTier": "Nano",
+          "floatSrc": "FP",
+          "fp": {
+            "hqCountry": "China",
+            "hqCode": "CN",
+            "incCountry": "Cayman Islands",
+            "incCode": "KY",
+            "shares": 12991861,
+            "sharesAsOf": "2026-10-29",
+            "float": 799861,
+            "floatReliable": true,
+            "canSellNow": true,
+            "canSellHow": [
+              "shelf"
+            ],
+            "canSellLine": "F-3 shelf (primary, $120M) ($108.19M left). Up to about $108.19M over the next 12 months.",
+            "otherDilution": null,
+            "pendingRegs": 0,
+            "dilutionRisk": "Medium",
+            "ratings": {
+              "offering": "High",
+              "overhead": "Low",
+              "historical": "High",
+              "cash": "Low"
+            },
+            "cashUsd": 37058257,
+            "netCashUsd": 35996045,
+            "cashAsOf": "2026-06-30",
+            "runwayMonths": 199.9,
+            "splits": [
+              {
+                "ratio": 25,
+                "direction": "reverse",
+                "effective": "2026-07-06"
+              },
+              {
+                "ratio": 3,
+                "direction": "reverse",
+                "effective": "2026-05-29"
+              },
+              {
+                "ratio": 50,
+                "direction": "reverse",
+                "effective": "2026-04-06"
+              }
+            ],
+            "deficiencyNotice": null,
+            "page": null,
+            "built": "2026-12-28 00:19 ET"
+          },
+          "marketCap": "$31M",
+          "riskBadges": [
+            "Float 0.8M"
+          ],
+          "sections": [
+            {
+              "title": "Why it ran",
+              "emoji": null,
+              "bullets": [
+                "No filings or news catalyst — social-driven",
+                "Float 0.8M + RelVol 19.9x"
+              ],
+              "prose": null
+            }
+          ],
+          "reasons": [
+            "No filings or news catalyst — social-driven",
+            "Float 0.8M + RelVol 19.9x"
+          ],
+          "insights": [],
+          "jmtNotes": [],
+          "tldr": [],
+          "prevClose": 1.32,
+          "open": 1.3422,
+          "gapPct": 1.68,
+          "time": "regular session",
+          "session": "morning",
+          "high": 3.49,
+          "hodTimeExact": "11:08 AM ET",
+          "close": 2.41,
+          "fade": 30,
+          "fadeExact": 30.95,
+          "vwap": 2.7791,
+          "vsVwap": "below",
+          "pmHigh": 1.33,
+          "volRaw": "44.7M",
+          "volDollar": 124292438,
+          "relVol": 19.9,
+          "avgVolM": 2.2,
+          "ssr": false,
+          "reverseSplit": null,
+          "newsHeadlines": [],
+          "newsItems": [],
+          "newsStatus": "none",
+          "themes": [
+            {
+              "theme": "China Rig",
+              "confidence": 0.95,
+              "uncertain": false
+            },
+            {
+              "theme": "AI",
+              "confidence": 0.35,
+              "uncertain": true
+            }
+          ],
+          "themeStatus": "ok",
+          "exchange": "XNAS",
+          "tvSymbol": "NASDAQ:BDAI",
+          "newsSummary": null,
+          "bullFactors": [],
+          "bearFactors": [],
+          "setupGrade": null
+        },
+        {
+          "sym": "SXTC",
+          "hod": 131,
+          "hodExact": 131.14,
+          "news": [
+            "Form 6-K"
+          ],
+          "tag": "RETAIL PUMP",
+          "name": "China SXT Pharmaceuticals, Inc. Class A Ordinary Shares",
+          "sector": "Healthcare",
+          "country": "CN",
+          "floatM": 1.42,
+          "floatTier": "Micro",
+          "floatSrc": "FP",
+          "fp": {
+            "hqCountry": "China",
+            "hqCode": "CN",
+            "incCountry": "British Virgin Islands",
+            "incCode": "VG",
+            "shares": 5916004,
+            "sharesAsOf": "2026-12-23",
+            "float": 1416002,
+            "floatReliable": true,
+            "canSellNow": true,
+            "canSellHow": [
+              "atm",
+              "shelf",
+              "resale"
+            ],
+            "canSellLine": null,
+            "otherDilution": "63.0K shares from convertibles can convert now",
+            "pendingRegs": 0,
+            "dilutionRisk": "Medium",
+            "ratings": {
+              "offering": "High",
+              "overhead": "High",
+              "historical": "Unknown",
+              "cash": "Low"
+            },
+            "cashUsd": 40346316,
+            "netCashUsd": 48767972,
+            "cashAsOf": "2026-09-30",
+            "runwayMonths": 307.6,
+            "splits": [
+              {
+                "ratio": 25,
+                "direction": "reverse",
+                "effective": "2023-10-05"
+              },
+              {
+                "ratio": 8,
+                "direction": "reverse",
+                "effective": "2025-02-25"
+              },
+              {
+                "ratio": 150,
+                "direction": "reverse",
+                "effective": "2026-02-03"
+              },
+              {
+                "ratio": 80,
+                "direction": "reverse",
+                "effective": "2026-08-10"
+              },
+              {
+                "ratio": 100,
+                "direction": "reverse",
+                "effective": "2026-10-26"
+              },
+              {
+                "ratio": 25,
+                "direction": "reverse",
+                "effective": "2026-12-21"
+              }
+            ],
+            "deficiencyNotice": null,
+            "page": null,
+            "built": "2026-12-28 00:19 ET"
+          },
+          "marketCap": "$5M",
+          "riskBadges": [
+            "Float 1.42M"
+          ],
+          "sections": [
+            {
+              "title": "Why it ran",
+              "emoji": null,
+              "bullets": [
+                "No filings or news catalyst — social-driven",
+                "Float 1.42M + RelVol 17.2x"
+              ],
+              "prose": null
+            }
+          ],
+          "reasons": [
+            "No filings or news catalyst — social-driven",
+            "Float 1.42M + RelVol 17.2x"
+          ],
+          "insights": [],
+          "jmtNotes": [],
+          "tldr": [],
+          "prevClose": 0.411,
+          "open": 0.4279,
+          "gapPct": 4.11,
+          "time": "regular session",
+          "session": "after-hours",
+          "high": 0.95,
+          "hodTimeExact": "10:00 PM ET",
+          "close": 0.788,
+          "fade": 17,
+          "fadeExact": 17.05,
+          "vwap": 0.7763,
+          "vsVwap": "above",
+          "pmHigh": null,
+          "volRaw": "125.1M",
+          "volDollar": 97135709,
+          "relVol": 17.2,
+          "avgVolM": 7.3,
+          "ssr": false,
+          "reverseSplit": "25:1",
+          "newsHeadlines": [
+            "Form 6-K"
+          ],
+          "newsItems": [
+            {
+              "title": "Form 6-K",
+              "url": "https://www.sec.gov/Archives/edgar/data/1723980/000121390026132837/ea0316660-6k_china.htm",
+              "publisher": "SEC EDGAR",
+              "published_utc": "2026-12-28T21:00:00Z",
+              "source_type": "SEC",
+              "form": "6-K",
+              "rel": "after"
+            }
+          ],
+          "newsStatus": "ok",
+          "themes": [
+            {
+              "theme": "China Rig",
+              "confidence": 0.95,
+              "uncertain": false
+            }
+          ],
+          "themeStatus": "ok",
+          "exchange": "XNAS",
+          "tvSymbol": "NASDAQ:SXTC",
+          "newsSummary": null,
+          "bullFactors": [],
+          "bearFactors": [],
+          "setupGrade": null
+        },
+        {
+          "sym": "COOT",
+          "hod": 89,
+          "hodExact": 89.42,
+          "news": [
+            "Australian Oilseeds Holdings Limited Announces Plans to Adopt OpenAI Codex and Anthropic’s Claude Code"
+          ],
+          "tag": "SYMPATHY",
+          "name": "Australian Oilseeds Holdings Limited Ordinary Shares",
+          "sector": "Technology",
+          "country": "AU",
+          "floatM": 717.81,
+          "floatTier": "Mega Thick",
+          "floatSrc": "AE",
+          "fp": {
+            "hqCountry": "Australia",
+            "hqCode": "AU",
+            "incCountry": "Cayman Islands",
+            "incCode": "KY",
+            "shares": 880108,
+            "sharesAsOf": "2026-12-17",
+            "float": 657552,
+            "floatReliable": false,
+            "canSellNow": true,
+            "canSellHow": [
+              "shelf",
+              "resale"
+            ],
+            "canSellLine": null,
+            "otherDilution": null,
+            "pendingRegs": 0,
+            "dilutionRisk": "High",
+            "ratings": {
+              "offering": "Medium",
+              "overhead": "High",
+              "historical": "High",
+              "cash": "High"
+            },
+            "cashUsd": 101640,
+            "netCashUsd": 1339695,
+            "cashAsOf": "2026-06-30",
+            "runwayMonths": 2.1,
+            "splits": [
+              {
+                "ratio": 80,
+                "direction": "reverse",
+                "effective": "2026-12-18"
+              }
+            ],
+            "deficiencyNotice": "2026-11-20",
+            "page": null,
+            "built": "2026-12-28 00:19 ET"
+          },
+          "marketCap": "$1M",
+          "riskBadges": [],
+          "sections": [
+            {
+              "title": "Why it ran",
+              "emoji": null,
+              "bullets": [
+                "No direct catalyst — sector/sympathy driven"
+              ],
+              "prose": null
+            }
+          ],
+          "reasons": [
+            "No direct catalyst — sector/sympathy driven"
+          ],
+          "insights": [],
+          "jmtNotes": [],
+          "tldr": [],
+          "prevClose": 1.04,
+          "open": 1.58,
+          "gapPct": 51.92,
+          "time": "regular session",
+          "session": "after-hours",
+          "high": 1.97,
+          "hodTimeExact": "11:09 PM ET",
+          "close": 1.66,
+          "fade": 15,
+          "fadeExact": 15.74,
+          "vwap": 1.7044,
+          "vsVwap": "below",
+          "pmHigh": null,
+          "volRaw": "65.3M",
+          "volDollar": 111339647,
+          "relVol": 18.4,
+          "avgVolM": 3.5,
+          "ssr": false,
+          "reverseSplit": "80:1",
+          "newsHeadlines": [
+            "Australian Oilseeds Holdings Limited Announces Plans to Adopt OpenAI Codex and Anthropic’s Claude Code"
+          ],
+          "newsItems": [
+            {
+              "title": "Australian Oilseeds Holdings Limited Announces Plans to Adopt OpenAI Codex and Anthropic’s Claude Code",
+              "url": "https://www.stocktitan.net/news/COOT/australian-oilseeds-holdings-limited-announces-plans-to-adopt-open-skwsyibd5k4o.html",
+              "publisher": "StockTitan",
+              "published_utc": "2026-12-24T11:55:00Z",
+              "source_type": "PR",
+              "rel": "before"
+            }
+          ],
+          "newsStatus": "ok",
+          "themes": [
+            {
+              "theme": "OpenAI",
+              "confidence": 0.6,
+              "uncertain": false
+            },
+            {
+              "theme": "AI",
+              "confidence": 0.55,
+              "uncertain": true
+            }
+          ],
+          "themeStatus": "ok",
+          "exchange": "XNAS",
+          "tvSymbol": "NASDAQ:COOT",
+          "newsSummary": null,
+          "bullFactors": [],
+          "bearFactors": [],
+          "setupGrade": null
+        },
+        {
+          "sym": "BGL",
+          "hod": 88,
+          "hodExact": 88.4,
+          "news": [
+            "Form 6-K"
+          ],
+          "tag": "SYMPATHY",
+          "name": "Blue Gold Limited Class A Ordinary Shares",
+          "sector": "Technology",
+          "country": "US",
+          "floatM": 2.51,
+          "floatTier": "Micro",
+          "floatSrc": "FP",
+          "fp": {
+            "hqCountry": null,
+            "hqCode": null,
+            "incCountry": "Cayman Islands",
+            "incCode": "KY",
+            "shares": 3210304,
+            "sharesAsOf": "2026-12-15",
+            "float": 2508730,
+            "floatReliable": true,
+            "canSellNow": true,
+            "canSellHow": [
+              "shelf",
+              "equity_line",
+              "resale"
+            ],
+            "canSellLine": "Tumim Stone ordinary share purchase agreement; F-3 primary shelf ($2.92M left). Up to about $2.92M over the next 12 months.",
+            "otherDilution": "163.0K shares from convertibles can convert now A private placement needs no registration",
+            "pendingRegs": 0,
+            "dilutionRisk": "High",
+            "ratings": {
+              "offering": "Medium",
+              "overhead": "Medium",
+              "historical": "High",
+              "cash": "High"
+            },
+            "cashUsd": 591641,
+            "netCashUsd": -10095008,
+            "cashAsOf": "2026-06-30",
+            "runwayMonths": -5.3,
+            "splits": [
+              {
+                "ratio": 20,
+                "direction": "reverse",
+                "effective": "2026-12-15"
+              }
+            ],
+            "deficiencyNotice": null,
+            "page": null,
+            "built": "2026-12-28 00:19 ET"
+          },
+          "marketCap": "$1M",
+          "riskBadges": [
+            "Float 2.51M"
+          ],
+          "sections": [
+            {
+              "title": "Why it ran",
+              "emoji": null,
+              "bullets": [
+                "No filings or news catalyst — social-driven",
+                "Float 2.51M + RelVol 15.5x"
+              ],
+              "prose": null
+            }
+          ],
+          "reasons": [
+            "No filings or news catalyst — social-driven",
+            "Float 2.51M + RelVol 15.5x"
+          ],
+          "insights": [],
+          "jmtNotes": [],
+          "tldr": [],
+          "prevClose": 0.25,
+          "open": 0.24,
+          "gapPct": -4.0,
+          "time": "regular session",
+          "session": "after-hours",
+          "high": 0.471,
+          "hodTimeExact": "10:00 PM ET",
+          "close": 0.2212,
+          "fade": 53,
+          "fadeExact": 53.04,
+          "vwap": 0.367,
+          "vsVwap": "below",
+          "pmHigh": null,
+          "volRaw": "101.3M",
+          "volDollar": 37191722,
+          "relVol": 15.5,
+          "avgVolM": 6.5,
+          "ssr": false,
+          "reverseSplit": "20:1",
+          "newsHeadlines": [
+            "Form 6-K"
+          ],
+          "newsItems": [
+            {
+              "title": "Form 6-K",
+              "url": "https://www.sec.gov/Archives/edgar/data/2019435/000121390026131669/ea0316276-6k_blue.htm",
+              "publisher": "SEC EDGAR",
+              "published_utc": "2026-12-22T21:00:00Z",
+              "source_type": "SEC",
+              "form": "6-K",
+              "rel": "before"
+            }
+          ],
+          "newsStatus": "ok",
+          "themes": [],
+          "themeStatus": "none",
+          "exchange": "XNAS",
+          "tvSymbol": "NASDAQ:BGL",
+          "newsSummary": null,
+          "bullFactors": [],
+          "bearFactors": [],
+          "setupGrade": null
+        },
+        {
+          "sym": "CTW",
+          "hod": 83,
+          "hodExact": 83.33,
+          "news": [
+            "CTW Brings the World of Mythology to G123 with Launch of Original RPG Godpact Academy"
+          ],
+          "tag": "SYMPATHY",
+          "name": "CTW Class A Ordinary Shares",
+          "sector": "Unknown",
+          "country": "JP",
+          "floatM": 2.5,
+          "floatTier": "Micro",
+          "floatSrc": "FP",
+          "fp": {
+            "hqCountry": "Japan",
+            "hqCode": "JP",
+            "incCountry": "Japan",
+            "incCode": "JP",
+            "shares": 62529048,
+            "sharesAsOf": "2026-12-01",
+            "float": 2504917,
+            "floatReliable": true,
+            "canSellNow": true,
+            "canSellHow": [
+              "atm",
+              "shelf",
+              "resale"
+            ],
+            "canSellLine": "A.G.P. At Market Issuance Sales Agreement ($1.92M left) (sells under shelf 333-299623, not on top of it); F-3 universal shelf (primary) ($1.51M left). Up to about $1.51M over the next 12 months (the ATM sells under shelf 333-299623, not on top).",
+            "otherDilution": null,
+            "pendingRegs": 0,
+            "dilutionRisk": "Low",
+            "ratings": {
+              "offering": "Medium",
+              "overhead": "Low",
+              "historical": "Low",
+              "cash": "Low"
+            },
+            "cashUsd": 14437097,
+            "netCashUsd": 6873325,
+            "cashAsOf": "2026-07-31",
+            "runwayMonths": 49.5,
+            "splits": [],
+            "deficiencyNotice": null,
+            "page": null,
+            "built": "2026-12-28 00:19 ET"
+          },
+          "marketCap": "$106M",
+          "riskBadges": [
+            "Float 2.5M"
+          ],
+          "sections": [
+            {
+              "title": "Why it ran",
+              "emoji": null,
+              "bullets": [
+                "No filings or news catalyst — social-driven",
+                "Float 2.5M + RelVol 19.6x"
+              ],
+              "prose": null
+            }
+          ],
+          "reasons": [
+            "No filings or news catalyst — social-driven",
+            "Float 2.5M + RelVol 19.6x"
+          ],
+          "insights": [],
+          "jmtNotes": [],
+          "tldr": [],
+          "prevClose": 1.02,
+          "open": 0.981,
+          "gapPct": -3.82,
+          "time": "regular session",
+          "session": "afternoon",
+          "high": 1.87,
+          "hodTimeExact": "03:16 PM ET",
+          "close": 1.69,
+          "fade": 9,
+          "fadeExact": 9.63,
+          "vwap": 1.6071,
+          "vsVwap": "above",
+          "pmHigh": null,
+          "volRaw": "10.8M",
+          "volDollar": 17281399,
+          "relVol": 19.6,
+          "avgVolM": 0.5,
+          "ssr": false,
+          "reverseSplit": null,
+          "newsHeadlines": [
+            "CTW Brings the World of Mythology to G123 with Launch of Original RPG Godpact Academy"
+          ],
+          "newsItems": [
+            {
+              "title": "CTW Brings the World of Mythology to G123 with Launch of Original RPG Godpact Academy",
+              "url": "https://www.stocktitan.net/news/CTW/ctw-brings-the-world-of-mythology-to-g123-with-launch-of-original-clxdmra6d5yy.html",
+              "publisher": "StockTitan",
+              "published_utc": "2026-12-24T13:30:00Z",
+              "source_type": "PR",
+              "rel": "before"
+            }
+          ],
+          "newsStatus": "ok",
+          "themes": [
+            {
+              "theme": "Gaming/Betting",
+              "confidence": 0.85,
+              "uncertain": false
+            }
+          ],
+          "themeStatus": "ok",
+          "exchange": "XNAS",
+          "tvSymbol": "NASDAQ:CTW",
+          "newsSummary": null,
+          "bullFactors": [],
+          "bearFactors": [],
+          "setupGrade": null
+        },
+        {
+          "sym": "UCAR",
+          "hod": 79,
+          "hodExact": 79.01,
+          "news": [
+            "U Power Signs Strategic Cooperation Memorandum with Phenexs New Energy to Explore Southeast Asia Battery Value Chain Opportunities, with a 10 GWh Cooperation Target"
+          ],
+          "tag": "CONTRACT",
+          "name": "U Power Limited Class A Ordinary Shares",
+          "sector": "Unknown",
+          "country": "CN",
+          "floatM": 1.68,
+          "floatTier": "Micro",
+          "floatSrc": "FP",
+          "fp": {
+            "hqCountry": "China",
+            "hqCode": "CN",
+            "incCountry": "Cayman Islands",
+            "incCode": "KY",
+            "shares": 1774988,
+            "sharesAsOf": "2026-11-16",
+            "float": 1681569,
+            "floatReliable": true,
+            "canSellNow": true,
+            "canSellHow": [
+              "shelf",
+              "resale"
+            ],
+            "canSellLine": "F-3 shelf 333-282901 ($2.27M left). Up to about $2.27M over the next 12 months.",
+            "otherDilution": null,
+            "pendingRegs": 0,
+            "dilutionRisk": "High",
+            "ratings": {
+              "offering": "Medium",
+              "overhead": "High",
+              "historical": "High",
+              "cash": "High"
+            },
+            "cashUsd": 8087000,
+            "netCashUsd": 7335529,
+            "cashAsOf": "2026-06-30",
+            "runwayMonths": 2.6,
+            "splits": [
+              {
+                "ratio": 20,
+                "direction": "reverse",
+                "effective": "2026-09-09"
+              },
+              {
+                "ratio": 10,
+                "direction": "reverse",
+                "effective": "2026-04-01"
+              },
+              {
+                "ratio": 100,
+                "direction": "reverse",
+                "effective": "2024-03-31"
+              }
+            ],
+            "deficiencyNotice": null,
+            "page": null,
+            "built": "2026-12-28 00:19 ET"
+          },
+          "marketCap": "$12M",
+          "riskBadges": [
+            "Float 1.68M"
+          ],
+          "sections": [
+            {
+              "title": "Why it ran",
+              "emoji": null,
+              "bullets": [
+                "No direct catalyst — sector/sympathy driven"
+              ],
+              "prose": null
+            }
+          ],
+          "reasons": [
+            "No direct catalyst — sector/sympathy driven"
+          ],
+          "insights": [],
+          "jmtNotes": [],
+          "tldr": [],
+          "prevClose": 4.05,
+          "open": 3.98,
+          "gapPct": -1.73,
+          "time": "regular session",
+          "session": "after-hours",
+          "high": 7.25,
+          "hodTimeExact": "05:01 PM ET",
+          "close": 6.92,
+          "fade": 4,
+          "fadeExact": 4.55,
+          "vwap": 6.301,
+          "vsVwap": "above",
+          "pmHigh": 3.84,
+          "volRaw": "2.6M",
+          "volDollar": 16633959,
+          "relVol": 5.4,
+          "avgVolM": 0.5,
+          "ssr": false,
+          "reverseSplit": null,
+          "newsHeadlines": [
+            "U Power Signs Strategic Cooperation Memorandum with Phenexs New Energy to Explore Southeast Asia Battery Value Chain Opportunities, with a 10 GWh Cooperation Target"
+          ],
+          "newsItems": [
+            {
+              "title": "U Power Signs Strategic Cooperation Memorandum with Phenexs New Energy to Explore Southeast Asia Battery Value Chain Opportunities, with a 10 GWh Cooperation Target",
+              "url": "https://www.stocktitan.net/news/UCAR/u-power-signs-strategic-cooperation-memorandum-with-phenexs-new-qefsubsht585.html",
+              "publisher": "StockTitan",
+              "published_utc": "2026-12-22T15:00:00Z",
+              "source_type": "PR",
+              "rel": "before"
+            }
+          ],
+          "newsStatus": "ok",
+          "themes": [
+            {
+              "theme": "Lithium/Battery",
+              "confidence": 0.95,
+              "uncertain": false
+            },
+            {
+              "theme": "China Rig",
+              "confidence": 0.75,
+              "uncertain": false
+            }
+          ],
+          "themeStatus": "ok",
+          "exchange": "XNAS",
+          "tvSymbol": "NASDAQ:UCAR",
+          "newsSummary": null,
+          "bullFactors": [],
+          "bearFactors": [],
+          "setupGrade": null
+        },
+        {
+          "sym": "MRNO",
+          "hod": 69,
+          "hodExact": 69.67,
+          "news": [],
+          "tag": "NO-NEWS",
+          "name": "Murano Global Investments PLC Ordinary Shares",
+          "sector": "Real Estate",
+          "country": "GB",
+          "floatM": 4.12,
+          "floatTier": "Micro",
+          "floatSrc": "FP",
+          "fp": {
+            "hqCountry": "United Kingdom",
+            "hqCode": "GB",
+            "incCountry": "Jersey",
+            "incCode": "JE",
+            "shares": 82082332,
+            "sharesAsOf": "2026-11-10",
+            "float": 4117223,
+            "floatReliable": true,
+            "canSellNow": true,
+            "canSellHow": [
+              "equity_line",
+              "resale"
+            ],
+            "canSellLine": "Yorkville SEPA",
+            "otherDilution": null,
+            "pendingRegs": 0,
+            "dilutionRisk": "Medium",
+            "ratings": {
+              "offering": "Medium",
+              "overhead": "High",
+              "historical": "Low",
+              "cash": "Medium"
+            },
+            "cashUsd": 15230795,
+            "netCashUsd": 15230795,
+            "cashAsOf": "2025-12-31",
+            "runwayMonths": null,
+            "splits": [],
+            "deficiencyNotice": null,
+            "page": null,
+            "built": "2026-12-28 00:19 ET"
+          },
+          "marketCap": "$17M",
+          "riskBadges": [
+            "Float 4.12M"
+          ],
+          "sections": [
+            {
+              "title": "Why it ran",
+              "emoji": null,
+              "bullets": [
+                "No filings or news catalyst — social-driven",
+                "Float 4.12M + RelVol 19.2x"
+              ],
+              "prose": null
+            }
+          ],
+          "reasons": [
+            "No filings or news catalyst — social-driven",
+            "Float 4.12M + RelVol 19.2x"
+          ],
+          "insights": [],
+          "jmtNotes": [],
+          "tldr": [],
+          "prevClose": 0.15,
+          "open": 0.1731,
+          "gapPct": 15.4,
+          "time": "premarket",
+          "session": "premarket",
+          "high": 0.2545,
+          "hodTimeExact": "12:56 AM ET",
+          "close": 0.203,
+          "fade": 20,
+          "fadeExact": 20.24,
+          "vwap": 0.223,
+          "vsVwap": "below",
+          "pmHigh": 0.4196,
+          "volRaw": "140.6M",
+          "volDollar": 31362019,
+          "relVol": 19.2,
+          "avgVolM": 7.3,
+          "ssr": false,
+          "reverseSplit": null,
+          "newsHeadlines": [],
+          "newsItems": [],
+          "newsStatus": "none",
+          "themes": [],
+          "themeStatus": "nonews",
+          "exchange": "XNAS",
+          "tvSymbol": "NASDAQ:MRNO",
+          "newsSummary": null,
+          "bullFactors": [],
+          "bearFactors": [],
+          "setupGrade": null
+        },
+        {
+          "sym": "NWTG",
+          "hod": 68,
+          "hodExact": 68.72,
+          "news": [],
+          "tag": "NO-NEWS",
+          "name": "Newton Golf Company, Inc. Common Stock",
+          "sector": "Consumer Cyclical",
+          "country": "US",
+          "floatM": 9.37,
+          "floatTier": "Low",
+          "floatSrc": "FP",
+          "fp": {
+            "hqCountry": "United States",
+            "hqCode": "US",
+            "incCountry": "United States",
+            "incCode": "US",
+            "shares": 10175469,
+            "sharesAsOf": "2026-11-25",
+            "float": 9365283,
+            "floatReliable": true,
+            "canSellNow": true,
+            "canSellHow": [
+              "atm",
+              "shelf"
+            ],
+            "canSellLine": "Kingswood ATM ($8.60M left) (sells under shelf 333-281664, not on top of it); S-3 shelf 333-281664",
+            "otherDilution": "A private placement needs no registration",
+            "pendingRegs": 0,
+            "dilutionRisk": "High",
+            "ratings": {
+              "offering": "Medium",
+              "overhead": "Medium",
+              "historical": "High",
+              "cash": "High"
+            },
+            "cashUsd": 513000,
+            "netCashUsd": 1903926,
+            "cashAsOf": "2026-09-30",
+            "runwayMonths": 4,
+            "splits": [
+              {
+                "ratio": 30,
+                "direction": "reverse",
+                "effective": "2025-03-17"
+              },
+              {
+                "ratio": 10,
+                "direction": "reverse",
+                "effective": "2024-07-30"
+              }
+            ],
+            "deficiencyNotice": "2026-04-09",
+            "page": null,
+            "built": "2026-12-28 00:19 ET"
+          },
+          "marketCap": "$5M",
+          "riskBadges": [
+            "Float 9.37M"
+          ],
+          "sections": [
+            {
+              "title": "Why it ran",
+              "emoji": null,
+              "bullets": [
+                "No filings or news catalyst — social-driven",
+                "Float 9.37M + RelVol 17.7x"
+              ],
+              "prose": null
+            }
+          ],
+          "reasons": [
+            "No filings or news catalyst — social-driven",
+            "Float 9.37M + RelVol 17.7x"
+          ],
+          "insights": [],
+          "jmtNotes": [],
+          "tldr": [],
+          "prevClose": 0.5611,
+          "open": 0.63,
+          "gapPct": 12.28,
+          "time": "regular session",
+          "session": "morning",
+          "high": 0.9467,
+          "hodTimeExact": "10:36 AM ET",
+          "close": 0.5338,
+          "fade": 43,
+          "fadeExact": 43.61,
+          "vwap": 0.7409,
+          "vsVwap": "below",
+          "pmHigh": 0.583,
+          "volRaw": "11.9M",
+          "volDollar": 8853073,
+          "relVol": 17.7,
+          "avgVolM": 0.7,
+          "ssr": false,
+          "reverseSplit": null,
+          "newsHeadlines": [],
+          "newsItems": [],
+          "newsStatus": "none",
+          "themes": [],
+          "themeStatus": "nonews",
+          "exchange": "XNAS",
+          "tvSymbol": "NASDAQ:NWTG",
+          "newsSummary": null,
+          "bullFactors": [],
+          "bearFactors": [],
+          "setupGrade": null
+        },
+        {
+          "sym": "VEEE",
+          "hod": 58,
+          "hodExact": 58.99,
+          "news": [],
+          "tag": "NO-NEWS",
+          "name": "Twin Vee PowerCats Co. Common Stock",
+          "sector": "Consumer Cyclical",
+          "country": "US",
+          "floatM": 0.57,
+          "floatTier": "Nano",
+          "floatSrc": "FP",
+          "fp": {
+            "hqCountry": "United States",
+            "hqCode": "US",
+            "incCountry": null,
+            "incCode": null,
+            "shares": 583974,
+            "sharesAsOf": "2026-11-02",
+            "float": 569549,
+            "floatReliable": true,
+            "canSellNow": false,
+            "canSellHow": [],
+            "canSellLine": "Not today: S-3 shelf 333-293911 is effective, but the baby-shelf limit allows $0 now; room starts coming back Mar 9, 2027.",
+            "otherDilution": null,
+            "pendingRegs": 0,
+            "dilutionRisk": "Medium",
+            "ratings": {
+              "offering": "Low",
+              "overhead": "Low",
+              "historical": "High",
+              "cash": "High"
+            },
+            "cashUsd": 1828616,
+            "netCashUsd": -2781116,
+            "cashAsOf": "2026-09-30",
+            "runwayMonths": 0.3,
+            "splits": [
+              {
+                "ratio": 37,
+                "direction": "reverse",
+                "effective": "2026-05-04"
+              },
+              {
+                "ratio": 10,
+                "direction": "reverse",
+                "effective": "2025-04-08"
+              }
+            ],
+            "deficiencyNotice": "2026-04-03",
+            "page": null,
+            "built": "2026-12-28 00:19 ET"
+          },
+          "marketCap": "$4M",
+          "riskBadges": [
+            "Float 0.57M"
+          ],
+          "sections": [
+            {
+              "title": "Why it ran",
+              "emoji": null,
+              "bullets": [
+                "No direct catalyst — sector/sympathy driven"
+              ],
+              "prose": null
+            }
+          ],
+          "reasons": [
+            "No direct catalyst — sector/sympathy driven"
+          ],
+          "insights": [],
+          "jmtNotes": [],
+          "tldr": [],
+          "prevClose": 6.06,
+          "open": 6,
+          "gapPct": -0.99,
+          "time": "regular session",
+          "session": "afternoon",
+          "high": 9.635,
+          "hodTimeExact": "01:08 PM ET",
+          "close": 7.55,
+          "fade": 21,
+          "fadeExact": 21.64,
+          "vwap": 8.2048,
+          "vsVwap": "below",
+          "pmHigh": 5.98,
+          "volRaw": "642K",
+          "volDollar": 5263568,
+          "relVol": 15.0,
+          "avgVolM": 0.0,
+          "ssr": false,
+          "reverseSplit": null,
+          "newsHeadlines": [],
+          "newsItems": [],
+          "newsStatus": "none",
+          "themes": [],
+          "themeStatus": "nonews",
+          "exchange": "XNAS",
+          "tvSymbol": "NASDAQ:VEEE",
+          "newsSummary": null,
+          "bullFactors": [],
+          "bearFactors": [],
+          "setupGrade": null
+        },
+        {
+          "sym": "SPPL",
+          "hod": 57,
+          "hodExact": 57.27,
+          "news": [
+            "Form 6-K",
+            "SIMPPLE Ltd. Announces Commencement of AI Platform Development through U.S. Subsidiary VectNex Inc."
+          ],
+          "tag": "SYMPATHY",
+          "name": "SIMPPLE LTD. Ordinary Shares",
+          "sector": "Unknown",
+          "country": "SG",
+          "floatM": 9.49,
+          "floatTier": "Low",
+          "floatSrc": "FP",
+          "fp": {
+            "hqCountry": "Singapore",
+            "hqCode": "SG",
+            "incCountry": null,
+            "incCode": null,
+            "shares": 9786184,
+            "sharesAsOf": "2026-06-30",
+            "float": 9486809,
+            "floatReliable": true,
+            "canSellNow": true,
+            "canSellHow": [
+              "shelf"
+            ],
+            "canSellLine": "Form F-3 universal shelf ($3.45M left). Up to about $3.45M over the next 12 months.",
+            "otherDilution": null,
+            "pendingRegs": 0,
+            "dilutionRisk": "Medium",
+            "ratings": {
+              "offering": "Medium",
+              "overhead": "High",
+              "historical": "Low",
+              "cash": "High"
+            },
+            "cashUsd": 1104922,
+            "netCashUsd": -6874573,
+            "cashAsOf": "2026-06-30",
+            "runwayMonths": -4.76,
+            "splits": [],
+            "deficiencyNotice": null,
+            "page": null,
+            "built": "2026-12-28 00:19 ET"
+          },
+          "marketCap": "$28M",
+          "riskBadges": [
+            "Float 9.49M"
+          ],
+          "sections": [
+            {
+              "title": "Why it ran",
+              "emoji": null,
+              "bullets": [
+                "No filings or news catalyst — social-driven",
+                "Float 9.49M + RelVol 19.8x"
+              ],
+              "prose": null
+            }
+          ],
+          "reasons": [
+            "No filings or news catalyst — social-driven",
+            "Float 9.49M + RelVol 19.8x"
+          ],
+          "insights": [],
+          "jmtNotes": [],
+          "tldr": [],
+          "prevClose": 2.13,
+          "open": 3.015,
+          "gapPct": 41.55,
+          "time": "premarket",
+          "session": "premarket",
+          "high": 3.3499,
+          "hodTimeExact": "07:22 AM ET",
+          "close": 2.86,
+          "fade": 14,
+          "fadeExact": 14.62,
+          "vwap": 2.9726,
+          "vsVwap": "below",
+          "pmHigh": 3.48,
+          "volRaw": "35.1M",
+          "volDollar": 104483778,
+          "relVol": 19.8,
+          "avgVolM": 1.8,
+          "ssr": false,
+          "reverseSplit": null,
+          "newsHeadlines": [
+            "Form 6-K",
+            "SIMPPLE Ltd. Announces Commencement of AI Platform Development through U.S. Subsidiary VectNex Inc."
+          ],
+          "newsItems": [
+            {
+              "title": "Form 6-K",
+              "url": "https://www.sec.gov/Archives/edgar/data/1948697/000149315226058293/form6-k.htm",
+              "publisher": "SEC EDGAR",
+              "published_utc": "2026-12-28T21:00:00Z",
+              "source_type": "SEC",
+              "form": "6-K",
+              "rel": "after"
+            },
+            {
+              "title": "SIMPPLE Ltd. Announces Commencement of AI Platform Development through U.S. Subsidiary VectNex Inc.",
+              "url": "https://www.stocktitan.net/news/SPPL/simpple-ltd-announces-commencement-of-ai-platform-development-ijzr39myd7xv.html",
+              "publisher": "StockTitan",
+              "published_utc": "2026-12-28T11:10:00Z",
+              "source_type": "PR",
+              "rel": "before"
+            }
+          ],
+          "newsStatus": "ok",
+          "themes": [
+            {
+              "theme": "AI",
+              "confidence": 0.65,
+              "uncertain": false
+            },
+            {
+              "theme": "China Rig",
+              "confidence": 0.55,
+              "uncertain": true
+            }
+          ],
+          "themeStatus": "ok",
+          "exchange": "XNAS",
+          "tvSymbol": "NASDAQ:SPPL",
+          "newsSummary": null,
+          "bullFactors": [],
+          "bearFactors": [],
+          "setupGrade": null
+        }
+      ],
+      "hod": 164,
+      "fade": 23,
+      "hodTime": "regular session",
+      "theme": "Choppy Mixed",
+      "note": "BDAI led +164.39% (30% fade). 5/10 held <20% fade. news: SXTC — \"Form 6-K\".",
+      "aiSummary": null
+    },
     {
       "date": "2026-12-24",
       "runners": [

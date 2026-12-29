@@ -81,6 +81,16 @@
    ],
    "source": "FirstPrint",
    "asOf": "2026-12-24"
+  },
+  "2026-12-28": {
+   "supply": "BDAI can sell now under a shelf with about $108.19M left. SXTC can sell through an ATM and shelf listed at $563M, but First Print says its float basis is unconfirmed and could cap that near $6K. Neither is short of cash.",
+   "watch": "Both are over Nasdaq's 1-for-250 two-year reverse-split limit, so a sub-$1 bid skips the compliance period. SXTC's equity line is suspended until Jan 7, 2027. BDAI has the least overhead supply (Low).",
+   "tickers": [
+    "BDAI",
+    "SXTC"
+   ],
+   "source": "FirstPrint",
+   "asOf": "2026-12-28"
   }
  }
 }
