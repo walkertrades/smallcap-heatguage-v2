@@ -91,6 +91,16 @@
    ],
    "source": "FirstPrint",
    "asOf": "2026-12-28"
+  },
+  "2026-12-29": {
+   "supply": "RMSG cannot sell stock today: no effective shelf or room, and about 4 months of cash is left. WTF cannot sell until its pending S-1 (up to $5.5M) goes effective.",
+   "watch": "RMSG has an approved 1-for-15 reverse split (vote Dec 16). WTF has the least overhead supply, with no warrants, convertibles, ATM or equity line on record.",
+   "tickers": [
+    "RMSG",
+    "WTF"
+   ],
+   "source": "FirstPrint",
+   "asOf": "2026-12-29"
   }
  }
 }

@@ -1,7 +1,7 @@
 {
   "schema": "heat-gauge.v1",
-  "exportedAt": "2026-12-29T13:10:47.975596Z",
-  "count": 10558,
+  "exportedAt": "2026-12-29T21:14:42.446945Z",
+  "count": 10568,
   "thresholds": {
     "hodHot": 150,
     "hodNeutralLo": 100,
@@ -9,6 +9,1104 @@
     "fadeCold": 40
   },
   "entries": [
+    {
+      "date": "2026-12-29",
+      "runners": [
+        {
+          "sym": "SEED",
+          "hod": 208,
+          "hodExact": 208.03,
+          "news": [
+            "Form 6-K",
+            "Origin Agritech Announces US$2.94 Million Private Placement at US$1.40 Per Share, a 245% Premium to the Current Market Price"
+          ],
+          "tag": "OFFERING",
+          "name": "Origin Agritech Limited",
+          "sector": "Technology",
+          "country": "CN",
+          "floatM": 717.81,
+          "floatTier": "Mega Thick",
+          "floatSrc": "AE",
+          "fp": {
+            "hqCountry": "China",
+            "hqCode": "CN",
+            "incCountry": "British Indian Ocean Territory",
+            "incCode": null,
+            "shares": 14144586,
+            "sharesAsOf": "2026-12-29",
+            "float": 10693546,
+            "floatReliable": false,
+            "canSellNow": true,
+            "canSellHow": [
+              "shelf"
+            ],
+            "canSellLine": "F-3 universal shelf (primary, company offering) ($2.71M left). Up to about $2.71M over the next 12 months.",
+            "otherDilution": "A private placement needs no registration",
+            "pendingRegs": 0,
+            "dilutionRisk": "Medium",
+            "ratings": {
+              "offering": "Medium",
+              "overhead": "Low",
+              "historical": "High",
+              "cash": "Low"
+            },
+            "cashUsd": 1937564,
+            "netCashUsd": -819718,
+            "cashAsOf": "2026-03-31",
+            "runwayMonths": 98.91,
+            "splits": [],
+            "deficiencyNotice": "2026-10-27",
+            "page": null,
+            "built": "2026-12-29 07:04 ET"
+          },
+          "marketCap": "$15M",
+          "riskBadges": [],
+          "sections": [
+            {
+              "title": "Why it ran",
+              "emoji": null,
+              "bullets": [
+                "No direct catalyst — sector/sympathy driven"
+              ],
+              "prose": null
+            }
+          ],
+          "reasons": [
+            "No direct catalyst — sector/sympathy driven"
+          ],
+          "insights": [],
+          "jmtNotes": [],
+          "tldr": [],
+          "prevClose": 0.4058,
+          "open": 0.935,
+          "gapPct": 130.41,
+          "time": "regular session",
+          "session": "afternoon",
+          "high": 1.25,
+          "hodTimeExact": "12:31 PM ET",
+          "close": 1.0697,
+          "fade": 14,
+          "fadeExact": 14.42,
+          "vwap": 1.0005,
+          "vsVwap": "above",
+          "pmHigh": 0.4466,
+          "volRaw": "185.0M",
+          "volDollar": 185066248,
+          "relVol": 19.9,
+          "avgVolM": 9.3,
+          "ssr": false,
+          "reverseSplit": null,
+          "newsHeadlines": [
+            "Form 6-K",
+            "Origin Agritech Announces US$2.94 Million Private Placement at US$1.40 Per Share, a 245% Premium to the Current Market Price"
+          ],
+          "newsItems": [
+            {
+              "title": "Form 6-K",
+              "url": "https://www.sec.gov/Archives/edgar/data/1321851/000110465926141168/tm2632867d1_6k.htm",
+              "publisher": "SEC EDGAR",
+              "published_utc": "2026-12-29T21:00:00Z",
+              "source_type": "SEC",
+              "form": "6-K",
+              "rel": "after"
+            },
+            {
+              "title": "Origin Agritech Announces US$2.94 Million Private Placement at US$1.40 Per Share, a 245% Premium to the Current Market Price",
+              "url": "https://www.stocktitan.net/news/SEED/origin-agritech-announces-us-2-94-million-private-placement-at-us-1-ttfmn9oi03gp.html",
+              "publisher": "StockTitan",
+              "published_utc": "2026-12-29T13:30:00Z",
+              "source_type": "PR",
+              "rel": "before"
+            }
+          ],
+          "newsStatus": "ok",
+          "themes": [
+            {
+              "theme": "Agriculture",
+              "confidence": 0.95,
+              "uncertain": false
+            }
+          ],
+          "themeStatus": "ok",
+          "exchange": "XNAS",
+          "tvSymbol": "NASDAQ:SEED",
+          "newsSummary": null,
+          "bullFactors": [],
+          "bearFactors": [],
+          "setupGrade": null
+        },
+        {
+          "sym": "RMSG",
+          "hod": 149,
+          "hodExact": 149.44,
+          "news": [],
+          "tag": "NO-NEWS",
+          "name": "Real Messenger Corporation Ordinary Shares",
+          "sector": "Technology",
+          "country": "US",
+          "floatM": 7.78,
+          "floatTier": "Low",
+          "floatSrc": "FP",
+          "fp": {
+            "hqCountry": "United States",
+            "hqCode": "US",
+            "incCountry": "Cayman Islands",
+            "incCode": "KY",
+            "shares": 18032930,
+            "sharesAsOf": "2026-12-22",
+            "float": 7781115,
+            "floatReliable": true,
+            "canSellNow": false,
+            "canSellHow": [],
+            "canSellLine": null,
+            "otherDilution": null,
+            "pendingRegs": 0,
+            "dilutionRisk": "Medium",
+            "ratings": {
+              "offering": "Low",
+              "overhead": "Low",
+              "historical": "High",
+              "cash": "High"
+            },
+            "cashUsd": 321965,
+            "netCashUsd": 710592,
+            "cashAsOf": "2026-03-31",
+            "runwayMonths": 3.9,
+            "splits": [],
+            "deficiencyNotice": null,
+            "page": null,
+            "built": "2026-12-29 07:04 ET"
+          },
+          "marketCap": "$3M",
+          "riskBadges": [
+            "Float 7.78M"
+          ],
+          "sections": [
+            {
+              "title": "Why it ran",
+              "emoji": null,
+              "bullets": [
+                "No filings or news catalyst — social-driven",
+                "Float 7.78M + RelVol 16.5x"
+              ],
+              "prose": null
+            }
+          ],
+          "reasons": [
+            "No filings or news catalyst — social-driven",
+            "Float 7.78M + RelVol 16.5x"
+          ],
+          "insights": [],
+          "jmtNotes": [],
+          "tldr": [],
+          "prevClose": 0.09,
+          "open": 0.1353,
+          "gapPct": 50.33,
+          "time": "regular session",
+          "session": "morning",
+          "high": 0.2245,
+          "hodTimeExact": "10:59 AM ET",
+          "close": 0.1775,
+          "fade": 20,
+          "fadeExact": 20.94,
+          "vwap": 0.1854,
+          "vsVwap": "below",
+          "pmHigh": 0.1777,
+          "volRaw": "620.1M",
+          "volDollar": 114970452,
+          "relVol": 16.5,
+          "avgVolM": 37.7,
+          "ssr": false,
+          "reverseSplit": null,
+          "newsHeadlines": [],
+          "newsItems": [],
+          "newsStatus": "none",
+          "themes": [],
+          "themeStatus": "nonews",
+          "exchange": "XNAS",
+          "tvSymbol": "NASDAQ:RMSG",
+          "newsSummary": null,
+          "bullFactors": [],
+          "bearFactors": [],
+          "setupGrade": null
+        },
+        {
+          "sym": "WTF",
+          "hod": 132,
+          "hodExact": 132.46,
+          "news": [
+            "Form 6-K"
+          ],
+          "tag": "SYMPATHY",
+          "name": "Waton Financial Limited Ordinary Shares",
+          "sector": "Unknown",
+          "country": "HK",
+          "floatM": 6.35,
+          "floatTier": "Low",
+          "floatSrc": "FP",
+          "fp": {
+            "hqCountry": "Hong Kong",
+            "hqCode": "HK",
+            "incCountry": "British Virgin Islands",
+            "incCode": "VG",
+            "shares": 48237472,
+            "sharesAsOf": "2026-12-23",
+            "float": 6348268,
+            "floatReliable": true,
+            "canSellNow": false,
+            "canSellHow": [],
+            "canSellLine": null,
+            "otherDilution": null,
+            "pendingRegs": 1,
+            "dilutionRisk": "Medium",
+            "ratings": {
+              "offering": "High",
+              "overhead": "Low",
+              "historical": "Low",
+              "cash": "Medium"
+            },
+            "cashUsd": 7429255,
+            "netCashUsd": 4988367,
+            "cashAsOf": "2026-09-30",
+            "runwayMonths": 9.8,
+            "splits": [],
+            "deficiencyNotice": null,
+            "page": null,
+            "built": "2026-12-29 07:04 ET"
+          },
+          "marketCap": "$76M",
+          "riskBadges": [
+            "Float 6.35M"
+          ],
+          "sections": [
+            {
+              "title": "Why it ran",
+              "emoji": null,
+              "bullets": [
+                "No direct catalyst — sector/sympathy driven"
+              ],
+              "prose": null
+            }
+          ],
+          "reasons": [
+            "No direct catalyst — sector/sympathy driven"
+          ],
+          "insights": [],
+          "jmtNotes": [],
+          "tldr": [],
+          "prevClose": 0.727,
+          "open": 0.7182,
+          "gapPct": -1.21,
+          "time": "regular session",
+          "session": "after-hours",
+          "high": 1.69,
+          "hodTimeExact": "04:25 PM ET",
+          "close": 1.5704,
+          "fade": 7,
+          "fadeExact": 7.08,
+          "vwap": 1.3764,
+          "vsVwap": "above",
+          "pmHigh": 0.769,
+          "volRaw": "19.6M",
+          "volDollar": 26992001,
+          "relVol": 9.6,
+          "avgVolM": 2.0,
+          "ssr": false,
+          "reverseSplit": null,
+          "newsHeadlines": [
+            "Form 6-K"
+          ],
+          "newsItems": [
+            {
+              "title": "Form 6-K",
+              "url": "https://www.sec.gov/Archives/edgar/data/1987363/000114036126049306/ef20088407_6k.htm",
+              "publisher": "SEC EDGAR",
+              "published_utc": "2026-12-23T21:00:00Z",
+              "source_type": "SEC",
+              "form": "6-K",
+              "rel": "before"
+            }
+          ],
+          "newsStatus": "ok",
+          "themes": [],
+          "themeStatus": "none",
+          "exchange": "XNAS",
+          "tvSymbol": "NASDAQ:WTF",
+          "newsSummary": null,
+          "bullFactors": [],
+          "bearFactors": [],
+          "setupGrade": null
+        },
+        {
+          "sym": "YDDL",
+          "hod": 90,
+          "hodExact": 90.0,
+          "news": [
+            "One and One Green Technologies Expects 2026 Revenue of $73 Million to $74 Million; Metals Recovery Line Start-Up Moves to First Quarter of 2027"
+          ],
+          "tag": "EARNINGS",
+          "name": "One and One Green Technologies. Inc Class A Ordinary Shares",
+          "sector": "Industrials",
+          "country": "PH",
+          "floatM": 22.02,
+          "floatTier": "Thick",
+          "floatSrc": "FP",
+          "fp": {
+            "hqCountry": "Philippines",
+            "hqCode": "PH",
+            "incCountry": null,
+            "incCode": null,
+            "shares": 56033333,
+            "sharesAsOf": "2026-08-11",
+            "float": 22020133,
+            "floatReliable": true,
+            "canSellNow": false,
+            "canSellHow": [
+              "resale"
+            ],
+            "canSellLine": null,
+            "otherDilution": null,
+            "pendingRegs": 0,
+            "dilutionRisk": "Low",
+            "ratings": {
+              "offering": "Low",
+              "overhead": "Low",
+              "historical": "Low",
+              "cash": "High"
+            },
+            "cashUsd": 2712933,
+            "netCashUsd": -7256014,
+            "cashAsOf": "2026-06-30",
+            "runwayMonths": -4.3,
+            "splits": [],
+            "deficiencyNotice": null,
+            "page": null,
+            "built": "2026-12-29 07:04 ET"
+          },
+          "marketCap": "$76M",
+          "riskBadges": [],
+          "sections": [
+            {
+              "title": "Why it ran",
+              "emoji": null,
+              "bullets": [
+                "No direct catalyst — sector/sympathy driven"
+              ],
+              "prose": null
+            }
+          ],
+          "reasons": [
+            "No direct catalyst — sector/sympathy driven"
+          ],
+          "insights": [],
+          "jmtNotes": [],
+          "tldr": [],
+          "prevClose": 0.8,
+          "open": 0.84,
+          "gapPct": 5.0,
+          "time": "regular session",
+          "session": "morning",
+          "high": 1.52,
+          "hodTimeExact": "11:34 AM ET",
+          "close": 1.3601,
+          "fade": 10,
+          "fadeExact": 10.52,
+          "vwap": 1.3311,
+          "vsVwap": "above",
+          "pmHigh": 0.8,
+          "volRaw": "43.7M",
+          "volDollar": 58132940,
+          "relVol": 19.9,
+          "avgVolM": 2.2,
+          "ssr": false,
+          "reverseSplit": null,
+          "newsHeadlines": [
+            "One and One Green Technologies Expects 2026 Revenue of $73 Million to $74 Million; Metals Recovery Line Start-Up Moves to First Quarter of 2027"
+          ],
+          "newsItems": [
+            {
+              "title": "One and One Green Technologies Expects 2026 Revenue of $73 Million to $74 Million; Metals Recovery Line Start-Up Moves to First Quarter of 2027",
+              "url": "https://www.stocktitan.net/news/YDDL/one-and-one-green-technologies-expects-2026-revenue-of-73-million-to-tev2v4imrzig.html",
+              "publisher": "StockTitan",
+              "published_utc": "2026-12-29T13:00:00Z",
+              "source_type": "PR",
+              "rel": "before"
+            }
+          ],
+          "newsStatus": "ok",
+          "themes": [],
+          "themeStatus": "none",
+          "exchange": "XNAS",
+          "tvSymbol": "NASDAQ:YDDL",
+          "newsSummary": null,
+          "bullFactors": [],
+          "bearFactors": [],
+          "setupGrade": null
+        },
+        {
+          "sym": "AUC",
+          "hod": 83,
+          "hodExact": 83.67,
+          "news": [],
+          "tag": "NO-NEWS",
+          "name": "ATIF Holdings Limited Ordinary Shares",
+          "sector": "Industrials",
+          "country": "US",
+          "floatM": 19.31,
+          "floatTier": "Mid",
+          "floatSrc": "FP",
+          "fp": {
+            "hqCountry": "United States",
+            "hqCode": "US",
+            "incCountry": "British Virgin Islands",
+            "incCode": "VG",
+            "shares": 22128378,
+            "sharesAsOf": "2026-11-24",
+            "float": 19313373,
+            "floatReliable": true,
+            "canSellNow": true,
+            "canSellHow": [
+              "shelf",
+              "resale"
+            ],
+            "canSellLine": null,
+            "otherDilution": null,
+            "pendingRegs": 0,
+            "dilutionRisk": "Medium",
+            "ratings": {
+              "offering": "High",
+              "overhead": "Low",
+              "historical": "High",
+              "cash": "Medium"
+            },
+            "cashUsd": 1268268,
+            "netCashUsd": 796141,
+            "cashAsOf": "2026-07-31",
+            "runwayMonths": 8.6,
+            "splits": [],
+            "deficiencyNotice": null,
+            "page": null,
+            "built": "2026-12-29 07:04 ET"
+          },
+          "marketCap": "$56M",
+          "riskBadges": [],
+          "sections": [
+            {
+              "title": "Why it ran",
+              "emoji": null,
+              "bullets": [
+                "No direct catalyst — sector/sympathy driven"
+              ],
+              "prose": null
+            }
+          ],
+          "reasons": [
+            "No direct catalyst — sector/sympathy driven"
+          ],
+          "insights": [],
+          "jmtNotes": [],
+          "tldr": [],
+          "prevClose": 1.47,
+          "open": 1.54,
+          "gapPct": 4.76,
+          "time": "regular session",
+          "session": "afternoon",
+          "high": 2.7,
+          "hodTimeExact": "02:51 PM ET",
+          "close": 2.55,
+          "fade": 5,
+          "fadeExact": 5.56,
+          "vwap": 2.4148,
+          "vsVwap": "above",
+          "pmHigh": 1.51,
+          "volRaw": "4.7M",
+          "volDollar": 11294459,
+          "relVol": 9.1,
+          "avgVolM": 0.5,
+          "ssr": false,
+          "reverseSplit": null,
+          "newsHeadlines": [],
+          "newsItems": [],
+          "newsStatus": "none",
+          "themes": [],
+          "themeStatus": "nonews",
+          "exchange": "XNAS",
+          "tvSymbol": "NASDAQ:AUC",
+          "newsSummary": null,
+          "bullFactors": [],
+          "bearFactors": [],
+          "setupGrade": null
+        },
+        {
+          "sym": "ENRD",
+          "hod": 82,
+          "hodExact": 82.88,
+          "news": [
+            "424B3 offering",
+            "Form 6-K",
+            "Einride Secures More Than $20 Million in Non-Dilutive Financing Backed by a Customer Contract"
+          ],
+          "tag": "OFFERING",
+          "name": "Einride AB American Depositary Shares",
+          "sector": "Unknown",
+          "country": "SE",
+          "floatM": 100.01,
+          "floatTier": "Mega Thick",
+          "floatSrc": "FP",
+          "fp": {
+            "hqCountry": "Sweden",
+            "hqCode": "SE",
+            "incCountry": "Sweden",
+            "incCode": "SE",
+            "shares": 146689309,
+            "sharesAsOf": "2026-09-28",
+            "float": 100010499,
+            "floatReliable": true,
+            "canSellNow": false,
+            "canSellHow": [
+              "resale"
+            ],
+            "canSellLine": null,
+            "otherDilution": null,
+            "pendingRegs": 0,
+            "dilutionRisk": "Low",
+            "ratings": {
+              "offering": null,
+              "overhead": null,
+              "historical": null,
+              "cash": null
+            },
+            "cashUsd": 76785197,
+            "netCashUsd": null,
+            "cashAsOf": "2026-06-30",
+            "runwayMonths": 8.4,
+            "splits": [],
+            "deficiencyNotice": null,
+            "page": null,
+            "built": "2026-12-29 07:04 ET"
+          },
+          "marketCap": "$110M",
+          "riskBadges": [],
+          "sections": [
+            {
+              "title": "Why it ran",
+              "emoji": null,
+              "bullets": [
+                "Material news catalyst from credible publisher",
+                "Clean capital structure — no active ATM/shelf/ITM warrants"
+              ],
+              "prose": null
+            }
+          ],
+          "reasons": [
+            "Material news catalyst from credible publisher",
+            "Clean capital structure — no active ATM/shelf/ITM warrants"
+          ],
+          "insights": [],
+          "jmtNotes": [],
+          "tldr": [],
+          "prevClose": 0.42,
+          "open": 0.416,
+          "gapPct": -0.95,
+          "time": "regular session",
+          "session": "after-hours",
+          "high": 0.7681,
+          "hodTimeExact": "04:55 PM ET",
+          "close": 0.7499,
+          "fade": 2,
+          "fadeExact": 2.37,
+          "vwap": 0.6293,
+          "vsVwap": "above",
+          "pmHigh": 0.44,
+          "volRaw": "15.7M",
+          "volDollar": 9905412,
+          "relVol": 4.5,
+          "avgVolM": 3.5,
+          "ssr": false,
+          "reverseSplit": null,
+          "newsHeadlines": [
+            "424B3 offering",
+            "Form 6-K",
+            "Einride Secures More Than $20 Million in Non-Dilutive Financing Backed by a Customer Contract"
+          ],
+          "newsItems": [
+            {
+              "title": "424B3 offering",
+              "url": "https://www.sec.gov/Archives/edgar/data/2095096/000149315226057809/form424b3.htm",
+              "publisher": "SEC EDGAR",
+              "published_utc": "2026-12-22T21:00:00Z",
+              "source_type": "SEC",
+              "form": "424B3",
+              "rel": "before"
+            },
+            {
+              "title": "Form 6-K",
+              "url": "https://www.sec.gov/Archives/edgar/data/2095096/000149315226057805/form6-k.htm",
+              "publisher": "SEC EDGAR",
+              "published_utc": "2026-12-22T21:00:00Z",
+              "source_type": "SEC",
+              "form": "6-K",
+              "rel": "before"
+            },
+            {
+              "title": "Einride Secures More Than $20 Million in Non-Dilutive Financing Backed by a Customer Contract",
+              "url": "https://www.stocktitan.net/news/ENRD/einride-secures-more-than-20-million-in-non-dilutive-financing-s2qplcv69lxf.html",
+              "publisher": "StockTitan",
+              "published_utc": "2026-12-22T11:30:00Z",
+              "source_type": "PR",
+              "rel": "before"
+            }
+          ],
+          "newsStatus": "ok",
+          "themes": [
+            {
+              "theme": "EV",
+              "confidence": 0.85,
+              "uncertain": false
+            },
+            {
+              "theme": "Logistics",
+              "confidence": 0.7,
+              "uncertain": false
+            }
+          ],
+          "themeStatus": "ok",
+          "exchange": "XNAS",
+          "tvSymbol": "NASDAQ:ENRD",
+          "newsSummary": null,
+          "bullFactors": [],
+          "bearFactors": [],
+          "setupGrade": null
+        },
+        {
+          "sym": "CSAI",
+          "hod": 76,
+          "hodExact": 76.36,
+          "news": [],
+          "tag": "NO-NEWS",
+          "name": "Cloudastructure, Inc. Class A Common Stock",
+          "sector": "Technology",
+          "country": "US",
+          "floatM": 1.21,
+          "floatTier": "Micro",
+          "floatSrc": "FP",
+          "fp": {
+            "hqCountry": "United States",
+            "hqCode": "US",
+            "incCountry": "United States",
+            "incCode": "US",
+            "shares": 1209730,
+            "sharesAsOf": "2026-11-11",
+            "float": 1209540,
+            "floatReliable": true,
+            "canSellNow": true,
+            "canSellHow": [
+              "atm",
+              "shelf"
+            ],
+            "canSellLine": null,
+            "otherDilution": null,
+            "pendingRegs": 0,
+            "dilutionRisk": "High",
+            "ratings": {
+              "offering": "Medium",
+              "overhead": "Medium",
+              "historical": "High",
+              "cash": "High"
+            },
+            "cashUsd": 2173000,
+            "netCashUsd": -1194157,
+            "cashAsOf": "2026-09-30",
+            "runwayMonths": 0.2,
+            "splits": [
+              {
+                "ratio": 30,
+                "direction": "reverse",
+                "effective": "2026-07-31"
+              }
+            ],
+            "deficiencyNotice": "2026-02-20",
+            "page": null,
+            "built": "2026-12-29 07:04 ET"
+          },
+          "marketCap": "$5M",
+          "riskBadges": [
+            "Float 1.21M"
+          ],
+          "sections": [
+            {
+              "title": "Why it ran",
+              "emoji": null,
+              "bullets": [
+                "No direct catalyst — sector/sympathy driven"
+              ],
+              "prose": null
+            }
+          ],
+          "reasons": [
+            "No direct catalyst — sector/sympathy driven"
+          ],
+          "insights": [],
+          "jmtNotes": [],
+          "tldr": [],
+          "prevClose": 2.58,
+          "open": 2.66,
+          "gapPct": 3.1,
+          "time": "regular session",
+          "session": "after-hours",
+          "high": 4.55,
+          "hodTimeExact": "04:10 PM ET",
+          "close": 4.07,
+          "fade": 10,
+          "fadeExact": 10.55,
+          "vwap": 3.7841,
+          "vsVwap": "above",
+          "pmHigh": 2.75,
+          "volRaw": "8.3M",
+          "volDollar": 31486297,
+          "relVol": 0.8,
+          "avgVolM": 10.1,
+          "ssr": false,
+          "reverseSplit": null,
+          "newsHeadlines": [],
+          "newsItems": [],
+          "newsStatus": "none",
+          "themes": [],
+          "themeStatus": "nonews",
+          "exchange": "XNAS",
+          "tvSymbol": "NASDAQ:CSAI",
+          "newsSummary": null,
+          "bullFactors": [],
+          "bearFactors": [],
+          "setupGrade": null
+        },
+        {
+          "sym": "SNTI",
+          "hod": 67,
+          "hodExact": 67.8,
+          "news": [],
+          "tag": "NO-NEWS",
+          "name": "Senti Biosciences Holdings, Inc. Common Stock",
+          "sector": "Healthcare",
+          "country": "US",
+          "floatM": 1.5,
+          "floatTier": "Micro",
+          "floatSrc": "FP",
+          "fp": {
+            "hqCountry": "United States",
+            "hqCode": "US",
+            "incCountry": "United States",
+            "incCode": "US",
+            "shares": 2597226,
+            "sharesAsOf": "2026-11-19",
+            "float": 1495305,
+            "floatReliable": true,
+            "canSellNow": false,
+            "canSellHow": [
+              "atm",
+              "shelf",
+              "resale"
+            ],
+            "canSellLine": null,
+            "otherDilution": null,
+            "pendingRegs": 1,
+            "dilutionRisk": "High",
+            "ratings": {
+              "offering": "Low",
+              "overhead": "High",
+              "historical": "High",
+              "cash": "High"
+            },
+            "cashUsd": 3100000,
+            "netCashUsd": -3804000,
+            "cashAsOf": "2026-10-21",
+            "runwayMonths": 6,
+            "splits": [
+              {
+                "ratio": 33,
+                "direction": "reverse",
+                "effective": "2026-11-18"
+              },
+              {
+                "ratio": 10,
+                "direction": "reverse",
+                "effective": "2024-07-17"
+              }
+            ],
+            "deficiencyNotice": "2026-09-02",
+            "page": null,
+            "built": "2026-12-29 07:04 ET"
+          },
+          "marketCap": "$5M",
+          "riskBadges": [
+            "Float 1.5M"
+          ],
+          "sections": [
+            {
+              "title": "Why it ran",
+              "emoji": null,
+              "bullets": [
+                "No filings or news catalyst — social-driven",
+                "Float 1.5M + RelVol 16.6x"
+              ],
+              "prose": null
+            }
+          ],
+          "reasons": [
+            "No filings or news catalyst — social-driven",
+            "Float 1.5M + RelVol 16.6x"
+          ],
+          "insights": [],
+          "jmtNotes": [],
+          "tldr": [],
+          "prevClose": 1.18,
+          "open": 1.68,
+          "gapPct": 42.37,
+          "time": "premarket",
+          "session": "premarket",
+          "high": 1.98,
+          "hodTimeExact": "05:03 AM ET",
+          "close": 1.79,
+          "fade": 9,
+          "fadeExact": 9.6,
+          "vwap": 1.8162,
+          "vsVwap": "below",
+          "pmHigh": 1.83,
+          "volRaw": "33.9M",
+          "volDollar": 61573370,
+          "relVol": 16.6,
+          "avgVolM": 2.0,
+          "ssr": false,
+          "reverseSplit": null,
+          "newsHeadlines": [],
+          "newsItems": [],
+          "newsStatus": "none",
+          "themes": [],
+          "themeStatus": "nonews",
+          "exchange": "XNAS",
+          "tvSymbol": "NASDAQ:SNTI",
+          "newsSummary": null,
+          "bullFactors": [],
+          "bearFactors": [],
+          "setupGrade": null
+        },
+        {
+          "sym": "YRD",
+          "hod": 66,
+          "hodExact": 66.17,
+          "news": [
+            "Yiren Digital to Report Third Quarter 2026 Financial Results on December 30, 2026"
+          ],
+          "tag": "EARNINGS",
+          "name": "Yiren Digital Ltd.",
+          "sector": "Financial Services",
+          "country": "CN",
+          "floatM": 28.72,
+          "floatTier": "Thick",
+          "floatSrc": "FP",
+          "fp": {
+            "hqCountry": "China",
+            "hqCode": "CN",
+            "incCountry": "Cayman Islands",
+            "incCode": "KY",
+            "shares": 174680826,
+            "sharesAsOf": "2025-12-31",
+            "float": 28720208,
+            "floatReliable": true,
+            "canSellNow": false,
+            "canSellHow": [],
+            "canSellLine": null,
+            "otherDilution": null,
+            "pendingRegs": 0,
+            "dilutionRisk": "Low",
+            "ratings": {
+              "offering": null,
+              "overhead": null,
+              "historical": null,
+              "cash": null
+            },
+            "cashUsd": 478776000,
+            "netCashUsd": null,
+            "cashAsOf": "2025-12-31",
+            "runwayMonths": null,
+            "splits": [],
+            "deficiencyNotice": null,
+            "page": null,
+            "built": "2026-12-29 07:04 ET"
+          },
+          "marketCap": "$73M",
+          "riskBadges": [],
+          "sections": [
+            {
+              "title": "Why it ran",
+              "emoji": null,
+              "bullets": [
+                "No direct catalyst — sector/sympathy driven"
+              ],
+              "prose": null
+            }
+          ],
+          "reasons": [
+            "No direct catalyst — sector/sympathy driven"
+          ],
+          "insights": [],
+          "jmtNotes": [],
+          "tldr": [],
+          "prevClose": 0.3009,
+          "open": 0.295,
+          "gapPct": -1.96,
+          "time": "regular session",
+          "session": "afternoon",
+          "high": 0.5,
+          "hodTimeExact": "12:16 PM ET",
+          "close": 0.4202,
+          "fade": 15,
+          "fadeExact": 15.96,
+          "vwap": 0.4478,
+          "vsVwap": "below",
+          "pmHigh": 0.3288,
+          "volRaw": "13.4M",
+          "volDollar": 6005703,
+          "relVol": 17.9,
+          "avgVolM": 0.7,
+          "ssr": false,
+          "reverseSplit": null,
+          "newsHeadlines": [
+            "Yiren Digital to Report Third Quarter 2026 Financial Results on December 30, 2026"
+          ],
+          "newsItems": [
+            {
+              "title": "Yiren Digital to Report Third Quarter 2026 Financial Results on December 30, 2026",
+              "url": "https://www.stocktitan.net/news/YRD/yiren-digital-to-report-third-quarter-2026-financial-results-on-ewllopj0cynz.html",
+              "publisher": "StockTitan",
+              "published_utc": "2026-12-28T11:00:00Z",
+              "source_type": "PR",
+              "rel": "before"
+            }
+          ],
+          "newsStatus": "ok",
+          "themes": [
+            {
+              "theme": "Fintech/Payments",
+              "confidence": 0.85,
+              "uncertain": false
+            }
+          ],
+          "themeStatus": "ok",
+          "exchange": "XNYS",
+          "tvSymbol": "NYSE:YRD",
+          "newsSummary": null,
+          "bullFactors": [],
+          "bearFactors": [],
+          "setupGrade": null
+        },
+        {
+          "sym": "OWLS",
+          "hod": 63,
+          "hodExact": 63.75,
+          "news": [],
+          "tag": "NO-NEWS",
+          "name": "OBOOK Holdings Inc. Class A Common Shares",
+          "sector": "Unknown",
+          "country": "TW",
+          "floatM": 31.56,
+          "floatTier": "Thick",
+          "floatSrc": "FP",
+          "fp": {
+            "hqCountry": "Taiwan",
+            "hqCode": "TW",
+            "incCountry": null,
+            "incCode": null,
+            "shares": 88360411,
+            "sharesAsOf": "2026-10-30",
+            "float": 31559521,
+            "floatReliable": true,
+            "canSellNow": false,
+            "canSellHow": [
+              "resale"
+            ],
+            "canSellLine": null,
+            "otherDilution": null,
+            "pendingRegs": 0,
+            "dilutionRisk": "Low",
+            "ratings": {
+              "offering": "Low",
+              "overhead": "Low",
+              "historical": "Low",
+              "cash": "Medium"
+            },
+            "cashUsd": 10190162,
+            "netCashUsd": 344230,
+            "cashAsOf": "2026-06-30",
+            "runwayMonths": 9.1,
+            "splits": [],
+            "deficiencyNotice": null,
+            "page": null,
+            "built": "2026-12-29 07:04 ET"
+          },
+          "marketCap": "$54M",
+          "riskBadges": [],
+          "sections": [
+            {
+              "title": "Why it ran",
+              "emoji": null,
+              "bullets": [
+                "No direct catalyst — sector/sympathy driven"
+              ],
+              "prose": null
+            }
+          ],
+          "reasons": [
+            "No direct catalyst — sector/sympathy driven"
+          ],
+          "insights": [],
+          "jmtNotes": [],
+          "tldr": [],
+          "prevClose": 0.4,
+          "open": 0.4,
+          "gapPct": 0.0,
+          "time": "regular session",
+          "session": "afternoon",
+          "high": 0.655,
+          "hodTimeExact": "03:23 PM ET",
+          "close": 0.6074,
+          "fade": 7,
+          "fadeExact": 7.27,
+          "vwap": 0.5731,
+          "vsVwap": "above",
+          "pmHigh": 0.405,
+          "volRaw": "2.3M",
+          "volDollar": 1305383,
+          "relVol": 11.2,
+          "avgVolM": 0.2,
+          "ssr": false,
+          "reverseSplit": null,
+          "newsHeadlines": [],
+          "newsItems": [],
+          "newsStatus": "none",
+          "themes": [
+            {
+              "theme": "China Rig",
+              "confidence": 0.85,
+              "uncertain": false
+            }
+          ],
+          "themeStatus": "ok",
+          "exchange": "XNAS",
+          "tvSymbol": "NASDAQ:OWLS",
+          "newsSummary": null,
+          "bullFactors": [],
+          "bearFactors": [],
+          "setupGrade": null
+        }
+      ],
+      "hod": 208,
+      "fade": 10,
+      "hodTime": "regular session",
+      "theme": "Active Tape",
+      "note": "SEED led +208.03% (14% fade). 9/10 held <20% fade. news: SEED — \"Form 6-K\".",
+      "aiSummary": null
+    },
     {
       "date": "2026-12-28",
       "runners": [
